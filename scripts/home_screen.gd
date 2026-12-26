@@ -3,6 +3,7 @@ signal story
 signal start
 signal credits
 signal settings
+const MAIN = preload("res://scenes/mainLoop/main.tscn")
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -15,8 +16,9 @@ func _process(delta: float) -> void:
 
 
 func _on_play_pressed() -> void:
-	start.emit()
-	hide()
+	var game = MAIN.instantiate()
+	get_tree().get_root().add_child(game)
+	queue_free()
 
 func _on_story_pressed() -> void:
 	story.emit()

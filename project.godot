@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="new-game-jam"
-run/main_scene="uid://crunerqgpoxjq"
+run/main_scene="uid://bassbxfbbiyk1"
 config/features=PackedStringArray("4.8", "Forward Plus")
 config/icon="res://icon.svg"
 <<<<<<<HEADconfig/name="new-game-jam"

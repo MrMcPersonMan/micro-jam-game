@@ -2,11 +2,8 @@
 
 [ext_resource type="Script" uid="uid://baynl0hgllxuh" path="res://scripts/home_screen.gd" id="1_ei0ng"]
 [ext_resource type="PackedScene" uid="uid://cyo627n4jkyep" path="res://scenes/mainLoop/home screen/credits.tscn" id="2_q5e3r"]
-[ext_resource type="Script" uid="uid://d1kgaaeobbpi" path="res://scripts/credits.gd" id="3_6cks8"]
 [ext_resource type="PackedScene" uid="uid://cnfanm0vujahj" path="res://scenes/mainLoop/home screen/settings.tscn" id="4_bsyev"]
-[ext_resource type="Script" uid="uid://colgkb38h2i2n" path="res://scripts/settings.gd" id="5_2y52r"]
 [ext_resource type="PackedScene" uid="uid://053u5qic56cd" path="res://scenes/mainLoop/home screen/story.tscn" id="6_qxq1d"]
-[ext_resource type="Script" uid="uid://bxype55ywr0ro" path="res://scripts/story.gd" id="7_gnar5"]
 
 [node name="Home Screen" type="Node2D" unique_id=376081883]
 script = ExtResource("1_ei0ng")
@@ -86,13 +83,10 @@ vertical_alignment = 1
 resize_font_to_fit = true
 
 [node name="credits" parent="." unique_id=1014278763 instance=ExtResource("2_q5e3r")]
-script = ExtResource("3_6cks8")
 
 [node name="settings" parent="." unique_id=1169092446 instance=ExtResource("4_bsyev")]
-script = ExtResource("5_2y52r")
 
 [node name="story" parent="." unique_id=1425111730 instance=ExtResource("6_qxq1d")]
-script = ExtResource("7_gnar5")
 
 [connection signal="credits" from="." to="credits" method="_on_home_screen_credits"]
 [connection signal="settings" from="." to="settings" method="_on_home_screen_settings"]
