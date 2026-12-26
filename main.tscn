@@ -1,4 +1,4 @@
-[gd_scene format=3 uid="uid://crunerqgpoxjq"]
+[gd_scene format=3 uid="uid://c2t0ckgo13qxq"]
 
 [ext_resource type="PackedScene" uid="uid://xa2nf6a7jp51" path="res://scenes/stars/starGrid.tscn" id="1_0xm2m"]
 [ext_resource type="PackedScene" uid="uid://deutq4luvf2k" path="res://scenes/player/player.tscn" id="1_1bvp3"]
