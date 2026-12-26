@@ -5,7 +5,8 @@
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_vtssv"]
 
-[node name="cowEnemy" type="CharacterBody2D" unique_id=503792970 groups=["enemy"]]
+[node name="cowEnemy" type="CharacterBody2D" unique_id=503792970 groups=["enemy", "player"]]
+collision_layer = 2
 script = ExtResource("1_bx11c")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1223944237]

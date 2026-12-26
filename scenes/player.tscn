@@ -5,6 +5,7 @@
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_bms3g"]
 
 [node name="CharacterBody2D" type="CharacterBody2D" unique_id=207483393]
+collision_layer = 4
 script = ExtResource("1_u63mc")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=386639881]
