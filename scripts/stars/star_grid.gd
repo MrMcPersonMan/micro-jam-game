@@ -22,7 +22,8 @@ const STAR = 0
 var loaded_cells: Dictionary = {} # Stores Vector2i -> true
 var last_player_cell: Vector2i = Vector2i(999999, 999999)
 
-
+func _ready() -> void:
+	Global.unlockAbility.connect(newAbility)
 
 func newAbility(abil:Global.Ability):
 	var key = Global.allPatterns.find_key(abil)
