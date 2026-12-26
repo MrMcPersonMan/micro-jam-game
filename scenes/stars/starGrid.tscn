@@ -5,12 +5,16 @@
 
 [sub_resource type="TileSetScenesCollectionSource" id="TileSetScenesCollectionSource_np4up"]
 scenes/1/scene = ExtResource("1_ysatv")
+scenes/1/display_placeholder = true
 
 [sub_resource type="TileSet" id="TileSet_ua0du"]
 tile_size = Vector2i(300, 300)
 sources/0 = SubResource("TileSetScenesCollectionSource_np4up")
 
-[node name="StarGrid" type="TileMapLayer" unique_id=2125953010]
+[node name="StarGrid" type="TileMapLayer" unique_id=2125953010 node_paths=PackedStringArray("line")]
 tile_map_data = PackedByteArray("AAD//wAAAAAAAAAAAQAAAAAAAAAAAAAAAQABAAEAAAAAAAAAAQAAAAEAAAAAAAAAAQABAAAAAAAAAAAAAQACAAAAAAAAAAAAAQA=")
 tile_set = SubResource("TileSet_ua0du")
 script = ExtResource("2_np8a8")
+line = NodePath("Line2D")
+
+[node name="Line2D" type="Line2D" parent="." unique_id=943820215]
