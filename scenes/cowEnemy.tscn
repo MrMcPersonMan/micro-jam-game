@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://cvc0fik3ko450"]
+
+[ext_resource type="Script" uid="uid://jnurtbn8oeqc" path="res://scripts/cowEnemy.gd" id="1_bx11c"]
+[ext_resource type="Texture2D" uid="uid://bpwaiqa63n7lk" path="res://assets/cowPlaceholder.png" id="2_unvfd"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_vtssv"]
+
+[node name="cowEnemy" type="CharacterBody2D" unique_id=503792970 groups=["enemy"]]
+script = ExtResource("1_bx11c")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1223944237]
+shape = SubResource("CircleShape2D_vtssv")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=928222583]
+position = Vector2(-0.99999976, -2)
+scale = Vector2(0.875, 0.84375)
+texture = ExtResource("2_unvfd")
