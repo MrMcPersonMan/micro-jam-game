@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://cnfanm0vujahj"]
+
+[ext_resource type="Texture2D" uid="uid://jbjqdwsl5qyv" path="res://assets/Xplaceholder.png" id="1_8785h"]
+[ext_resource type="Script" uid="uid://colgkb38h2i2n" path="res://scripts/settings.gd" id="1_wi25k"]
+
+[node name="settings" type="Node2D" unique_id=1014278763]
+script = ExtResource("1_wi25k")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=886184449]
+offset_right = 1151.0
+offset_bottom = 651.0
+color = Color(0, 0, 0, 0.5568628)
+metadata/_edit_use_anchors_ = true
+
+[node name="ColorRect2" type="ColorRect" parent="." unique_id=619616141]
+offset_left = 454.0
+offset_top = 104.0
+offset_right = 745.0
+offset_bottom = 503.0
+color = Color(0.37752476, 0.032258097, 0.38940278, 1)
+metadata/_edit_use_anchors_ = true
+
+[node name="X" type="Button" parent="ColorRect2" unique_id=1746094111]
+layout_mode = 0
+offset_left = 250.0
+offset_top = 1.0
+offset_right = 290.0
+offset_bottom = 39.0
+
+[node name="Sprite2D" type="Sprite2D" parent="ColorRect2/X" unique_id=2095253492]
+position = Vector2(20.000027, 17.999996)
+scale = Vector2(1.2500005, 1.1875)
+texture = ExtResource("1_8785h")
+
+[connection signal="pressed" from="ColorRect2/X" to="." method="_on_x_pressed"]
