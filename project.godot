@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="game Jam Game"
-run/main_scene="uid://c7xdmwjqjd6cv"
+run/main_scene="uid://crunerqgpoxjq"
 config/features=PackedStringArray("4.8", "Forward Plus")
 
 [autoload]
@@ -38,6 +38,7 @@ folder_colors={
 
 [global_group]
 
+enemy="enemy group"
 player=""
 
 [gui]
