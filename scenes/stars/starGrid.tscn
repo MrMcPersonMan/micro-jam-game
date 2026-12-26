@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://xa2nf6a7jp51"]
+
+[ext_resource type="Texture2D" uid="uid://bhpv44osogtka" path="res://assets/StarSprite.png" id="1_ihav7"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ysatv"]
+size = Vector2(72, 63)
+
+[node name="StarGrid" type="TileMapLayer" unique_id=2125953010]
+
+[node name="star" type="Node2D" parent="." unique_id=673199869]
+
+[node name="Sprite2D" type="Sprite2D" parent="star" unique_id=213136918]
+position = Vector2(-5.722046e-06, 5.722046e-06)
+scale = Vector2(4.353125, 4.353125)
+texture = ExtResource("1_ihav7")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="star" unique_id=31788561]
+shape = SubResource("RectangleShape2D_ysatv")

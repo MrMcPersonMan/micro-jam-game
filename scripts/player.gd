@@ -1,0 +1,54 @@
+extends CharacterBody2D
+var pew = preload("res://scenes/player/shot.tscn")
+@onready var pos: Marker2D = $gun/pos
+var cooldown = true
+
+const acceleration = 30.0
+const maxSpeed = 600
+const friction = 20
+var PlayerInput : Vector2
+
+
+func _physics_process(delta: float) -> void:
+	PlayerInput = get_input()
+	velocity.x += PlayerInput.x * acceleration
+	velocity.y += PlayerInput.y * acceleration
+	
+	velocity.x -= (velocity.x/friction)
+	velocity.y -= (velocity.y/friction)
+	
+	if velocity.x > maxSpeed:
+		velocity.x = maxSpeed
+	elif velocity.x < -maxSpeed:
+		velocity.x = -maxSpeed
+	
+	if velocity.y > maxSpeed:
+		velocity.y = maxSpeed
+	elif velocity.y < -maxSpeed:
+		velocity.y= -maxSpeed
+
+	move_and_slide()
+	
+	
+func _process(delta: float) -> void:
+	if Input.is_action_pressed("shoot"):
+		if cooldown == true:
+			shoot()
+func get_input():
+	var input: Vector2
+	input.x = Input.get_action_strength("right") - Input.get_action_strength("left")
+	input.y = Input.get_action_strength("down") - Input.get_action_strength("up")
+	return input.normalized()
+
+func shoot():
+	var shot = pew.instantiate()
+	shot.direction = (get_global_mouse_position()-global_position).normalized()
+	shot.global_position = pos.global_position
+	$"..".add_child(shot)
+	$cooldown.start()
+	cooldown = false
+
+
+
+func _on_cooldown_timeout() -> void:
+	cooldown = true

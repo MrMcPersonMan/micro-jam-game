@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://crunerqgpoxjq"]
+
+[ext_resource type="PackedScene" uid="uid://bb47wuv7cntq5" path="res://scenes/player.tscn" id="1_ig7tw"]
+[ext_resource type="PackedScene" uid="uid://cvc0fik3ko450" path="res://scenes/cowEnemy.tscn" id="2_0xm2m"]
+[ext_resource type="PackedScene" uid="uid://bn7srydkqwpi" path="res://scenes/LevelUp/LevelUp.tscn" id="3_h2yge"]
+
+[node name="root" type="Node2D" unique_id=827616511]
+
+[node name="CharacterBody2D" parent="." unique_id=207483393 groups=["enemy", "player"] instance=ExtResource("1_ig7tw")]
+
+[node name="cowEnemy" parent="." unique_id=503792970 instance=ExtResource("2_0xm2m")]
+position = Vector2(68, 7)
+
+[node name="Control" parent="." unique_id=1187737402 instance=ExtResource("3_h2yge")]

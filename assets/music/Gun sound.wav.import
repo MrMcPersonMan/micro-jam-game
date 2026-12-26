@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://yssvri7j0olk"
+path="res://.godot/imported/Gun sound.wav-af23127a801abcf1ace859cd4da70ac7.sample"
+
+[deps]
+
+source_file="res://assets/music/Gun sound.wav"
+dest_files=["res://.godot/imported/Gun sound.wav-af23127a801abcf1ace859cd4da70ac7.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

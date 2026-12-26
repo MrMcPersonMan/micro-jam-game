@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://crunerqgpoxjq"]
+
+[ext_resource type="PackedScene" uid="uid://deutq4luvf2k" path="res://scenes/player/player.tscn" id="1_ig7tw"]
+[ext_resource type="PackedScene" uid="uid://cvc0fik3ko450" path="res://scenes/cowEnemy.tscn" id="2_t5asf"]
+
+[node name="root" type="Node2D" unique_id=827616511]
+
+[node name="player" parent="." unique_id=86046644 instance=ExtResource("1_ig7tw")]
+
+[node name="Camera2D" type="Camera2D" parent="player" unique_id=1372644882]
+zoom = Vector2(2, 2)
+position_smoothing_enabled = true
+position_smoothing_speed = 1.0
+
+[node name="cowEnemy" parent="." unique_id=503792970 instance=ExtResource("2_t5asf")]

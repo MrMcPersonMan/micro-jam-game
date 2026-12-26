@@ -1,0 +1,99 @@
+to do:
+
+player movement
+-sam
+
+player abilities
+-nathan 
+-leon
+
+star generation
+-sandy
+-innes
+
+enemies
+-nathan 
+-leon
+
+gameloop
+-sam
+
+pattern recognition
+-sandy
+
+level up
+-innes
+
+art
+-nathan
+-leon
+
+sound
+-leon
+
+
+
+
+detailed instructions 
+
+
+
+
+
+player
+
+movement - done
+abilities
+level up
+
+
+enemies
+
+base enemy
+movement + pathing
+generation
+create more enemies
+scaling
+
+star generation
+
+grid + data set up
+offsetting
+drawing constellations
+recognising constellations
+constellaions create abilites
+
+
+game loop
+
+start screen + death conditions +screen
+health
+xp
+level up
+
+home screen 
+
+options, settings, story pages
+nice buttons
+opening cutscene?
+nicer buttons
+
+sound
+
+button click
+damage enemies
+background music (different for home + gameplay)
+hurt
+abilities
+connect to star
+
+art
+
+player
+enemies
+stars
+home screen
+background
+button
+abilities + projectiles
+
