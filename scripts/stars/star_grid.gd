@@ -12,10 +12,9 @@ const RIGHT = Vector2i(1,0)
 const UP = Vector2i(0,-1)
 const DOWN = Vector2i(0,1)
 
-var patters:Dictionary[Array,String] = {
-	[RIGHT]:"single rtight",
-	[DOWN,LEFT,UP]:"tringle"
-}
+
+
+var patterns:Dictionary[Array,Global.Ability] = {}
 
 
 const STAR = 0
@@ -24,10 +23,10 @@ var loaded_cells: Dictionary = {} # Stores Vector2i -> true
 var last_player_cell: Vector2i = Vector2i(999999, 999999)
 
 
-signal doAbility
-signal cannot_connect
-signal incorrect
 
+func newAbility(abil:Global.Ability):
+	var key = Global.allPatterns.find_key(abil)
+	patterns.set(key,abil)
 
 
 func newPoint(pos):
@@ -64,7 +63,7 @@ func newPoint(pos):
 			directionList = []
 			previusPointPos = null
 			line.clear_points()
-			cannot_connect.emit()
+			Global.cannot_connect.emit()
 			return
 	
 	previusPointPos = local
@@ -121,11 +120,11 @@ func generate_cell(cell: Vector2i) -> void:
 func handlePattern(list):
 	print(list)
 	
-	if list in patters:
-		doAbility.emit(patters[list])
-		print(patters[list])
+	if list in patterns:
+		Global.doAbility.emit(patterns[list])
+		print(patterns[list])
 	else:
-		incorrect.emit()
+		Global.incorrect.emit()
 		print("incorrect")
 	
 	
