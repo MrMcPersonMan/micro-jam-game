@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="game Jam Game"
-run/main_scene="uid://crunerqgpoxjq"
+run/main_scene="uid://c7xdmwjqjd6cv"
 config/features=PackedStringArray("4.8", "Forward Plus")
 
 [autoload]
