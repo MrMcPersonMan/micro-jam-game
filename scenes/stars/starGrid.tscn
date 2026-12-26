@@ -1,18 +1,20 @@
-[gd_scene format=3 uid="uid://xa2nf6a7jp51"]
+[gd_scene format=4 uid="uid://xa2nf6a7jp51"]
 
-[ext_resource type="Texture2D" uid="uid://bhpv44osogtka" path="res://assets/StarSprite.png" id="1_ihav7"]
+[ext_resource type="PackedScene" uid="uid://cy67c6k6my24r" path="res://scenes/stars/star.tscn" id="1_ysatv"]
+[ext_resource type="Script" uid="uid://bgkdarkoksyjb" path="res://scripts/stars/star_grid.gd" id="2_np8a8"]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_ysatv"]
-size = Vector2(72, 63)
+[sub_resource type="TileSetScenesCollectionSource" id="TileSetScenesCollectionSource_np4up"]
+scenes/1/scene = ExtResource("1_ysatv")
+scenes/1/display_placeholder = true
 
-[node name="StarGrid" type="TileMapLayer" unique_id=2125953010]
+[sub_resource type="TileSet" id="TileSet_ua0du"]
+tile_size = Vector2i(300, 300)
+sources/0 = SubResource("TileSetScenesCollectionSource_np4up")
 
-[node name="star" type="Node2D" parent="." unique_id=673199869]
+[node name="StarGrid" type="TileMapLayer" unique_id=2125953010 node_paths=PackedStringArray("line")]
+tile_map_data = PackedByteArray("AAD//wAAAAAAAAAAAQAAAAAAAAAAAAAAAQABAAEAAAAAAAAAAQAAAAEAAAAAAAAAAQABAAAAAAAAAAAAAQACAAAAAAAAAAAAAQA=")
+tile_set = SubResource("TileSet_ua0du")
+script = ExtResource("2_np8a8")
+line = NodePath("Line2D")
 
-[node name="Sprite2D" type="Sprite2D" parent="star" unique_id=213136918]
-position = Vector2(-5.722046e-06, 5.722046e-06)
-scale = Vector2(4.353125, 4.353125)
-texture = ExtResource("1_ihav7")
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="star" unique_id=31788561]
-shape = SubResource("RectangleShape2D_ysatv")
+[node name="Line2D" type="Line2D" parent="." unique_id=943820215]
