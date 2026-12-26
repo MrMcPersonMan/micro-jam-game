@@ -3,7 +3,7 @@ signal story
 signal start
 signal credits
 signal settings
-const MAIN = preload("res://scenes/mainLoop/main.tscn")
+const MAIN = preload("res://main.tscn")
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
