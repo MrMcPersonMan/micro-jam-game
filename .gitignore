@@ -2,6 +2,11 @@
 # Godot 4+ specific ignores
 .godot/
 /android/
+=======
+<<<<<<< HEAD
+# Godot 4+ specific ignores
+.godot/
+/android/
 
 addons/
 =======
@@ -35,3 +40,4 @@ mono_crash.*.json
 addons/godot-git-plugin/
 
 >>>>>>> 5ffba50fbf98fa488adfb41e38581c355176f710
+>>>>>>> 6c0d040fe890beead7e47b5b6bd5c83b085e5ad6

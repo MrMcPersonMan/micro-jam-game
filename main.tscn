@@ -9,15 +9,13 @@
 
 [node name="player" parent="." unique_id=86046644 instance=ExtResource("1_1bvp3")]
 
-[node name="Camera2D" type="Camera2D" parent="player" unique_id=510690073]
+[node name="Camera2D2" type="Camera2D" parent="player" unique_id=510690073]
 
 [node name="cowEnemy" parent="." unique_id=503792970 instance=ExtResource("2_0xm2m")]
 
-[node name="Control" parent="." unique_id=1187737402 instance=ExtResource("3_h2yge")]
-script = null
-
 [node name="StarGrid" parent="." unique_id=2125953010 instance=ExtResource("1_0xm2m")]
 tile_map_data = PackedByteArray(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0)
+
 [node name="spawner" type="Node2D" parent="." unique_id=364074027]
 script = ExtResource("3_h2yge")
 enemy_scene = ExtResource("2_0xm2m")

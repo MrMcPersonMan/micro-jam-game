@@ -18,3 +18,17 @@ signal doAbility(ability)
 signal cannot_connect
 signal incorrect
 signal unlockAbility(ability)
+signal upgradeScreen
+
+var playerHealth:int = 100
+
+var playerLevel:int = 0
+
+var playerXp:int:
+	set(value):
+		if value > (playerLevel)*10 + 20:
+			playerXp = value - playerLevel*10 - 20
+			playerLevel += 1
+			upgradeScreen.emit()
+		else:
+			playerXp = value

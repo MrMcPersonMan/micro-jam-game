@@ -16,6 +16,8 @@ polygon = PackedVector2Array(-17, 26, -1, 78, 29, 24, 95, 2, 16.647064, -9.05882
 uv = PackedVector2Array(66.66699, 0, 117.33365, -50.666664, 144.00034, 5.333336, 56.000336, -45.333332, 184.00034, -26.666664)
 
 [node name="Area2D" type="Area2D" parent="." unique_id=1597331648]
+collision_layer = 2
+collision_mask = 2
 script = ExtResource("1_37pli")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=556178531]

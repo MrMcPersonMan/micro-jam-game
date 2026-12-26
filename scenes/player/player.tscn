@@ -20,6 +20,8 @@ func _process(delta: float) -> void:
 		look_at(get_global_mouse_position())
 "
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_dovo2"]
+
 [node name="player" type="CharacterBody2D" unique_id=86046644 groups=["player"]]
 collision_layer = 4
 script = ExtResource("1_u63mc")
@@ -42,5 +44,12 @@ one_shot = true
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=815489387]
 zoom = Vector2(2, 2)
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1574380529]
+collision_layer = 2
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1826354179]
+shape = SubResource("RectangleShape2D_dovo2")
 
 [connection signal="timeout" from="cooldown" to="." method="_on_cooldown_timeout"]

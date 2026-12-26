@@ -47,7 +47,7 @@ func take_hit(hit_direction: Vector2) -> void:
 	if health <= 0:
 		spawn_blood()
 		queue_free()
-		return
+		Global.playerXp += 1
 		return
 
 	knockback = hit_direction.normalized() * knockback_force
