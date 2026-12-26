@@ -21,6 +21,7 @@ func _process(delta: float) -> void:
 "
 
 [node name="player" type="CharacterBody2D" unique_id=86046644 groups=["player"]]
+collision_layer = 4
 script = ExtResource("1_u63mc")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=91315085]
@@ -38,5 +39,8 @@ script = SubResource("GDScript_dovo2")
 [node name="cooldown" type="Timer" parent="." unique_id=1362778731]
 wait_time = 0.5
 one_shot = true
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=815489387]
+zoom = Vector2(2, 2)
 
 [connection signal="timeout" from="cooldown" to="." method="_on_cooldown_timeout"]

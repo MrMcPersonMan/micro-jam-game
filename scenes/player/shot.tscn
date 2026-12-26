@@ -7,13 +7,14 @@
 size = Vector2(2, 2)
 
 [node name="shot" type="Area2D" unique_id=1163610078]
+collision_mask = 2
 script = ExtResource("1_auru2")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=710030995]
 shape = SubResource("RectangleShape2D_auru2")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=465055230]
-scale = Vector2(0.1875, 0.1875)
+scale = Vector2(0.32122016, 0.32122016)
 texture = ExtResource("1_kj3c7")
 
 [node name="Dissapearance" type="Timer" parent="." unique_id=1123904988]
