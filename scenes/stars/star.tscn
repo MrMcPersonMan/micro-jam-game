@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://cy67c6k6my24r"]
+
+[node name="Star" type="Node2D" unique_id=1494784262]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1089166480]
+
+[node name="Polygon2D" type="Polygon2D" parent="." unique_id=1673646692]
+polygon = PackedVector2Array(-17, 26, -1, 78, 29, 24, 95, 2, 16.647064, -9.058823, 1, -70, -15, -18, -83, -6)
+uv = PackedVector2Array(66.66699, 0, 117.33365, -50.666664, 144.00034, 5.333336, 56.000336, -45.333332, 184.00034, -26.666664)

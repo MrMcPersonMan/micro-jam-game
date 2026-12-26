@@ -1,3 +1,16 @@
-[gd_scene format=3 uid="uid://xa2nf6a7jp51"]
+[gd_scene format=4 uid="uid://xa2nf6a7jp51"]
+
+[ext_resource type="PackedScene" uid="uid://cy67c6k6my24r" path="res://scenes/stars/star.tscn" id="1_ysatv"]
+[ext_resource type="Script" uid="uid://bgkdarkoksyjb" path="res://scripts/stars/star_grid.gd" id="2_np8a8"]
+
+[sub_resource type="TileSetScenesCollectionSource" id="TileSetScenesCollectionSource_np4up"]
+scenes/1/scene = ExtResource("1_ysatv")
+
+[sub_resource type="TileSet" id="TileSet_ua0du"]
+tile_size = Vector2i(300, 300)
+sources/0 = SubResource("TileSetScenesCollectionSource_np4up")
 
 [node name="StarGrid" type="TileMapLayer" unique_id=2125953010]
+tile_map_data = PackedByteArray("AAD//wAAAAAAAAAAAQAAAAAAAAAAAAAAAQABAAEAAAAAAAAAAQAAAAEAAAAAAAAAAQABAAAAAAAAAAAAAQACAAAAAAAAAAAAAQA=")
+tile_set = SubResource("TileSet_ua0du")
+script = ExtResource("2_np8a8")
