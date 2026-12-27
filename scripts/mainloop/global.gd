@@ -34,6 +34,9 @@ signal start
 signal menu
 
 
+var score:int = 0
+var highScore:int = 0
+
 var currentlyCorrect = null
 
 var gamePaused:bool:
@@ -68,6 +71,9 @@ var playerXp:int:
 		else:
 			playerXp = value
 
+func addXp(xp):
+	playerXp += xp
+	score += xp
 
 
 func _ready() -> void:
@@ -105,6 +111,7 @@ func resume():
 	get_tree().paused = false
 
 func fullReset():
+	score = 0
 	playerHealth = 100
 	playerMaxHealth = 100
 	playerLevel = 0
