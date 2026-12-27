@@ -8,7 +8,12 @@ var pew = preload("res://scenes/player/shot.tscn")
 @onready var pos: Marker2D = $gun/pos
 var cooldown = true
 const LEO_SYMBOL = preload("uid://dfm2d8dc38pnq")
+const LIBRA_SYMBOL = preload("uid://b4gkdm0w8l0hb")
+const PISCES_SYMBOL = preload("uid://b20cnbkhiy4m")
 
+signal libraEndSig
+signal libraSig
+signal piscesSig
 var speedMult = 1
 var acceleration = 15.0
 var maxSpeed = 300
@@ -67,7 +72,12 @@ func _process(delta: float) -> void:
 	if Input.is_action_pressed("shoot"):
 		if cooldown == true:
 			shoot()
-			
+	if Input.is_action_just_pressed("leo"):
+		leo()
+	if Input.is_action_just_pressed("libra"):
+		libra()
+	if Input.is_action_just_pressed("pisces"):
+		pisces()
 func get_input():
 	var input: Vector2
 	input.x = Input.get_action_strength("right") - Input.get_action_strength("left")
@@ -78,6 +88,7 @@ func shoot():
 	var shot = pew.instantiate()
 	shot.direction = (get_global_mouse_position()-global_position).normalized()
 	shot.global_position = pos.global_position
+	shot.damage = 10*damageMult
 	$"..".add_child(shot)
 	$cooldown.start()
 	cooldown = false
@@ -90,7 +101,7 @@ func _on_cooldown_timeout() -> void:
 
 
 func _on_hurtbox_body_entered(body: Node2D) -> void:
-	Global.playerHealth -= body.hit(position)
+	Global.playerHealth -= body.hit(position)/resistanceMult
 	
 func abilitySymbol(path):
 	
@@ -108,4 +119,29 @@ func leo():
 	damageMult *= 2
 	resistanceMult *= 2
 	modulate = "ff0000"
+	$timer_container/leo_timer.start()
 	
+func libra():
+	abilitySymbol(LIBRA_SYMBOL)
+	libraSig.emit()
+	$timer_container/libra_timer.start()
+	
+func pisces():
+	abilitySymbol(PISCES_SYMBOL)
+	piscesSig.emit()
+
+func _on_libra_timer_timeout() -> void:
+	libraEndSig.emit()
+
+
+func _on_leo_timer_timeout() -> void:
+	speedMult /= 2
+	damageMult /= 2
+	resistanceMult /= 2
+	modulate = "ffffff"
+	
+	
+
+
+func _on_pisces_timer_timeout() -> void:
+	piscesSig.emit()
