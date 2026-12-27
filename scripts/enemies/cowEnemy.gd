@@ -17,6 +17,7 @@ var speedMod = 1
 
 func _ready() -> void:
 	var playerr = get_tree().get_first_node_in_group("player") as Node2D
+
 	Global.doAbility.connect(doAbilitys)
 	var shader = Shader.new()
 	shader.code = "shader_type canvas_item; uniform float flash = 0.0; void fragment() { COLOR.rgb = mix(COLOR.rgb, vec3(1.0), flash); }"
