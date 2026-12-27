@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://bn7srydkqwpi"]
 
-[ext_resource type="Script" path="res://scenes/LevelUp/level_up.gd" id="1_e1ip2"]
+[ext_resource type="Script" uid="uid://dfqjvd5k4kjl6" path="res://scripts/level_up.gd" id="1_e1ip2"]
 [ext_resource type="Texture2D" uid="uid://ckyr0773k1fxb" path="res://assets/images/LVLup-buffBox-Sprite.png" id="2_o4rf7"]
 [ext_resource type="Texture2D" uid="uid://duecbbfxcmofs" path="res://assets/images/LVLup-buffBox-Pressed-Sprite.png" id="3_srx4h"]
 

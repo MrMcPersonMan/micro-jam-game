@@ -52,3 +52,7 @@ func shoot():
 
 func _on_cooldown_timeout() -> void:
 	cooldown = true
+
+
+func _on_hurtbox_body_entered(body: Node2D) -> void:
+	Global.playerHealth -= body.hit(position)

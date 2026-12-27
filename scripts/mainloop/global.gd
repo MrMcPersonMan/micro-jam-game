@@ -7,10 +7,8 @@ const DOWN = Vector2i(0,1)
 
 var playerPos:Vector2
 
-var allPatterns:Dictionary[Array,Ability] = {
-	[RIGHT]:Ability.ability1,
-	[DOWN,LEFT,UP]:Ability.ability2
-}
+var allPatterns:Array[SpecialAbility] = []
+var unlockedPatterns:Array[SpecialAbility] = []
 
 enum Ability {ability1, ability2,ability3}
 
@@ -25,14 +23,42 @@ signal pause
 signal unpause
 
 var playerHealth:int = 100
+var playerMaxHealth:int = 100
 
 var playerLevel:int = 0
 
+#xp for next level increases by 10 each time starting on 10
+
 var playerXp:int:
 	set(value):
-		if value > (playerLevel)*10 + 20:
-			playerXp = value - playerLevel*10 - 20
+		if value > (playerLevel)*10 + 10:
+			playerXp = value - playerLevel*10 - 10
 			playerLevel += 1
 			upgradeScreen.emit()
 		else:
 			playerXp = value
+
+func _ready() -> void:
+	var folder_path = "res://resources"
+	var files := ResourceLoader.list_directory(folder_path)
+	for file_name in files:
+		if file_name.ends_with("/"):
+			continue
+			
+		var full_path := folder_path.path_join(file_name)
+		var res := ResourceLoader.load(full_path)
+		if res:
+			allPatterns.append(res)
+			
+	print(allPatterns)
+	
+	#for testing
+	unlockedPatterns = allPatterns
+	#
+
+func getUpgrades():
+	var diff = []
+	for abil in allPatterns:
+		if not abil in unlockedPatterns:
+			diff.append(abil)
+	return diff

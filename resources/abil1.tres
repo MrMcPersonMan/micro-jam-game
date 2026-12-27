@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="SpecialAbility" format=3 uid="uid://cvaku8fo318vh"]
+
+[ext_resource type="Script" uid="uid://c7vpkf1tss25y" path="res://scripts/abilityResource.gd" id="1_wkru7"]
+
+[resource]
+script = ExtResource("1_wkru7")
+name = "ability 1"
+combo = Array[int]([3, 0, 2, 1])
+metadata/_custom_type_script = "uid://c7vpkf1tss25y"

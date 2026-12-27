@@ -5,7 +5,7 @@ const RIGHT = Vector2i(1,0)
 const UP = Vector2i(0,-1)
 const DOWN = Vector2i(0,1)
 
-var patterns:Dictionary[Array,Global.Ability] = {}
+
 
 var grid:Node
 
@@ -19,17 +19,18 @@ func _process(delta: float) -> void:
 		handlePattern(grid.directionList)
 		grid.reset()
 
-func newAbility(ability:Global.Ability):
-	var key = Global.allPatterns.find_key(ability)
-	patterns.set(key,ability)
+func newAbility(ability:SpecialAbility):
+	Global.unlockedPatterns.append(ability)
 
-func handlePattern(list):
-	print(list)
+func handlePattern(list:Array):
 	
-	if list in patterns:
-		Global.doAbility.emit(patterns[list])
-		print(patterns[list])
-	else:
-		Global.incorrect.emit()
-		print("incorrect")
+	for abil in Global.unlockedPatterns:
+		if abil.patternList == list:
+			abil.execute()
+			return
+		else:
+			print(abil.patternList," does not equal ",list)
+
+	Global.incorrect.emit()
+	print("incorrect")
 	

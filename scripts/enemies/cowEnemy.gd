@@ -76,3 +76,12 @@ func spawn_blood() -> void:
 	blood.global_position = global_position
 	blood.finished.connect(blood.queue_free)
 	blood.emitting = true
+
+
+func hit(playerPosition):
+	var hit_direction = position - playerPosition
+	knockback = hit_direction.normalized() * knockback_force
+	$Sprite2D.material.set_shader_parameter("flash", 1.0)
+	create_tween().tween_property($Sprite2D.material, "shader_parameter/flash", 0.0, 0.15)
+	
+	return 5
