@@ -71,7 +71,7 @@ func _physics_process(delta: float) -> void:
 		player.take_damage(damage)
 		cooldown = attack_delay
 	
-	if distance <= charge_range and charge_cooldown <= 0.0:
+	if distance <= charge_range and charge_cooldown <= 0.0 and charging==false:
 		charge()
 		charge_cooldown = charge_delay
 
@@ -157,3 +157,4 @@ func _on_chargingtimer_2_timeout() -> void:
 
 func _on_chargingtimer_3_timeout() -> void:
 	charging = false
+	
