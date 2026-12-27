@@ -85,8 +85,6 @@ func _process(delta: float) -> void:
 	if Input.is_action_pressed("shoot"):
 		if cooldown == true:
 			shoot()
-	if Input.is_action_just_pressed("pisces"):
-		pisces()
 			
 func get_input():
 	var input: Vector2
@@ -127,7 +125,7 @@ func leo():
 	speedMult *= 2
 	damageMult *= 2
 	resistanceMult *= 2
-	modulate = "ff0000"
+	$leoTimer.start()
 	
 	
 @export var ram_scene: PackedScene
@@ -152,11 +150,10 @@ func doAbilitys(ability:Global.Ability):
 		leo()
 	elif ability == Global.Ability.VIRGO:
 		virgo()
-	
-	
-func pisces():
-	abilitySymbol(PISCES_SYMBOL)
-	piscesSig.emit()
+	elif ability == Global.Ability.PISCES:
+		abilitySymbol(PISCES_SYMBOL)
+		piscesSig.emit()
+
 	
 	
 func spawn_ghost() -> void:
@@ -173,4 +170,11 @@ func spawn_ghost() -> void:
 	tween.tween_callback(ghost.queue_free)
 
 	
+	
+
+
+func _on_leo_timer_timeout() -> void:
+	speedMult *= 1
+	damageMult *= 1
+	resistanceMult *= 1
 	

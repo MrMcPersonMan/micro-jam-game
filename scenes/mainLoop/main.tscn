@@ -7,6 +7,7 @@
 [ext_resource type="Script" uid="uid://c310x473fpjkk" path="res://scripts/enemies/spawner.gd" id="4_k6y3b"]
 [ext_resource type="PackedScene" uid="uid://4qj3wqyknpv0" path="res://scenes/onscreenUI.tscn" id="5_jk2n2"]
 [ext_resource type="PackedScene" uid="uid://bn7srydkqwpi" path="res://scenes/LevelUp/LevelUp.tscn" id="6_bqmtp"]
+[ext_resource type="PackedScene" uid="uid://eu0nx8myj5p0" path="res://scenes/instructions.tscn" id="8_gci7s"]
 
 [node name="root" type="Node2D" unique_id=827616511]
 
@@ -37,9 +38,14 @@ enemy_scene = ExtResource("2_jk2n2")
 
 [node name="level up screen" parent="CanvasLayer" unique_id=1187737402 instance=ExtResource("6_bqmtp")]
 
+[node name="Instructions" parent="CanvasLayer" unique_id=1440789956 instance=ExtResource("8_gci7s")]
+offset_left = 2.0
+offset_top = 432.0
+offset_right = -881.0
+offset_bottom = -62.0
+
 [node name="CanvasLayer2" type="CanvasLayer" parent="." unique_id=830370745]
 layer = -9
-visible = false
 
 [node name="ColorRect" type="ColorRect" parent="CanvasLayer2" unique_id=1670610620]
 offset_right = 1635.0
