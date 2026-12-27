@@ -121,8 +121,16 @@ func aries():
 	ram.global_position = global_position
 	$"..".add_child(ram)
 	
-func _unhandled_input(event: InputEvent) -> void:
-	if event is InputEventKey and event.pressed and event.keycode == KEY_R:
+	
+func doAbility(ability:Global.Ability):
+	if ability == Global.Ability.ARIES:
 		aries()
+	elif ability == Global.Ability.LEO:
+		leo()
+	
+	
+	
+	
+
 	
 	

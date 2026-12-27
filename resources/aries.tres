@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="SpecialAbility" format=3 uid="uid://d1tjojvm8i5b0"]
+
+[ext_resource type="Texture2D" uid="uid://i47resryo13h" path="res://icon.svg" id="1_itklh"]
+[ext_resource type="Script" uid="uid://c7vpkf1tss25y" path="res://scripts/abilityResource.gd" id="2_j458p"]
+
+[resource]
+script = ExtResource("2_j458p")
+name = "aries"
+combo = Array[int]([1, 1, 3])
+image = ExtResource("1_itklh")
+icon = ExtResource("1_itklh")
+metadata/_custom_type_script = "uid://c7vpkf1tss25y"
