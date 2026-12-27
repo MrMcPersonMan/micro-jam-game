@@ -40,6 +40,10 @@ func _ready() -> void:
 
 	
 func _physics_process(delta: float) -> void:
+	acceleration = 8.0*speedMult
+	maxSpeed = 600*speedMult
+	minSpeed = 5*speedMult
+	
 	var mouse = get_global_mouse_position()
 	$Sprite2D.look_at(mouse)
 	$Sprite2D.flip_v = mouse.x < global_position.x
@@ -142,6 +146,7 @@ func leo():
 	damageMult *= 2
 	resistanceMult *= 2
 	$leoTimer.start()
+	modulate = "ff0000"
 	
 	
 @export var ram_scene: PackedScene
@@ -212,6 +217,8 @@ func _on_leo_timer_timeout() -> void:
 	speedMult /= 2
 	damageMult /= 2
 	resistanceMult /= 2
+	modulate = "ffffff"
+	
 	
 
 

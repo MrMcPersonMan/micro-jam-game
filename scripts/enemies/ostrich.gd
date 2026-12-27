@@ -63,7 +63,7 @@ func take_hit(hit_direction: Vector2,damage, force_multiplier: float = 1.0,) -> 
 	
 	health -= damage
 	if health <= 0:
-		Global.playerXp += 1
+		Global.addXp(5)
 		spawn_blood()
 		queue_free()
 		Global.EnemyCount -= 1 
