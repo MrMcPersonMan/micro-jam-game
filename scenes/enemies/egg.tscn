@@ -17,8 +17,8 @@ position = Vector2(0.2790451, 0.2790451)
 shape = SubResource("RectangleShape2D_auru2")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=465055230]
-position = Vector2(0.2790451, 0.2790451)
-scale = Vector2(0.32122016, 0.32122016)
+position = Vector2(-1.1920929e-07, -1.1920929e-07)
+scale = Vector2(0.65516, 0.65516)
 texture = ExtResource("2_mlmwk")
 
 [node name="Dissapearance" type="Timer" parent="." unique_id=1123904988]
