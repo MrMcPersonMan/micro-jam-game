@@ -1,6 +1,6 @@
 extends Node2D
 class_name  Star
-const offsetRange = 15
+const offsetRange = 8
 
 
 

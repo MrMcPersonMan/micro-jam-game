@@ -39,7 +39,6 @@ enemy_scene = ExtResource("2_jk2n2")
 
 [node name="CanvasLayer2" type="CanvasLayer" parent="." unique_id=830370745]
 layer = -9
-visible = false
 
 [node name="ColorRect" type="ColorRect" parent="CanvasLayer2" unique_id=1670610620]
 offset_right = 1635.0

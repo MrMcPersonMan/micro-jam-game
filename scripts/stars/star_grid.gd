@@ -4,7 +4,7 @@ extends TileMapLayer
 @export var connectedCol:Color
 
 @export var probability:float = 0.5
-@export var load_radius: int = 3
+@export var load_radius: int = 6
 @export var line:Line2D
 @export var line2:Line2D
 @export var patternManager:Node
