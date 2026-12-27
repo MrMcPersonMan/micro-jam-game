@@ -125,6 +125,10 @@ func _on_hurtbox_body_entered(body: Node2D) -> void:
 	print("damaged by: ",body)
 	Global.playerHealth -= body.hit(position)
 	
+func _on_hurtbox_area_entered(area: Area2D) -> void:
+	if area.has_method("hit"):
+		Global.playerHealth -= area.hit(position)
+	
 func abilitySymbol(path):
 	$"../symbol".texture = path
 	$"../symbol".position = global_position
