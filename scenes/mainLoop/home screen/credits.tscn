@@ -32,4 +32,21 @@ position = Vector2(23.50003, 18.499998)
 scale = Vector2(1.4687507, 1.1562499)
 texture = ExtResource("1_0vd1x")
 
+[node name="Label" type="Label" parent="." unique_id=2007965054]
+offset_left = 473.0
+offset_top = 158.0
+offset_right = 718.0
+offset_bottom = 476.0
+text = "coded by: 
+sandy wood, samantha telford,
+ nathan crovetti, and 
+innes reid.
+
+art done by: 
+innes reid, nathan crovetti, 
+and leon pennycook
+
+sound and music by:
+ leon pennycook, innes reid"
+
 [connection signal="pressed" from="ColorRect2/X" to="." method="_on_x_pressed"]

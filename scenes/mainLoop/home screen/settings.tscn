@@ -32,4 +32,14 @@ position = Vector2(20.000027, 17.999996)
 scale = Vector2(1.2500005, 1.1875)
 texture = ExtResource("1_8785h")
 
+[node name="Label" type="Label" parent="ColorRect2" unique_id=88383810]
+layout_mode = 0
+offset_left = 18.0
+offset_top = 52.0
+offset_right = 274.0
+offset_bottom = 389.0
+text = "unfortunatly there are no settings.
+we apologize for the inconveniance"
+autowrap_mode = 3
+
 [connection signal="pressed" from="ColorRect2/X" to="." method="_on_x_pressed"]
