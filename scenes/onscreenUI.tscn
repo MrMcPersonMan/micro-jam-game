@@ -88,17 +88,19 @@ theme_override_styles/panel = SubResource("StyleBoxFlat_kktvd")
 layout_mode = 1
 anchors_preset = -1
 anchor_left = -4.96
-anchor_right = 0.859
+anchor_right = 1.126
 anchor_bottom = 1.0
 offset_left = 988.08
 offset_top = 7.0
-offset_right = -4.0820007
+offset_right = 0.051986694
 offset_bottom = -4.0
 
 [node name="Label" type="Label" parent="Panel/VBoxContainer" unique_id=1382155158]
+custom_minimum_size = Vector2(100, 0)
 layout_mode = 2
 theme_override_fonts/font = ExtResource("2_kktvd")
-text = "unlocked Abilities"
+text = "unlocked
+ Abilities"
 
 [node name="ScrollContainer" type="ScrollContainer" parent="Panel/VBoxContainer" unique_id=1831081956]
 custom_minimum_size = Vector2(0, 550.725)
