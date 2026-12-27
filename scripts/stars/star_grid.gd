@@ -37,22 +37,22 @@ func newPoint(rootPos,actualPos) -> bool:
 
 	match local-previusPointPos:
 		DOWN:
-			print("down")
+			#print("down")
 			directionList.append(local-previusPointPos)
 		RIGHT:
-			print("right")
+			#print("right")
 			directionList.append(local-previusPointPos)
 		UP:
-			print("up")
+			#print("up")
 			directionList.append(local-previusPointPos)
 		LEFT:
-			print("left")
+			#print("left")
 			directionList.append(local-previusPointPos)
 		Vector2i(0,0):
-			print("same")
+			#print("same")
 			return false
 		_:
-			print("other: ",local-previusPointPos)
+			#print("other: ",local-previusPointPos)
 			reset()
 			Global.cannot_connect.emit()
 			previusPointPos = local
@@ -110,7 +110,7 @@ func generate_cell(cell: Vector2i) -> void:
 			set_cell(cell, 0, Vector2i(0, 0), 1)
 
 func checkAgain():
-	print("checking cause timer ran out (got reset hint)")
+	#print("checking cause timer ran out (got reset hint)")
 	patternManager.checkPattern(directionList)
 
 func reset():

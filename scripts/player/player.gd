@@ -158,7 +158,6 @@ func aries():
 	$"..".add_child(ram)
 	
 func virgo():
-	print("healing")
 	Global.playerHealth += 20
 	
 func pisces():
@@ -167,7 +166,6 @@ func pisces():
 	$piscesTimer.start()
 
 func doAbilitys(ability:Global.Ability):
-	print("doing")
 	if ability == Global.Ability.ARIES:
 		aries()
 	elif ability == Global.Ability.LEO:
@@ -212,7 +210,3 @@ func _on_leo_timer_timeout() -> void:
 
 func _on_pisces_timer_timeout() -> void:
 	piscesSig.emit()
-
-
-func _on_hurtbox_body_exited(body: Node2D) -> void:
-	print("enemy leaving hitbox")

@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="SpecialAbility" format=3 uid="uid://ds5vrjg75xuyo"]
+
+[ext_resource type="Texture2D" uid="uid://i47resryo13h" path="res://icon.svg" id="1_o13e6"]
+[ext_resource type="Script" uid="uid://c7vpkf1tss25y" path="res://scripts/abilityResource.gd" id="2_kjpna"]
+
+[resource]
+script = ExtResource("2_kjpna")
+name = "virgo"
+combo = Array[int]([1, 2, 3, 1])
+ability = 5
+description = "heals you "
+image = ExtResource("1_o13e6")
+icon = ExtResource("1_o13e6")
+metadata/_custom_type_script = "uid://c7vpkf1tss25y"
