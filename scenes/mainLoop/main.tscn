@@ -10,7 +10,6 @@
 [ext_resource type="PackedScene" uid="uid://bn7srydkqwpi" path="res://scenes/LevelUp/LevelUp.tscn" id="6_bqmtp"]
 [ext_resource type="PackedScene" uid="uid://bau2glk3s0odc" path="res://scenes/cowEnemy.tscn" id="7_x6q1b"]
 [ext_resource type="PackedScene" uid="uid://c2pmop1mrxlkj" path="res://scenes/mainLoop/death_screen.tscn" id="9_phqiv"]
-[ext_resource type="PackedScene" uid="uid://bc067wrv07c6i" path="res://scenes/enemies/whale.tscn" id="10_bqvtg"]
 
 [sub_resource type="Curve" id="Curve_x6q1b"]
 _data = [Vector2(0, 0), 0.0, 0.0, 0, 0, Vector2(1, 0.19230771), 0.0, 0.0, 0, 0]
@@ -43,10 +42,12 @@ collision_layer = 4
 process_mode = 1
 script = ExtResource("4_k6y3b")
 enemy_scene1 = ExtResource("7_x6q1b")
+
 enemy_scene2 = ExtResource("10_bqvtg")
 enemy_scene3 = ExtResource("1_x6q1b")
 whaleFrequencyCurve = SubResource("Curve_x6q1b")
 ostrichFrequencyCurve = SubResource("Curve_tk0go")
+
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=340524415]
 

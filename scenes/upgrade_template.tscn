@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://blpey8l0ua2fu"]
 
 [ext_resource type="Script" uid="uid://cqjvr6it1sd6p" path="res://scripts/upgrade_template.gd" id="1_82lir"]
+[ext_resource type="FontFile" uid="uid://db8bcpo0hjtvi" path="res://assets/SpaceNova-6Rpd1.otf" id="2_ujfe2"]
 [ext_resource type="Texture2D" uid="uid://i47resryo13h" path="res://icon.svg" id="2_ys4gp"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4qwij"]
@@ -26,6 +27,8 @@ offset_right = -1.0
 offset_bottom = -84.0
 grow_horizontal = 2
 grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_ujfe2")
 theme_override_font_sizes/font_size = 11
 text = "example"
 horizontal_alignment = 1
@@ -42,7 +45,9 @@ offset_right = -5.0
 offset_bottom = -6.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_font_sizes/font_size = 7
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_ujfe2")
+theme_override_font_sizes/font_size = 8
 text = "a brief description of what the powerup does"
 autowrap_mode = 2
 
