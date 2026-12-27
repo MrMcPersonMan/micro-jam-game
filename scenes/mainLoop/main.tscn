@@ -9,6 +9,7 @@
 [ext_resource type="PackedScene" uid="uid://4qj3wqyknpv0" path="res://scenes/onscreenUI.tscn" id="5_jk2n2"]
 [ext_resource type="PackedScene" uid="uid://bn7srydkqwpi" path="res://scenes/LevelUp/LevelUp.tscn" id="6_bqmtp"]
 [ext_resource type="PackedScene" uid="uid://c2pmop1mrxlkj" path="res://scenes/mainLoop/death_screen.tscn" id="9_phqiv"]
+[ext_resource type="PackedScene" uid="uid://bc067wrv07c6i" path="res://scenes/enemies/whale.tscn" id="10_bqvtg"]
 
 [node name="root" type="Node2D" unique_id=827616511]
 
@@ -52,3 +53,5 @@ offset_bottom = 1088.0
 color = Color(0, 0, 0, 1)
 
 [node name="Death Screen" parent="." unique_id=381315326 instance=ExtResource("9_phqiv")]
+
+[node name="Whale" parent="." unique_id=997799099 instance=ExtResource("10_bqvtg")]

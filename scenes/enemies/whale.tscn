@@ -1,32 +1,31 @@
 [gd_scene format=3 uid="uid://bc067wrv07c6i"]
 
 [ext_resource type="Script" uid="uid://dycqqxvywu1cw" path="res://scripts/enemies/whale.gd" id="1_wal1b"]
+[ext_resource type="Texture2D" uid="uid://b431n4xgncpo7" path="res://assets/images/fih.png" id="2_igtnu"]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_igtnu"]
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_wal1b"]
+radius = 32.09263
+height = 172.33707
 
 [node name="Whale" type="CharacterBody2D" unique_id=997799099]
 script = ExtResource("1_wal1b")
-speed = null
-stop_distance = null
-damage = null
-attack_range = null
-charge_range = null
-attack_delay = null
-charge_delay = null
-health = null
-knockback_force = null
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=2060867369]
+scale = Vector2(7.9375, 7.9375)
+texture = ExtResource("2_igtnu")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1503470132]
-shape = SubResource("RectangleShape2D_igtnu")
-
-[node name="ColorRect" type="ColorRect" parent="." unique_id=2016225499]
+[node name="ColorRect" type="ColorRect" parent="Sprite2D" unique_id=2016225499]
 visible = false
-offset_top = -20.0
-offset_right = 114.0
-offset_bottom = 20.0
+offset_left = 11.716536
+offset_top = -7.5590553
+offset_right = 53.291344
+offset_bottom = 6.047244
 color = Color(1, 0, 0, 0.4627451)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1503470132 groups=["enemy"]]
+position = Vector2(8, -2)
+rotation = 1.5387144
+shape = SubResource("CapsuleShape2D_wal1b")
 
 [node name="charging-timer" type="Timer" parent="." unique_id=692464393]
 wait_time = 0.5
@@ -34,4 +33,14 @@ one_shot = true
 
 [node name="slowTimer" type="Timer" parent="." unique_id=582318633]
 
+[node name="Chargingtimer2" type="Timer" parent="." unique_id=2143494188]
+wait_time = 1.5
+one_shot = true
+
+[node name="chargingtimer3" type="Timer" parent="." unique_id=914003274]
+wait_time = 0.5
+one_shot = true
+
 [connection signal="timeout" from="charging-timer" to="." method="_on_chargingtimer_timeout"]
+[connection signal="timeout" from="Chargingtimer2" to="." method="_on_chargingtimer_2_timeout"]
+[connection signal="timeout" from="chargingtimer3" to="." method="_on_chargingtimer_3_timeout"]
