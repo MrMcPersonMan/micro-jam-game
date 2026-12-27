@@ -2,15 +2,26 @@ extends CharacterBody2D
 var pew = preload("res://scenes/player/shot.tscn")
 @onready var pos: Marker2D = $gun/pos
 var cooldown = true
+const LEO_SYMBOL = preload("uid://dfm2d8dc38pnq")
 
 var speedMult = 1
-var acceleration = 15.0*speedMult
-var maxSpeed = 300*speedMult
-var minSpeed = 5*speedMult
+var acceleration = 15.0
+var maxSpeed = 300
+var minSpeed = 5
 const friction = 20
+var damageMult = 1
+var resistanceMult = 1
 var PlayerInput : Vector2
 
+
+func _ready() -> void:
+	pass
+	
 func _physics_process(delta: float) -> void:
+	acceleration = 15.0*speedMult
+	maxSpeed = 300*speedMult
+	minSpeed = 5*speedMult
+	
 	PlayerInput = get_input()
 	velocity.x += PlayerInput.x * acceleration
 	velocity.y += PlayerInput.y * acceleration
@@ -68,3 +79,21 @@ func _on_cooldown_timeout() -> void:
 
 func _on_hurtbox_body_entered(body: Node2D) -> void:
 	Global.playerHealth -= body.hit(position)
+	
+func abilitySymbol(path):
+	
+	$"../symbol".texture = path
+	$"../symbol".position = global_position
+	$"../symbol".shown = true
+	$"../symbol".show()
+	$"../symbol/dissapearance".start()
+	
+	
+	
+func leo():
+	abilitySymbol(LEO_SYMBOL)
+	speedMult *= 2
+	damageMult *= 2
+	resistanceMult *= 2
+	modulate = "ff0000"
+	

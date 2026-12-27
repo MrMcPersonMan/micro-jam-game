@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://buqdueuxdv7r8"]
+
+[ext_resource type="Script" uid="uid://tuddfxnp76lb" path="res://scripts/player/symbol.gd" id="1_n6c6h"]
+
+[node name="symbol" type="Sprite2D" unique_id=1115980853]
+script = ExtResource("1_n6c6h")
