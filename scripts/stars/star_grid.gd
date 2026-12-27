@@ -21,7 +21,6 @@ var loaded_cells: Dictionary = {}
 var last_player_cell: Vector2i = Vector2i(999999, 999999)
 
 func _ready() -> void:
-	Global.resetHint.connect(checkAgain)
 	reset()
 
 func newPoint(rootPos,actualPos) -> bool:
@@ -108,10 +107,6 @@ func generate_cell(cell: Vector2i) -> void:
 	
 	if roll < probability:
 			set_cell(cell, 0, Vector2i(0, 0), 1)
-
-func checkAgain():
-	print("checking cause timer ran out (got reset hint)")
-	patternManager.checkPattern(directionList)
 
 func reset():
 	Global.currentlyCorrect = null

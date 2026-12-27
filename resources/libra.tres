@@ -2,13 +2,10 @@
 
 [ext_resource type="Script" uid="uid://c7vpkf1tss25y" path="res://scripts/abilityResource.gd" id="1_3dub2"]
 [ext_resource type="Texture2D" uid="uid://b4gkdm0w8l0hb" path="res://assets/ability symbols/libra_symbol.png" id="1_ebmx4"]
-[ext_resource type="Texture2D" uid="uid://b3pryan666p7m" path="res://assets/images/eye3.png" id="2_yljf4"]
 
 [resource]
 script = ExtResource("1_3dub2")
 name = "libra"
-combo = Array[int]([1])
 ability = 6
-image = ExtResource("2_yljf4")
 icon = ExtResource("1_ebmx4")
 metadata/_custom_type_script = "uid://c7vpkf1tss25y"

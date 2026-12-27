@@ -25,12 +25,14 @@ var conversionDict = {
 @export var image:Texture2D
 @export var icon:Texture2D
 
-var onCooldown:bool = false
+
+func run():
+	pass
 
 var patternList:
 	get:
 		return combo.map(func(n): return conversionDict[n]) as Array[Vector2i]
 		
 func execute():
-	print("executing: ",self)
-	Global.requestAbility.emit(self)
+	run()
+	Global.doAbility.emit(ability)
