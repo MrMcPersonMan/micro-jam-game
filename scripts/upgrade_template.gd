@@ -7,7 +7,7 @@ func setup(nname:String,description:String,tex:Texture2D,abil:SpecialAbility) ->
 	Global.requestAbility.connect(request)
 	$Label.text = nname
 	$Label2.text = description
-	print("adding texture: ",tex)
+	#print("adding texture: ",tex)
 	$TextureRect.texture = tex
 	myAbility = abil
 
@@ -19,7 +19,7 @@ func request(ability:SpecialAbility):
 	if myAbility.onCooldown:
 		return
 	
-	print("actually doing ",ability)
+	#print("actually doing ",ability)
 	get_parent().move_child(self, -1)
 	$ProgressBar.show()
 	myAbility.onCooldown = true
@@ -33,7 +33,7 @@ func _process(_delta: float) -> void:
 
 
 func _on_timer_timeout() -> void:
-	print("broadcasting reset hint ")
+	#print("broadcasting reset hint ")
 	myAbility.onCooldown = false
 	Global.resetHint.emit()
 	$ProgressBar.hide()

@@ -9,6 +9,7 @@
 [ext_resource type="Texture2D" uid="uid://b3pryan666p7m" path="res://assets/images/eye3.png" id="6_y415v"]
 
 [node name="Home Screen" type="Node2D" unique_id=376081883]
+process_mode = 3
 script = ExtResource("1_ei0ng")
 
 [node name="MenuMusic" type="AudioStreamPlayer" parent="." unique_id=1223477171]

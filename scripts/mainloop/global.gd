@@ -22,12 +22,17 @@ signal incorrect
 signal unlockAbility(ability)
 signal resetHint
 signal reset
+
 signal death
+
+
 signal upgradeScreen
 signal finishedUpgrade
 
 signal start
+
 signal menu
+
 
 var currentlyCorrect = null
 
@@ -62,6 +67,7 @@ var playerXp:int:
 			upgradeScreen.emit()
 		else:
 			playerXp = value
+
 
 func _ready() -> void:
 	upgradeScreen.connect(levelUp)

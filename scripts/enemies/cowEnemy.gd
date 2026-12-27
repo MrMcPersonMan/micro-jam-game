@@ -103,7 +103,6 @@ func hit(playerPosition):
 	knockback = hit_direction.normalized() * knockback_force
 	$Sprite2D.material.set_shader_parameter("flash", 1.0)
 	create_tween().tween_property($Sprite2D.material, "shader_parameter/flash", 0.0, 0.15)
-	print("damaging player ",position)
 	
 	return 5
 

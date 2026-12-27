@@ -8,6 +8,7 @@
 script = ExtResource("1_a4gc2")
 name = "leo"
 combo = Array[int]([1, 1, 2, 1])
+ability = 4
 description = "temporary speed and damage boost
 "
 image = ExtResource("3_yjis4")

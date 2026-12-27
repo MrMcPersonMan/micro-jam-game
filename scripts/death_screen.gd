@@ -12,7 +12,7 @@ func _process(delta: float) -> void:
 	pass
 
 func start():
-	position = Vector2($"../player".global_position.x -1152, $"../player".global_position.y -648)
+	position = Vector2($"../player".global_position.x -1152/4, $"../player".global_position.y -648/4)
 	show()
 func _on_main_menu_pressed() -> void:
 	Global.menu.emit()
