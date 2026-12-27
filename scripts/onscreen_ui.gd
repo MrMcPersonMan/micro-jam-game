@@ -1,11 +1,16 @@
 extends Control
 
+
+
 @onready var bar1 = $ProgressBar
 @onready var bar2 = $ProgressBar2
 @onready var label = $Label
+
+const template = preload("res://scenes/upgrade_template.tscn")
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	pass # Replace with function body.
+	Global.unlockAbility.connect(addAbility)
+	
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
@@ -17,7 +22,19 @@ func _process(delta: float) -> void:
 	bar2.max_value = Global.playerLevel*10 + 10
 	
 	label.text = "level:" + str(Global.playerLevel)
+	
+	if Input.is_action_just_pressed("pause"):
+		_on_button_button_down()
 
 
-func _on_button_pressed() -> void:
-	Global.pause.emit()
+
+
+func _on_button_button_down() -> void:
+	
+	Global.gamePaused = not Global.gamePaused
+
+func addAbility(ability:SpecialAbility):
+	var newNode = template.instantiate()
+	newNode.setup(ability.name,ability.description,ability.patternList)
+	$Panel/VBoxContainer/ScrollContainer/VBoxContainer.add_child(newNode)
+	

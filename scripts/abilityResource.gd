@@ -17,7 +17,8 @@ var conversionDict = {
 
 @export var ability:Global.Ability
 
-@export var callable:Callable = Callable()
+@export_multiline() var description:String = ""
+
 
 func run():
 	pass
@@ -28,6 +29,4 @@ var patternList:
 		
 func execute():
 	run()
-	if not callable.is_null():
-		callable.call()
 	Global.doAbility.emit(ability)

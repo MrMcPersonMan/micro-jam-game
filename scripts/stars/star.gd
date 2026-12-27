@@ -1,6 +1,6 @@
 extends Node2D
 class_name  Star
-const offsetRange = 30
+const offsetRange = 15
 
 
 
@@ -16,6 +16,7 @@ var partOfPath:bool=false
 func _ready() -> void:
 	outline.hide()
 	marker.position = Vector2(randf()*2*offsetRange - offsetRange,randf()*2*offsetRange - offsetRange)
+	resetCol()
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
@@ -29,10 +30,11 @@ func _process(_delta: float) -> void:
 	#marker.rotate(delta * -0.1)
 
 
-func _on_area_2d_area_entered(_area: Area2D) -> void:
+func _on_area_2d_area_entered(area: Area2D) -> void:
+	if area.get_parent() is Player:
 	
-	touchingPlayer = true
-	outline.show()
+		touchingPlayer = true
+		outline.show()
 
 func collour(connected:bool):
 	if connected:
@@ -44,6 +46,7 @@ func resetCol():
 
 
 
-func _on_area_2d_area_exited(_area: Area2D) -> void:
-	touchingPlayer = false
-	outline.hide()
+func _on_area_2d_area_exited(area: Area2D) -> void:
+	if area.get_parent() is Player:
+		touchingPlayer = false
+		outline.hide()

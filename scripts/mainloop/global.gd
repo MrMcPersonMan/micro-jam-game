@@ -11,23 +11,33 @@ var allPatterns:Array[SpecialAbility] = []
 var unlockedPatterns:Array[SpecialAbility] = []
 
 enum Ability {ARIES,TAURUS,GEMINI,CANCER,LEO,VIRGO,LIBRA,SCORPIUS,SAGITTARIUS,CAPRICORNUS,AQUARIUS,PISCES}
+enum Why{DEATH,QUIT}
 
 signal doAbility(ability)
 signal cannot_connect
 signal incorrect
 signal unlockAbility(ability)
+
 signal upgradeScreen
+signal finishedUpgrade
+
 signal start
-signal menu
-signal pause
-signal unpause
-signal death
+signal menu(why:Why)
+
+
+var gamePaused:bool:
+	set(value):
+		gamePaused =value
+		get_tree().paused = value
+		
+
+
 
 var playerHealth:int = 100:
 	set(value):
 		if value <= 0:
 			playerHealth = 0
-			death.emit()
+			menu.emit(Why.DEATH)
 		elif value > playerMaxHealth:
 			playerHealth = playerMaxHealth
 		else:
@@ -48,6 +58,8 @@ var playerXp:int:
 			playerXp = value
 
 func _ready() -> void:
+	upgradeScreen.connect(levelUp)
+	finishedUpgrade.connect(resume)
 	var folder_path = "res://resources"
 	var files := ResourceLoader.list_directory(folder_path)
 	for file_name in files:
@@ -61,13 +73,17 @@ func _ready() -> void:
 			
 	print(allPatterns)
 	
-	#for testing
-	unlockedPatterns = allPatterns
-	#
-
+	
+	
 func getUpgrades():
 	var diff = []
 	for abil in allPatterns:
 		if not abil in unlockedPatterns:
 			diff.append(abil)
 	return diff
+	
+func levelUp():
+	get_tree().paused = true
+
+func resume():
+	get_tree().paused = false
