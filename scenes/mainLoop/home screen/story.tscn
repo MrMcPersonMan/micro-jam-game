@@ -1,7 +1,8 @@
 [gd_scene format=3 uid="uid://053u5qic56cd"]
 
 [ext_resource type="Script" uid="uid://bxype55ywr0ro" path="res://scripts/mainloop/story.gd" id="1_y3h0l"]
-[ext_resource type="Texture2D" uid="uid://jbjqdwsl5qyv" path="res://assets/images/Xplaceholder.png" id="2_galj4"]
+[ext_resource type="Texture2D" uid="uid://c82xqcmib18b4" path="res://assets/images/x.png" id="2_gr4ig"]
+[ext_resource type="FontFile" uid="uid://db8bcpo0hjtvi" path="res://assets/SpaceNova-6Rpd1.otf" id="3_gr4ig"]
 
 [node name="story" type="Node2D" unique_id=1014278763]
 script = ExtResource("1_y3h0l")
@@ -28,18 +29,24 @@ offset_right = 290.0
 offset_bottom = 39.0
 
 [node name="Sprite2D" type="Sprite2D" parent="ColorRect2/X" unique_id=1878757994]
-position = Vector2(23.50003, 18.499998)
-scale = Vector2(1.4687507, 1.1562499)
-texture = ExtResource("2_galj4")
+position = Vector2(20.00002, 18.499998)
+scale = Vector2(1.25, 1.1562499)
+texture = ExtResource("2_gr4ig")
 
 [node name="Label" type="Label" parent="." unique_id=2034978762]
+custom_minimum_size = Vector2(1, 1)
+custom_maximum_size = Vector2(255, 500)
 offset_left = 474.0
 offset_top = 152.0
-offset_right = 734.0
-offset_bottom = 487.0
-text = "the magic floating eyeball was randomely floating in space but then it saw some mutant cows. Oh No!
-the eyeball used the power of the constelations tokill the cows and everyone lived happily ever after.
-the end"
+offset_right = 729.0
+offset_bottom = 485.0
+theme_override_fonts/font = ExtResource("3_gr4ig")
+theme_override_font_sizes/font_size = 16
+text = "Connect stars using space and make constellations. Unlock new patterns and use the power of the constellations to defeat as many enemies as you can. 
+
+left click to shoot, right click to cast completed constellation spell
+
+good luck!"
 autowrap_mode = 3
 
 [connection signal="pressed" from="ColorRect2/X" to="." method="_on_x_pressed"]
