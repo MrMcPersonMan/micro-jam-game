@@ -24,8 +24,7 @@ func _ready() -> void:
 	var mat = ShaderMaterial.new()
 	mat.shader = shader
 	$Sprite2D.material = mat
-	playerr.libraSig.connect(libra)
-	playerr.libraEndSig.connect(libraEnd)
+	
 
 func _physics_process(delta: float) -> void:
 	var player = get_tree().get_first_node_in_group("player") as Node2D
@@ -110,10 +109,4 @@ func hit(playerPosition):
 func _on_slow_timer_timeout() -> void:
 	speedMod = 1
 
-func libra():
-	speed /= 2
-
-func libraEnd():
-	if speed < normalSpeed:
-		speed*=2
 	

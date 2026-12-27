@@ -11,7 +11,7 @@ collision_layer = 13
 script = ExtResource("1_cpk8k")
 blood_texture = ExtResource("2_cpk8k")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1223944237]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1223944237 groups=["enemy"]]
 shape = SubResource("CircleShape2D_vtssv")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=928222583]
