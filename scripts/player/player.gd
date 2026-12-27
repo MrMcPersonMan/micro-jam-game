@@ -4,6 +4,10 @@ class_name Player
 
 @export var normal_texture: Texture2D
 @export var firing_texture: Texture2D
+
+@export var ghost_texture: Texture2D
+var ghost_cooldown: float = 0.0
+
 var pew = preload("res://scenes/player/shot.tscn")
 @onready var pos: Marker2D = $gun/pos
 var cooldown = true
@@ -64,6 +68,11 @@ func _physics_process(delta: float) -> void:
 
 	move_and_slide()
 	Global.playerPos = position
+	
+	ghost_cooldown -= delta
+	if velocity != Vector2.ZERO and ghost_cooldown <= 0.0:
+		spawn_ghost()
+		ghost_cooldown = 0.05
 
 func show_firing() -> void:
 	
@@ -149,6 +158,19 @@ func pisces():
 	abilitySymbol(PISCES_SYMBOL)
 	piscesSig.emit()
 	
+	
+func spawn_ghost() -> void:
+	var ghost = Sprite2D.new()
+	ghost.texture = ghost_texture
+	get_parent().add_child(ghost)
+	get_parent().move_child(ghost, get_index())
+	ghost.z_index = z_index
+	ghost.global_position = $Sprite2D.global_position
+	ghost.scale = $Sprite2D.global_scale * 0.8
+
+	var tween = ghost.create_tween()
+	tween.tween_property(ghost, "modulate:a", 0.0, 0.5)
+	tween.tween_callback(ghost.queue_free)
 
 	
 	
