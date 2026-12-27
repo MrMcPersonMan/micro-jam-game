@@ -34,6 +34,9 @@ signal start
 signal menu
 
 
+var score:int = 0
+var highScore:int = 0
+
 var currentlyCorrect = null
 
 var gamePaused:bool:
@@ -68,7 +71,15 @@ var playerXp:int:
 		else:
 			playerXp = value
 
+func addXp(xp):
+	playerXp += xp
+	score += xp
 
+func unlock_orion():
+	
+	for item in allPatterns:
+		if item.name == 'orion':
+			unlockAbility.emit(item)
 
 func _ready() -> void:
 	start.connect(fullReset)
@@ -87,6 +98,8 @@ func _ready() -> void:
 			allPatterns.append(res)
 			
 	print(allPatterns)
+
+	
 	
 func do(ability):
 	print("definatly doing ",ability)
@@ -105,7 +118,9 @@ func resume():
 	get_tree().paused = false
 
 func fullReset():
+	score = 0
 	playerHealth = 100
 	playerMaxHealth = 100
 	playerLevel = 0
 	playerXp = 0
+	unlock_orion.call_deferred()

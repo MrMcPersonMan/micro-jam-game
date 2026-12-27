@@ -17,6 +17,10 @@ func _process(delta: float) -> void:
 	pass
 
 func menu():
+	$score.text = "last score: "+str(Global.score)
+	if Global.score >= Global.highScore:
+		Global.highScore = Global.score
+		$"high score".text = "high score: "+str(Global.highScore)
 	show()
 	var game = get_parent().get_child(2)
 	game.queue_free()
