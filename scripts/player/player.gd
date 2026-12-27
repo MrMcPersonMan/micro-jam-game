@@ -14,6 +14,7 @@ var cooldown = true
 const LEO_SYMBOL = preload("uid://dfm2d8dc38pnq")
 const ARIES_SYMBOL = preload("res://icon.svg")
 const PISCES_SYMBOL = preload("uid://b20cnbkhiy4m")
+const LIBRA_SYMBOL = preload("uid://b4gkdm0w8l0hb")
 
 
 signal libraSig
@@ -122,6 +123,7 @@ func abilitySymbol(path):
 	$"../symbol/dissapearance".start()
 	
 func libra():
+	abilitySymbol(LIBRA_SYMBOL)
 	libraSig.emit()	
 	
 func leo():
@@ -160,8 +162,9 @@ func doAbilitys(ability:Global.Ability):
 	elif ability == Global.Ability.VIRGO:
 		virgo()
 	elif ability == Global.Ability.PISCES:
-		abilitySymbol(PISCES_SYMBOL)
-		piscesSig.emit()
+		pisces()
+	elif ability == Global.Ability.LIBRA:
+		libra()
 
 	
 	
