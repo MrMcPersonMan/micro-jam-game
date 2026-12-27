@@ -1,8 +1,16 @@
 [gd_scene format=3 uid="uid://bn7srydkqwpi"]
 
 [ext_resource type="Script" uid="uid://6gqitmrxnbqk" path="res://scripts/level_up.gd" id="1_s2ilj"]
-[ext_resource type="Resource" uid="uid://ctni7esvdjxo1" path="res://resources/null.tres" id="2_e1ip2"]
+[ext_resource type="Script" uid="uid://c7vpkf1tss25y" path="res://scripts/abilityResource.gd" id="2_e1ip2"]
 [ext_resource type="PackedScene" uid="uid://b0hdp8ih2d1m7" path="res://scenes/button_template.tscn" id="2_ogr62"]
+
+[sub_resource type="Resource" id="Resource_cpk8k"]
+script = ExtResource("2_e1ip2")
+name = "null"
+combo = Array[int]([0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0])
+ability = 12
+description = "there are no no abilities left"
+metadata/_custom_type_script = "uid://c7vpkf1tss25y"
 
 [node name="level up screen" type="Control" unique_id=1187737402]
 layout_mode = 3
@@ -12,7 +20,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_s2ilj")
-nullAbility = ExtResource("2_e1ip2")
+nullAbility = SubResource("Resource_cpk8k")
 
 [node name="Label" type="Label" parent="." unique_id=1855674950]
 layout_mode = 1
