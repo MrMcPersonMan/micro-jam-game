@@ -57,7 +57,12 @@ func newPoint(rootPos,actualPos) -> bool:
 			print("other: ",local-previusPointPos)
 			reset()
 			Global.cannot_connect.emit()
-			return false
+			previusPointPos = local
+			line.add_point(actualPos)
+			line2.add_point(actualPos)
+			
+			
+			return true
 	
 	previusPointPos = local
 	line.add_point(actualPos)
