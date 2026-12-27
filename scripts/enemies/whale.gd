@@ -6,12 +6,12 @@ extends CharacterBody2D
 @export var blood_texture: Texture2D
 var normalSpeed = 50
 @export var speed: float = 100
-@export var stop_distance: float = 100.0
-@export var damage: int = 120
+@export var stop_distance: float = 200.0
+@export var damage: int = 25
 @export var attack_range: float = 40.0
 @export var charge_range: float = 1000
 @export var attack_delay: float = 1.0
-@export var charge_delay: float = 5.0
+@export var charge_delay: float = 3.0
 @export var health: int = 150
 @export var knockback_force: float = 300.0
 
@@ -52,7 +52,7 @@ func _physics_process(delta: float) -> void:
 		
 
 		if distance > stop_distance:
-			print(distance, " / ", charge_range)
+			#print(distance, " / ", charge_range)
 			velocity = global_position.direction_to(player.global_position) * speed*speedMod * (0.5 if Input.is_action_pressed("place") else 1.0)
 		else:
 			velocity = Vector2.ZERO
