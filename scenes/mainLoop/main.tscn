@@ -18,9 +18,17 @@ collision_layer = 4
 [node name="symbol" parent="." unique_id=1115980853 instance=ExtResource("4_gci7s")]
 
 [node name="dissapearance" type="Timer" parent="symbol" unique_id=695742388]
+one_shot = true
 
 [node name="cowEnemy" parent="." unique_id=503792970 instance=ExtResource("2_jk2n2")]
 position = Vector2(100, 0)
+speed = null
+stop_distance = null
+damage = null
+attack_range = null
+attack_delay = null
+health = null
+knockback_force = null
 
 [node name="spawner" type="Node2D" parent="." unique_id=364074027]
 script = ExtResource("4_k6y3b")
@@ -37,3 +45,6 @@ layer = -9
 offset_right = 1635.0
 offset_bottom = 1088.0
 color = Color(0, 0, 0, 1)
+
+[connection signal="libraSig" from="player" to="cowEnemy" method="_on_player_libra_sig"]
+[connection signal="timeout" from="symbol/dissapearance" to="symbol" method="_on_dissapearance_timeout"]

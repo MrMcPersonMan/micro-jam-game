@@ -21,3 +21,4 @@ scale = Vector2(0.32122016, 0.32122016)
 texture = ExtResource("2_auru2")
 
 [node name="Dissapearance" type="Timer" parent="." unique_id=1123904988]
+one_shot = true
