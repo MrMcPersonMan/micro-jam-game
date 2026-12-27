@@ -1,10 +1,14 @@
 extends Node2D
-
+class_name  Star
 const offsetRange = 30
+
+
 
 @onready var marker = $rotater/offset
 @onready var outline = $rotater/offset/Sprite2D2
 @onready var rotater = $rotater
+@onready var star = $rotater/offset/Sprite2D
+@onready var layer := get_parent() as TileMapLayer
 var touchingPlayer:bool = false
 var partOfPath:bool=false
 
@@ -15,11 +19,10 @@ func _ready() -> void:
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
+func _process(_delta: float) -> void:
 	if Input.is_action_just_pressed("place") and touchingPlayer:
-		var layer := get_parent() as TileMapLayer
 		if layer:
-			layer.newPoint(position,marker.global_position)
+			collour(layer.newPoint(position,marker.global_position))
 	
 	#move stars slightly will mess up lines
 	#rotater.rotate(delta * 0.1)
@@ -31,7 +34,13 @@ func _on_area_2d_area_entered(_area: Area2D) -> void:
 	touchingPlayer = true
 	outline.show()
 
+func collour(connected:bool):
+	if connected:
+		print("editing material")
+		star.set_instance_shader_parameter("color", layer.connectedCol)
 
+func resetCol():
+	star.set_instance_shader_parameter("color", layer.baseCol)
 
 
 

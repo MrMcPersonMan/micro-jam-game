@@ -9,7 +9,7 @@ uniform float shift: hint_range(0.0, 1.0, 0.1) = 0.3;
 
 uniform float size:hint_range(0.0, 10.0, 0.01) = 0.3;
 
-uniform vec4 color: source_color = vec4(0.5,0.3,0.1,1.0);
+instance uniform vec4 color: source_color = vec4(0.352,0.162,0.019,1.0);
 
 uniform float mask: hint_range(0.0, 1.0, 0.1) = 0.5;
 

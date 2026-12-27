@@ -1,5 +1,8 @@
 extends TileMapLayer
 
+@export var baseCol:Color
+@export var connectedCol:Color
+
 @export var probability:float = 0.5
 @export var load_radius: int = 3
 @export var line:Line2D
@@ -17,7 +20,10 @@ const DOWN = Vector2i(0,1)
 var loaded_cells: Dictionary = {}
 var last_player_cell: Vector2i = Vector2i(999999, 999999)
 
-func newPoint(rootPos,actualPos):
+func _ready() -> void:
+	reset()
+
+func newPoint(rootPos,actualPos) -> bool:
 	
 	print("previus point")
 	
@@ -27,7 +33,7 @@ func newPoint(rootPos,actualPos):
 		previusPointPos = local
 		line.add_point(actualPos)
 		line2.add_point(actualPos)
-		return
+		return true
 	
 	print("local: ",local)
 	print("previus: ",previusPointPos)
@@ -46,19 +52,18 @@ func newPoint(rootPos,actualPos):
 			directionList.append(local-previusPointPos)
 		Vector2i(0,0):
 			print("same")
-			return
+			return false
 		_:
 			print("other: ",local-previusPointPos)
-			directionList = []
-			previusPointPos = null
-			line.clear_points()
-			line2.clear_points()
+			reset()
 			Global.cannot_connect.emit()
-			return
+			return false
 	
 	previusPointPos = local
 	line.add_point(actualPos)
 	line2.add_point(actualPos)
+	
+	return true
 		
 
 func _process(_delta: float) -> void:
@@ -102,6 +107,8 @@ func reset():
 	previusPointPos = null
 	line.clear_points()
 	line2.clear_points()
-	
+	for child in get_children():
+		if child is Star:
+			child.resetCol()
 	
 	

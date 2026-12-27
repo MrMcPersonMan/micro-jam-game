@@ -8,12 +8,12 @@
 
 [node name="root" type="Node2D" unique_id=827616511]
 
+[node name="StarGrid" parent="." unique_id=2125953010 instance=ExtResource("3_bqmtp")]
+tile_map_data = PackedByteArray(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0)
+
 [node name="player" parent="." unique_id=86046644 instance=ExtResource("1_u5pbm")]
 
 [node name="cowEnemy" parent="." unique_id=503792970 instance=ExtResource("2_jk2n2")]
-
-[node name="StarGrid" parent="." unique_id=2125953010 instance=ExtResource("3_bqmtp")]
-tile_map_data = PackedByteArray(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0)
 
 [node name="spawner" type="Node2D" parent="." unique_id=364074027]
 script = ExtResource("4_k6y3b")
@@ -22,3 +22,11 @@ enemy_scene = ExtResource("2_jk2n2")
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=340524415]
 
 [node name="ui" parent="CanvasLayer" unique_id=1927062866 instance=ExtResource("5_jk2n2")]
+
+[node name="CanvasLayer2" type="CanvasLayer" parent="." unique_id=830370745]
+layer = -9
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer2" unique_id=1670610620]
+offset_right = 1635.0
+offset_bottom = 1088.0
+color = Color(0, 0, 0, 1)
