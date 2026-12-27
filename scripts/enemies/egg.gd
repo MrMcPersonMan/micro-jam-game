@@ -1,7 +1,7 @@
 extends Area2D
 
 var SPEED = 2.5
-var damage = 5
+var damage = 3
 var direction: Vector2
 
 func _ready() -> void:

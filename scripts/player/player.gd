@@ -40,6 +40,10 @@ func _ready() -> void:
 
 	
 func _physics_process(delta: float) -> void:
+	acceleration = 8.0*speedMult
+	maxSpeed = 600*speedMult
+	minSpeed = 5*speedMult
+	
 	var mouse = get_global_mouse_position()
 	$Sprite2D.look_at(mouse)
 	$Sprite2D.flip_v = mouse.x < global_position.x
@@ -121,6 +125,10 @@ func _on_hurtbox_body_entered(body: Node2D) -> void:
 	print("damaged by: ",body)
 	Global.playerHealth -= body.hit(position)
 	
+func _on_hurtbox_area_entered(area: Area2D) -> void:
+	if area.has_method("hit"):
+		Global.playerHealth -= area.hit(position)
+	
 func abilitySymbol(path):
 	$"../symbol".texture = path
 	$"../symbol".position = global_position
@@ -138,6 +146,7 @@ func leo():
 	damageMult *= 2
 	resistanceMult *= 2
 	$leoTimer.start()
+	modulate = "ff0000"
 	
 	
 @export var ram_scene: PackedScene
@@ -208,6 +217,8 @@ func _on_leo_timer_timeout() -> void:
 	speedMult /= 2
 	damageMult /= 2
 	resistanceMult /= 2
+	modulate = "ffffff"
+	
 	
 
 

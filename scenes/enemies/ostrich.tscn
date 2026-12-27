@@ -20,7 +20,7 @@ scale = Vector2(1.28125, 1.235491)
 texture = ExtResource("2_clwt3")
 
 [node name="slowTimer" type="Timer" parent="." unique_id=541201591]
-wait_time = 10.0
+wait_time = 25.0
 one_shot = true
 
 [node name="shootStart" type="Timer" parent="." unique_id=1906557025]

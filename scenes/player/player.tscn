@@ -97,7 +97,7 @@ shape = SubResource("CircleShape2D_6cks8")
 texture = ExtResource("3_gmlin")
 
 [node name="leoTimer" type="Timer" parent="." unique_id=1234841769]
-wait_time = 5.0
+wait_time = 20.0
 one_shot = true
 
 [node name="fishspawner" type="Node2D" parent="." unique_id=1890563670]
@@ -112,6 +112,7 @@ one_shot = true
 
 [connection signal="piscesSig" from="." to="fishspawner" method="_on_player_pisces_sig"]
 [connection signal="timeout" from="cooldown" to="." method="_on_cooldown_timeout"]
+[connection signal="area_entered" from="hurtbox" to="." method="_on_hurtbox_area_entered"]
 [connection signal="body_entered" from="hurtbox" to="." method="_on_hurtbox_body_entered"]
 [connection signal="body_exited" from="hurtbox" to="." method="_on_hurtbox_body_exited"]
 [connection signal="timeout" from="leoTimer" to="." method="_on_leo_timer_timeout"]
