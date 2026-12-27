@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://78qer7jsrx4a"]
+
+[ext_resource type="Texture2D" uid="uid://i47resryo13h" path="res://icon.svg" id="1_1q3w3"]
+[ext_resource type="Script" uid="uid://c1kpsu1tjbctf" path="res://scenes/ram.gd" id="1_e104g"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_e104g"]
+
+[node name="Ram" type="Area2D" unique_id=1262819055]
+scale = Vector2(-7.0175695, 6.251087)
+collision_layer = 2
+script = ExtResource("1_e104g")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=543862921]
+shape = SubResource("RectangleShape2D_e104g")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=481071003]
+scale = Vector2(0.16378167, 0.16378167)
+texture = ExtResource("1_1q3w3")
+
+[node name="Disappear" type="Timer" parent="." unique_id=113277865]
+wait_time = 0.3
+one_shot = true
+
+[connection signal="timeout" from="Disappear" to="." method="_on_dissapear_timeout"]

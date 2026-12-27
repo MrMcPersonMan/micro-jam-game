@@ -8,6 +8,8 @@ var pew = preload("res://scenes/player/shot.tscn")
 @onready var pos: Marker2D = $gun/pos
 var cooldown = true
 const LEO_SYMBOL = preload("uid://dfm2d8dc38pnq")
+const ARIES_SYMBOL = preload("res://icon.svg")
+
 
 var speedMult = 1
 var acceleration = 15.0
@@ -108,4 +110,19 @@ func leo():
 	damageMult *= 2
 	resistanceMult *= 2
 	modulate = "ff0000"
+	
+@export var ram_scene: PackedScene
+
+func aries():
+	abilitySymbol(ARIES_SYMBOL)
+
+	var ram = ram_scene.instantiate()
+	ram.direction = (get_global_mouse_position() - global_position).normalized()
+	ram.global_position = global_position
+	$"..".add_child(ram)
+	
+func _unhandled_input(event: InputEvent) -> void:
+	if event is InputEventKey and event.pressed and event.keycode == KEY_R:
+		aries()
+	
 	

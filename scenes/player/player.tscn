@@ -4,6 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://cwpvgkiewctgt" path="res://scenes/player/gun.tscn" id="2_dovo2"]
 [ext_resource type="Texture2D" uid="uid://b3pryan666p7m" path="res://assets/images/eye3.png" id="3_gmlin"]
 [ext_resource type="Texture2D" uid="uid://b77c6glaun5co" path="res://assets/images/eyeFiring.png" id="3_lvxji"]
+[ext_resource type="PackedScene" uid="uid://78qer7jsrx4a" path="res://scenes/ram.tscn" id="4_p47bc"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_jmth4"]
 radius = 11.0
@@ -35,6 +36,7 @@ height = 26.0
 script = ExtResource("1_u63mc")
 normal_texture = ExtResource("3_gmlin")
 firing_texture = ExtResource("3_lvxji")
+ram_scene = ExtResource("4_p47bc")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=91315085]
 position = Vector2(0, 1)

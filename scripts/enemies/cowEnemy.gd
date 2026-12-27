@@ -36,7 +36,7 @@ func _physics_process(delta: float) -> void:
 		velocity = Vector2.ZERO
 
 	velocity += knockback
-	knockback = knockback.move_toward(Vector2.ZERO, 1500.0 * delta)
+	knockback = knockback.move_toward(Vector2.ZERO, 500.0 * delta)
 	move_and_slide()
 
 	cooldown -= delta
@@ -44,19 +44,19 @@ func _physics_process(delta: float) -> void:
 		player.take_damage(damage)
 		cooldown = attack_delay
 
-func take_hit(hit_direction: Vector2) -> void:
+func take_hit(hit_direction: Vector2, force_multiplier: float = 1.0) -> void:
+	
 	health -= 1
-	if health <= 0:
-		queue_free()
 	if health <= 0:
 		spawn_blood()
 		queue_free()
-		Global.playerXp += 1
 		return
 
-	knockback = hit_direction.normalized() * knockback_force
+	knockback = hit_direction.normalized() * knockback_force * force_multiplier
 	$Sprite2D.material.set_shader_parameter("flash", 1.0)
 	create_tween().tween_property($Sprite2D.material, "shader_parameter/flash", 0.0, 0.15)
+
+
 func spawn_blood() -> void:
 	var blood = CPUParticles2D.new()
 	blood.one_shot = true

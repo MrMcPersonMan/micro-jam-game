@@ -13,7 +13,7 @@ func _physics_process(_delta: float) -> void:
 
 func _on_body_entered(body: Node2D) -> void:
 	if body.has_method("take_hit"):
-		body.take_hit(direction)
+		body.take_hit(direction, 0.8)
 		queue_free()
 
 func _on_dissapearance_timeout() -> void:
