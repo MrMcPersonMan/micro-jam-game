@@ -4,9 +4,10 @@
 [ext_resource type="Texture2D" uid="uid://d0hcssbmrmwf6" path="res://assets/images/laser.png" id="2_auru2"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_auru2"]
-size = Vector2(40, 2)
+size = Vector2(14, 14)
 
 [node name="shot" type="Area2D" unique_id=1163610078]
+z_index = -2
 collision_layer = 0
 collision_mask = 4
 script = ExtResource("1_auru2")

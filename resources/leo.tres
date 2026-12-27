@@ -1,9 +1,10 @@
 [gd_resource type="Resource" script_class="SpecialAbility" format=3 uid="uid://cvaku8fo318vh"]
 
-[ext_resource type="Script" uid="uid://c7vpkf1tss25y" path="res://scripts/abilityResource.gd" id="1_wkru7"]
+[ext_resource type="Script" uid="uid://c7vpkf1tss25y" path="res://scripts/abilityResource.gd" id="1_a4gc2"]
 
 [resource]
-script = ExtResource("1_wkru7")
+script = ExtResource("1_a4gc2")
 name = "leo"
 combo = Array[int]([3, 0, 2, 1])
+description = "leo is a lion"
 metadata/_custom_type_script = "uid://c7vpkf1tss25y"

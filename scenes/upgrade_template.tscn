@@ -1,0 +1,57 @@
+[gd_scene format=3 uid="uid://blpey8l0ua2fu"]
+
+[ext_resource type="Script" uid="uid://cqjvr6it1sd6p" path="res://scripts/upgrade_template.gd" id="1_82lir"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4qwij"]
+bg_color = Color(0.48677343, 0.6347463, 0.62157804, 1)
+
+[node name="upgradeTemplate" type="Panel" unique_id=1410256662]
+custom_minimum_size = Vector2(150, 100)
+anchors_preset = -1
+anchor_right = 0.13000001
+anchor_bottom = 0.15400001
+offset_right = 0.23999023
+offset_bottom = 0.20799255
+theme_override_styles/panel = SubResource("StyleBoxFlat_4qwij")
+script = ExtResource("1_82lir")
+
+[node name="Label" type="Label" parent="." unique_id=197715298]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 3.0
+offset_right = -1.0
+offset_bottom = -84.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 11
+text = "example"
+horizontal_alignment = 1
+
+[node name="Label2" type="Label" parent="." unique_id=303239050]
+custom_minimum_size = Vector2(70, 0)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 74.0
+offset_top = 17.0
+offset_right = -5.0
+offset_bottom = -6.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 7
+text = "a brief description of what the powerup does"
+autowrap_mode = 2
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=591042731]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 20.0
+offset_right = -79.0
+offset_bottom = -5.0
+grow_horizontal = 2
+grow_vertical = 2
