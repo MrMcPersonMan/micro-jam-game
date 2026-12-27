@@ -7,8 +7,9 @@
 [resource]
 script = ExtResource("1_a4gc2")
 name = "leo"
-combo = Array[int]([0])
-description = "leo is a lion"
+combo = Array[int]([1, 1, 2, 1])
+description = "temporary speed and damage boost
+"
 image = ExtResource("3_yjis4")
 icon = ExtResource("1_s3afc")
 metadata/_custom_type_script = "uid://c7vpkf1tss25y"
