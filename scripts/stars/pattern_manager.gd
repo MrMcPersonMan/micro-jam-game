@@ -26,7 +26,8 @@ func handlePattern(list:Array):
 	for abil in Global.unlockedPatterns:
 		if abil.patternList == list:
 			abil.execute()
-			return
+		else:
+			print(abil.patternList," is not ",list)
 
 	Global.incorrect.emit()
 
@@ -34,5 +35,5 @@ func checkPattern(pattern:Array):
 	for abil in Global.unlockedPatterns:
 		if abil.patternList == pattern and not abil.onCooldown:
 			Global.currentlyCorrect = abil
-			return
+
 	Global.currentlyCorrect = null

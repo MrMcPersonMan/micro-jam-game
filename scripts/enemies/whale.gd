@@ -52,7 +52,7 @@ func _physics_process(delta: float) -> void:
 		
 
 		if distance > stop_distance:
-			print(distance, " / ", charge_range)
+			#print(distance, " / ", charge_range)
 			velocity = global_position.direction_to(player.global_position) * speed*speedMod * (0.5 if Input.is_action_pressed("place") else 1.0)
 		else:
 			velocity = Vector2.ZERO
