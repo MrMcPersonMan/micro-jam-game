@@ -8,8 +8,8 @@ var pew = preload("res://scenes/player/shot.tscn")
 @onready var pos: Marker2D = $gun/pos
 var cooldown = true
 const LEO_SYMBOL = preload("uid://dfm2d8dc38pnq")
-const LIBRA_SYMBOL = preload("uid://b4gkdm0w8l0hb")
-const PISCES_SYMBOL = preload("uid://b20cnbkhiy4m")
+const ARIES_SYMBOL = preload("res://icon.svg")
+
 
 signal libraEndSig
 signal libraSig
@@ -121,27 +121,18 @@ func leo():
 	modulate = "ff0000"
 	$timer_container/leo_timer.start()
 	
-func libra():
-	abilitySymbol(LIBRA_SYMBOL)
-	libraSig.emit()
-	$timer_container/libra_timer.start()
+@export var ram_scene: PackedScene
+
+func aries():
+	abilitySymbol(ARIES_SYMBOL)
+
+	var ram = ram_scene.instantiate()
+	ram.direction = (get_global_mouse_position() - global_position).normalized()
+	ram.global_position = global_position
+	$"..".add_child(ram)
 	
-func pisces():
-	abilitySymbol(PISCES_SYMBOL)
-	piscesSig.emit()
-
-func _on_libra_timer_timeout() -> void:
-	libraEndSig.emit()
-
-
-func _on_leo_timer_timeout() -> void:
-	speedMult /= 2
-	damageMult /= 2
-	resistanceMult /= 2
-	modulate = "ffffff"
+func _unhandled_input(event: InputEvent) -> void:
+	if event is InputEventKey and event.pressed and event.keycode == KEY_R:
+		aries()
 	
 	
-
-
-func _on_pisces_timer_timeout() -> void:
-	piscesSig.emit()
