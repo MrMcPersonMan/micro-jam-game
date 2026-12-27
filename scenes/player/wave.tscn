@@ -4,6 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://oseubohrgorv" path="res://assets/images/shockwave.png" id="1_h5eop"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_gci7s"]
+radius = 12.0
 
 [node name="wave" type="Area2D" unique_id=292396979]
 script = ExtResource("1_b4i4h")
