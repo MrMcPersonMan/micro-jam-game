@@ -29,10 +29,15 @@ func spawn_enemy() -> void:
 	
 	var enemy
 	var offset
-	if whaleFrequencyCurve.sample(map_to_unit_rational(Global.score,30)) > randf():
+	
+	var randomVal = randf()
+	var amountForWhale = whaleFrequencyCurve.sample(map_to_unit_rational(Global.score,30))
+	var amountForOst = ostrichFrequencyCurve.sample(map_to_unit_rational(Global.score,30))
+	
+	if  amountForWhale > randomVal:
 		enemy = enemy_scene3.instantiate()
 		offset = Vector2.from_angle(randf() * TAU) * spawn_distance
-	elif ostrichFrequencyCurve.sample(map_to_unit_rational(Global.score,30)) > randf():
+	elif  amountForOst > randomVal:
 		enemy = enemy_scene2.instantiate()
 		offset = Vector2.from_angle(randf() * TAU) * spawn_distance
 	else:
