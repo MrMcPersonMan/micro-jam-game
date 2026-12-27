@@ -67,7 +67,7 @@ expand_mode = 1
 stretch_mode = 5
 
 [node name="Timer" type="Timer" parent="." unique_id=186251521]
-wait_time = 10.0
+wait_time = 7.0
 one_shot = true
 
 [node name="ProgressBar" type="ProgressBar" parent="." unique_id=1019819569]

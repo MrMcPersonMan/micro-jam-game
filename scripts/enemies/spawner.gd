@@ -4,7 +4,6 @@ class_name spawner
 const enemy_scene1 = preload("res://scenes/enemies/cowEnemy.tscn")
 const enemy_scene2 = preload("res://scenes/enemies/ostrich.tscn")
 const enemy_scene3 = preload("res://scenes/enemies/whale.tscn")
->>>>>>> 44df97e976ad090516d579421ca652b6562ec627
 @export var spawn_delay: float = 2.0
 @export var spawn_distance: float = 500.0
 
