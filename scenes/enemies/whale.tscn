@@ -2,14 +2,8 @@
 
 [ext_resource type="Script" uid="uid://dycqqxvywu1cw" path="res://scripts/enemies/whale.gd" id="1_wal1b"]
 [ext_resource type="Texture2D" uid="uid://deove2smig1md" path="res://assets/images/whale.png" id="2_igtnu"]
-
-
-
-
-
 [ext_resource type="Texture2D" uid="uid://bjqcesyny2xig" path="res://assets/images/whaleCharge.png" id="3_gulhq"]
 [ext_resource type="Texture2D" uid="uid://c8foyfad7tvdy" path="res://assets/images/whaleBlood.png" id="4_fe207"]
-
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_wal1b"]
 radius = 97.94958
@@ -42,17 +36,17 @@ rotation = 1.5387144
 shape = SubResource("CapsuleShape2D_wal1b")
 
 [node name="charging-timer" type="Timer" parent="." unique_id=692464393]
-wait_time = 0.5
-one_shot = true
-
-[node name="slowTimer" type="Timer" parent="." unique_id=582318633]
-
-[node name="Chargingtimer2" type="Timer" parent="." unique_id=2143494188]
 wait_time = 1.5
 one_shot = true
 
+[node name="slowTimer" type="Timer" parent="." unique_id=582318633]
+wait_time = 25.0
+
+[node name="Chargingtimer2" type="Timer" parent="." unique_id=2143494188]
+wait_time = 2.0
+one_shot = true
+
 [node name="chargingtimer3" type="Timer" parent="." unique_id=914003274]
-wait_time = 0.5
 one_shot = true
 
 [connection signal="timeout" from="charging-timer" to="." method="_on_chargingtimer_timeout"]
