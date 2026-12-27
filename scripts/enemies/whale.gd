@@ -11,7 +11,7 @@ var normalSpeed = 50
 @export var attack_range: float = 40.0
 @export var charge_range: float = 1000
 @export var attack_delay: float = 1.0
-@export var charge_delay: float = 2.0
+@export var charge_delay: float = 3.0
 @export var health: int = 150
 @export var knockback_force: float = 300.0
 

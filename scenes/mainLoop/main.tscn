@@ -60,3 +60,4 @@ color = Color(0, 0, 0, 1)
 
 [node name="Whale" parent="." unique_id=997799099 instance=ExtResource("10_bqvtg")]
 scale = Vector2(0.37957287, 0.37957287)
+collision_layer = 12
