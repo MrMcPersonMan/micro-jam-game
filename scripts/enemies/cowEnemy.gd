@@ -12,7 +12,10 @@ extends CharacterBody2D
 var cooldown: float = 0.0
 var knockback: Vector2 = Vector2.ZERO
 
+var speedMod = 1
+
 func _ready() -> void:
+	Global.doAbility.connect(doAbilitys)
 	var shader = Shader.new()
 	shader.code = "shader_type canvas_item; uniform float flash = 0.0; void fragment() { COLOR.rgb = mix(COLOR.rgb, vec3(1.0), flash); }"
 	var mat = ShaderMaterial.new()
@@ -31,7 +34,7 @@ func _physics_process(delta: float) -> void:
 	var distance = global_position.distance_to(player.global_position)
 
 	if distance > stop_distance:
-		velocity = global_position.direction_to(player.global_position) * speed
+		velocity = global_position.direction_to(player.global_position) * speed*speedMod
 	else:
 		velocity = Vector2.ZERO
 
@@ -57,6 +60,11 @@ func take_hit(hit_direction: Vector2,damage, force_multiplier: float = 1.0,) -> 
 	$Sprite2D.material.set_shader_parameter("flash", 1.0)
 	create_tween().tween_property($Sprite2D.material, "shader_parameter/flash", 0.0, 0.15)
 
+
+func doAbilitys(ability:Global.Ability):
+	if ability == Global.Ability.LIBRA:
+		speedMod = 0.5
+		$slowTimer.start()
 
 func spawn_blood() -> void:
 	var blood = CPUParticles2D.new()
@@ -90,3 +98,7 @@ func hit(playerPosition):
 	create_tween().tween_property($Sprite2D.material, "shader_parameter/flash", 0.0, 0.15)
 	
 	return 5
+
+
+func _on_slow_timer_timeout() -> void:
+	speedMod = 1
