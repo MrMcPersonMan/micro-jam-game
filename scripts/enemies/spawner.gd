@@ -7,7 +7,7 @@ extends Node2D
 func _ready() -> void:
 	var timer = Timer.new()
 	timer.wait_time = spawn_delay
-	#timer.autostart = true
+	timer.autostart = true
 	timer.timeout.connect(spawn_enemy)
 	add_child(timer)
 

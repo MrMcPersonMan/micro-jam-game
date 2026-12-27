@@ -1,15 +1,33 @@
 extends Control
 
-
+@export var nullAbility:SpecialAbility
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	hide()
-
-
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
 	Global.upgradeScreen.connect(display)
-	var upgrades:Array[SpecialAbility] = Global.getUpgrades()
+
+
+
 
 func display():
 	show()
+	
+	var possibleUpgrades = Global.getUpgrades()
+	
+	if len(possibleUpgrades) < 4:
+		for i in range(4 - len(possibleUpgrades)):
+			possibleUpgrades.append(nullAbility)
+			
+	possibleUpgrades.shuffle()
+	
+	$"button template".setup(possibleUpgrades.pop_back())
+	$"button template2".setup(possibleUpgrades.pop_back())
+	$"button template3".setup(possibleUpgrades.pop_back())
+	$"button template4".setup(possibleUpgrades.pop_back())
+	
+func resume():
+	hide()
+	Global.finishedUpgrade.emit()
+
+
+	
