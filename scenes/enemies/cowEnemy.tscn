@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://jnurtbn8oeqc" path="res://scripts/enemies/cowEnemy.gd" id="1_cpk8k"]
 [ext_resource type="Texture2D" uid="uid://b1xqf72mhifle" path="res://assets/images/greenBlood.png" id="2_cpk8k"]
-[ext_resource type="Texture2D" uid="uid://bdh008n78to3i" path="res://assets/images/cow.png" id="3_6mnih"]
+[ext_resource type="Texture2D" uid="uid://csw2ns0g2tdgb" path="res://assets/images/cowThrusting.png" id="3_cpk8k"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_vtssv"]
 
@@ -15,6 +15,6 @@ blood_texture = ExtResource("2_cpk8k")
 shape = SubResource("CircleShape2D_vtssv")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=928222583]
-position = Vector2(-3.5527137e-15, -5)
+position = Vector2(-11.999998, -2)
 scale = Vector2(0.875, 0.84375)
-texture = ExtResource("3_6mnih")
+texture = ExtResource("3_cpk8k")

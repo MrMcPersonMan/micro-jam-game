@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://41m3o8ge7y3e" path="res://scripts/player/player.gd" id="1_u63mc"]
 [ext_resource type="PackedScene" uid="uid://cwpvgkiewctgt" path="res://scenes/player/gun.tscn" id="2_dovo2"]
 [ext_resource type="Texture2D" uid="uid://b3pryan666p7m" path="res://assets/images/eye3.png" id="3_gmlin"]
+[ext_resource type="Texture2D" uid="uid://b77c6glaun5co" path="res://assets/images/eyeFiring.png" id="3_lvxji"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_jmth4"]
 radius = 11.0
@@ -32,6 +33,8 @@ height = 26.0
 
 [node name="player" type="CharacterBody2D" unique_id=86046644 groups=["player"]]
 script = ExtResource("1_u63mc")
+normal_texture = ExtResource("3_gmlin")
+firing_texture = ExtResource("3_lvxji")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=91315085]
 position = Vector2(0, 1)

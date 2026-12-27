@@ -2,6 +2,8 @@ extends CharacterBody2D
 
 class_name Player
 
+@export var normal_texture: Texture2D
+@export var firing_texture: Texture2D
 var pew = preload("res://scenes/player/shot.tscn")
 @onready var pos: Marker2D = $gun/pos
 var cooldown = true
@@ -53,6 +55,12 @@ func _physics_process(delta: float) -> void:
 
 	move_and_slide()
 	Global.playerPos = position
+
+func show_firing() -> void:
+	
+	$Sprite2D.texture = firing_texture
+	await get_tree().create_timer(0.1).timeout
+	$Sprite2D.texture = normal_texture
 	
 	
 func _process(delta: float) -> void:
@@ -73,6 +81,7 @@ func shoot():
 	$"..".add_child(shot)
 	$cooldown.start()
 	cooldown = false
+	show_firing()
 
 
 
