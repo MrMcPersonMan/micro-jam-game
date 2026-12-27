@@ -18,3 +18,9 @@ shape = SubResource("CircleShape2D_vtssv")
 position = Vector2(-11.999998, -2)
 scale = Vector2(0.875, 0.84375)
 texture = ExtResource("3_cpk8k")
+
+[node name="slowTimer" type="Timer" parent="." unique_id=541201591]
+wait_time = 10.0
+one_shot = true
+
+[connection signal="timeout" from="slowTimer" to="." method="_on_slow_timer_timeout"]

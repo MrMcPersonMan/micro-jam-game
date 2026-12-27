@@ -31,7 +31,9 @@ func findTarget():
 			minDist = distance
 			index = count
 		count += 1
-	return(enemies[index])
+	if len(enemies) > 0:
+		
+		return(enemies[index])
 
 func _on_die_timeout() -> void:
 	queue_free()

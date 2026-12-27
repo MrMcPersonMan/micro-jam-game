@@ -16,7 +16,9 @@ func _physics_process(_delta: float) -> void:
 func _on_body_entered(body: Node2D) -> void:
 	if body.has_method("take_hit") and not already_hit.has(body):
 		already_hit.append(body)
+
 		body.take_hit(direction, 20, 3.0)
+
 
 func _on_disappear_timeout() -> void:
 	queue_free()

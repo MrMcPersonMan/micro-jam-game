@@ -12,7 +12,10 @@ extends CharacterBody2D
 var cooldown: float = 0.0
 var knockback: Vector2 = Vector2.ZERO
 
+var speedMod = 1
+
 func _ready() -> void:
+	Global.doAbility.connect(doAbilitys)
 	var shader = Shader.new()
 	shader.code = "shader_type canvas_item; uniform float flash = 0.0; void fragment() { COLOR.rgb = mix(COLOR.rgb, vec3(1.0), flash); }"
 	var mat = ShaderMaterial.new()
@@ -31,7 +34,7 @@ func _physics_process(delta: float) -> void:
 	var distance = global_position.distance_to(player.global_position)
 
 	if distance > stop_distance:
-		velocity = global_position.direction_to(player.global_position) * speed
+		velocity = global_position.direction_to(player.global_position) * speed*speedMod * (0.5 if Input.is_action_pressed("place") else 1.0)
 	else:
 		velocity = Vector2.ZERO
 
@@ -57,6 +60,11 @@ func take_hit(hit_direction: Vector2,damage, force_multiplier: float = 1.0,) -> 
 	$Sprite2D.material.set_shader_parameter("flash", 1.0)
 	create_tween().tween_property($Sprite2D.material, "shader_parameter/flash", 0.0, 0.15)
 
+
+func doAbilitys(ability:Global.Ability):
+	if ability == Global.Ability.LIBRA:
+		speedMod = 0.5
+		$slowTimer.start()
 
 func spawn_blood() -> void:
 	var blood = CPUParticles2D.new()
@@ -84,9 +92,16 @@ func spawn_blood() -> void:
 
 
 func hit(playerPosition):
+	show()
+	scale = Vector2(5,5)
 	var hit_direction = position - playerPosition
 	knockback = hit_direction.normalized() * knockback_force
 	$Sprite2D.material.set_shader_parameter("flash", 1.0)
 	create_tween().tween_property($Sprite2D.material, "shader_parameter/flash", 0.0, 0.15)
+	print("damaging player ",position)
 	
 	return 5
+
+
+func _on_slow_timer_timeout() -> void:
+	speedMod = 1

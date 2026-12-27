@@ -3,7 +3,9 @@
 [ext_resource type="Script" uid="uid://baynl0hgllxuh" path="res://scripts/mainloop/home_screen.gd" id="1_ei0ng"]
 [ext_resource type="PackedScene" uid="uid://cyo627n4jkyep" path="res://scenes/mainLoop/home screen/credits.tscn" id="2_q5e3r"]
 [ext_resource type="PackedScene" uid="uid://cnfanm0vujahj" path="res://scenes/mainLoop/home screen/settings.tscn" id="4_bsyev"]
+[ext_resource type="Texture2D" uid="uid://csw2ns0g2tdgb" path="res://assets/images/cowThrusting.png" id="5_t6frm"]
 [ext_resource type="PackedScene" uid="uid://053u5qic56cd" path="res://scenes/mainLoop/home screen/story.tscn" id="6_qxq1d"]
+[ext_resource type="Texture2D" uid="uid://b3pryan666p7m" path="res://assets/images/eye3.png" id="6_y415v"]
 
 [node name="Home Screen" type="Node2D" unique_id=376081883]
 script = ExtResource("1_ei0ng")
@@ -87,6 +89,18 @@ resize_font_to_fit = true
 [node name="settings" parent="." unique_id=1169092446 instance=ExtResource("4_bsyev")]
 
 [node name="story" parent="." unique_id=1425111730 instance=ExtResource("6_qxq1d")]
+
+[node name="cowGraphic" type="Sprite2D" parent="." unique_id=373110782]
+position = Vector2(171, 428)
+rotation = -0.56662565
+scale = Vector2(5.8125, 5.8125)
+texture = ExtResource("5_t6frm")
+
+[node name="playerGraphic" type="Sprite2D" parent="." unique_id=75941153]
+position = Vector2(944, 343.99997)
+rotation = 0.44518676
+scale = Vector2(-5.6783495, 5.8345165)
+texture = ExtResource("6_y415v")
 
 [connection signal="credits" from="." to="credits" method="_on_home_screen_credits"]
 [connection signal="settings" from="." to="settings" method="_on_home_screen_settings"]

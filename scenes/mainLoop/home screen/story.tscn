@@ -32,4 +32,14 @@ position = Vector2(23.50003, 18.499998)
 scale = Vector2(1.4687507, 1.1562499)
 texture = ExtResource("2_galj4")
 
+[node name="Label" type="Label" parent="." unique_id=2034978762]
+offset_left = 474.0
+offset_top = 152.0
+offset_right = 734.0
+offset_bottom = 487.0
+text = "the magic floating eyeball was randomely floating in space but then it saw some mutant cows. Oh No!
+the eyeball used the power of the constelations tokill the cows and everyone lived happily ever after.
+the end"
+autowrap_mode = 3
+
 [connection signal="pressed" from="ColorRect2/X" to="." method="_on_x_pressed"]
