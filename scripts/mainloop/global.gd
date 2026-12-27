@@ -21,6 +21,7 @@ signal requestAbility(ability)
 signal incorrect
 signal unlockAbility(ability)
 signal resetHint
+signal reset
 
 signal upgradeScreen
 signal finishedUpgrade

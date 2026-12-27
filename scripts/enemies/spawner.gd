@@ -18,6 +18,7 @@ func spawn_enemy() -> void:
 
 	var enemy = enemy_scene.instantiate()
 	var offset = Vector2.from_angle(randf() * TAU) * spawn_distance
-	add_child(enemy)
+	
 	Global.EnemyCount += 1
 	enemy.global_position = player.global_position + offset
+	add_child(enemy)

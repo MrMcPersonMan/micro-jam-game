@@ -8,9 +8,8 @@
 [ext_resource type="PackedScene" uid="uid://78qer7jsrx4a" path="res://scenes/ram.tscn" id="4_p47bc"]
 [ext_resource type="Script" uid="uid://cpwt2u44vg4e4" path="res://scripts/player/fishSpawner.gd" id="6_75vfm"]
 
-[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_jmth4"]
-radius = 11.0
-height = 36.0
+[sub_resource type="CircleShape2D" id="CircleShape2D_bsyev"]
+radius = 13.0
 
 [sub_resource type="GDScript" id="GDScript_dovo2"]
 script/source = "extends Node2D
@@ -27,12 +26,11 @@ func _process(delta: float) -> void:
 		look_at(get_global_mouse_position())
 "
 
-[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_cpk8k"]
-radius = 12.0
-height = 38.0
+[sub_resource type="CircleShape2D" id="CircleShape2D_q5e3r"]
+radius = 14.0
 
-[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_6mnih"]
-height = 26.0
+[sub_resource type="CircleShape2D" id="CircleShape2D_6cks8"]
+radius = 18.0
 
 [node name="player" type="CharacterBody2D" unique_id=86046644 groups=["player"]]
 collision_mask = 0
@@ -43,8 +41,7 @@ ghost_texture = ExtResource("4_0owmy")
 ram_scene = ExtResource("4_p47bc")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=91315085]
-position = Vector2(0, 1)
-shape = SubResource("CapsuleShape2D_jmth4")
+shape = SubResource("CircleShape2D_bsyev")
 
 [node name="gun" parent="." unique_id=697009820 instance=ExtResource("2_dovo2")]
 script = SubResource("GDScript_dovo2")
@@ -54,23 +51,21 @@ wait_time = 0.5
 one_shot = true
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=815489387]
-zoom = Vector2(2, 2)
+zoom = Vector2(0.5, 0.5)
 
 [node name="hurtbox" type="Area2D" parent="." unique_id=427108805]
 collision_layer = 0
 collision_mask = 8
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="hurtbox" unique_id=1154534347]
-position = Vector2(0, 1)
-shape = SubResource("CapsuleShape2D_cpk8k")
+shape = SubResource("CircleShape2D_q5e3r")
 
 [node name="touching star box" type="Area2D" parent="." unique_id=1574380529]
 collision_layer = 2
 collision_mask = 2
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="touching star box" unique_id=1826354179]
-position = Vector2(0, 5)
-shape = SubResource("CapsuleShape2D_6mnih")
+shape = SubResource("CircleShape2D_6cks8")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1988917086]
 texture = ExtResource("3_gmlin")
@@ -92,6 +87,7 @@ one_shot = true
 [connection signal="piscesSig" from="." to="fishspawner" method="_on_player_pisces_sig"]
 [connection signal="timeout" from="cooldown" to="." method="_on_cooldown_timeout"]
 [connection signal="body_entered" from="hurtbox" to="." method="_on_hurtbox_body_entered"]
+[connection signal="body_exited" from="hurtbox" to="." method="_on_hurtbox_body_exited"]
 [connection signal="timeout" from="leoTimer" to="." method="_on_leo_timer_timeout"]
 [connection signal="timeout" from="fishspawner/timer" to="fishspawner" method="_on_timer_timeout"]
 [connection signal="timeout" from="piscesTimer" to="." method="_on_pisces_timer_timeout"]
