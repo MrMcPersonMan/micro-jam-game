@@ -77,7 +77,7 @@ wait_time = 0.5
 one_shot = true
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=815489387]
-zoom = Vector2(0.5, 0.5)
+zoom = Vector2(2, 2)
 
 [node name="hurtbox" type="Area2D" parent="." unique_id=427108805]
 collision_layer = 0
