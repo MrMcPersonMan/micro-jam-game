@@ -111,6 +111,7 @@ func leo():
 	resistanceMult *= 2
 	modulate = "ff0000"
 	
+	
 @export var ram_scene: PackedScene
 
 func aries():
@@ -121,12 +122,16 @@ func aries():
 	ram.global_position = global_position
 	$"..".add_child(ram)
 	
-	
+func virgo():
+	Global.playerHealth += 20
+
 func doAbility(ability:Global.Ability):
 	if ability == Global.Ability.ARIES:
 		aries()
 	elif ability == Global.Ability.LEO:
 		leo()
+	elif ability == Global.Ability.VIRGO:
+		virgo()
 	
 	
 	
