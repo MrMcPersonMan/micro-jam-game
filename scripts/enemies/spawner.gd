@@ -1,8 +1,8 @@
 extends Node2D
 class_name spawner
-var enemy_scene1: PackedScene = preload("res://scenes/enemies/cowEnemy.tscn")
-var enemy_scene2: PackedScene = preload("res://scenes/enemies/ostrich.tscn")
-var enemy_scene3: PackedScene = preload("res://scenes/enemies/whale.tscn")
+const enemy_scene1 = preload("res://scenes/enemies/cowEnemy.tscn")
+const enemy_scene2 = preload("res://scenes/enemies/ostrich.tscn")
+const enemy_scene3 = preload("res://scenes/enemies/whale.tscn")
 @export var spawn_delay: float = 2.0
 @export var spawn_distance: float = 500.0
 
