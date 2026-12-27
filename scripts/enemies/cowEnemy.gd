@@ -1,6 +1,7 @@
 extends CharacterBody2D
 
 @export var blood_texture: Texture2D
+var normalSpeed = 100
 @export var speed: float = 100.0
 @export var stop_distance: float = 0.0
 @export var damage: int = 10
@@ -15,12 +16,15 @@ var knockback: Vector2 = Vector2.ZERO
 var speedMod = 1
 
 func _ready() -> void:
+	var playerr = $"../player"
 	Global.doAbility.connect(doAbilitys)
 	var shader = Shader.new()
 	shader.code = "shader_type canvas_item; uniform float flash = 0.0; void fragment() { COLOR.rgb = mix(COLOR.rgb, vec3(1.0), flash); }"
 	var mat = ShaderMaterial.new()
 	mat.shader = shader
 	$Sprite2D.material = mat
+	playerr.libraSig.connect(libra)
+	playerr.libraEndSig.connect(libraEnd)
 
 func _physics_process(delta: float) -> void:
 	var player = get_tree().get_first_node_in_group("player") as Node2D
@@ -104,3 +108,11 @@ func hit(playerPosition):
 
 func _on_slow_timer_timeout() -> void:
 	speedMod = 1
+
+func libra():
+	speed /= 2
+
+func libraEnd():
+	if speed < normalSpeed:
+		speed*=2
+	

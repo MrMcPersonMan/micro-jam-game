@@ -16,7 +16,8 @@ const ARIES_SYMBOL = preload("res://icon.svg")
 const PISCES_SYMBOL = preload("uid://b20cnbkhiy4m")
 
 
-
+signal libraSig
+signal libraEndSig
 signal piscesSig
 
 
@@ -120,7 +121,8 @@ func abilitySymbol(path):
 	$"../symbol".show()
 	$"../symbol/dissapearance".start()
 	
-	
+func libra():
+	libraSig.emit()	
 	
 func leo():
 	abilitySymbol(LEO_SYMBOL)
