@@ -2,7 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://b20cnbkhiy4m" path="res://assets/ability symbols/pisces_symbol.png" id="1_fi5yy"]
 [ext_resource type="Script" uid="uid://c7vpkf1tss25y" path="res://scripts/abilityResource.gd" id="1_t254p"]
-[ext_resource type="Texture2D" uid="uid://i47resryo13h" path="res://icon.svg" id="2_rphs2"]
+[ext_resource type="Texture2D" uid="uid://blab3g27xubpb" path="res://assets/images/picies.png" id="2_rphs2"]
 
 [resource]
 script = ExtResource("1_t254p")

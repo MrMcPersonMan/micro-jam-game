@@ -5,10 +5,9 @@
 
 [resource]
 script = ExtResource("2_kjpna")
-name = "virgo"
+name = "orion"
 combo = Array[int]([1, 2, 3, 1])
-ability = 5
+ability = 12
 description = "heals you "
-image = ExtResource("1_o13e6")
 icon = ExtResource("1_o13e6")
 metadata/_custom_type_script = "uid://c7vpkf1tss25y"
