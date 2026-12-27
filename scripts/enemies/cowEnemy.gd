@@ -1,12 +1,14 @@
 extends CharacterBody2D
+var playerr
 
 @export var blood_texture: Texture2D
 @export var speed: float = 100.0
+var normalSpeed = 100.0
 @export var stop_distance: float = 0.0
 @export var damage: int = 10
 @export var attack_range: float = 40.0
 @export var attack_delay: float = 1.0
-@export var health: int = 3
+@export var health: int = 30
 @export var knockback_force: float = 300.0
 
 var cooldown: float = 0.0
@@ -18,6 +20,9 @@ func _ready() -> void:
 	var mat = ShaderMaterial.new()
 	mat.shader = shader
 	$Sprite2D.material = mat
+	playerr = get_tree().get_first_node_in_group("player")
+	playerr.libraSig.connect(libra)
+	playerr.libraEndSig.connect(LibraEnd)
 
 func _physics_process(delta: float) -> void:
 	var player = get_tree().get_first_node_in_group("player") as Node2D
@@ -36,7 +41,7 @@ func _physics_process(delta: float) -> void:
 		velocity = Vector2.ZERO
 
 	velocity += knockback
-	knockback = knockback.move_toward(Vector2.ZERO, 1500.0 * delta)
+	knockback = knockback.move_toward(Vector2.ZERO, 500.0 * delta)
 	move_and_slide()
 
 	cooldown -= delta
@@ -44,19 +49,19 @@ func _physics_process(delta: float) -> void:
 		player.take_damage(damage)
 		cooldown = attack_delay
 
-func take_hit(hit_direction: Vector2) -> void:
+func take_hit(hit_direction: Vector2, force_multiplier: float = 1.0) -> void:
+	
 	health -= 1
-	if health <= 0:
-		queue_free()
 	if health <= 0:
 		spawn_blood()
 		queue_free()
-		Global.playerXp += 1
 		return
 
-	knockback = hit_direction.normalized() * knockback_force
+	knockback = hit_direction.normalized() * knockback_force * force_multiplier
 	$Sprite2D.material.set_shader_parameter("flash", 1.0)
 	create_tween().tween_property($Sprite2D.material, "shader_parameter/flash", 0.0, 0.15)
+
+
 func spawn_blood() -> void:
 	var blood = CPUParticles2D.new()
 	blood.one_shot = true
@@ -89,3 +94,12 @@ func hit(playerPosition):
 	create_tween().tween_property($Sprite2D.material, "shader_parameter/flash", 0.0, 0.15)
 	
 	return 5
+
+
+func libra() -> void:
+	speed /= 2
+
+func LibraEnd():
+	if speed < normalSpeed:
+		
+		speed *= 2
