@@ -3,6 +3,7 @@
 [ext_resource type="PackedScene" uid="uid://deutq4luvf2k" path="res://scenes/player/player.tscn" id="1_u5pbm"]
 [ext_resource type="PackedScene" uid="uid://cvc0fik3ko450" path="res://scenes/enemies/cowEnemy.tscn" id="2_jk2n2"]
 [ext_resource type="PackedScene" uid="uid://xa2nf6a7jp51" path="res://scenes/stars/starGrid.tscn" id="3_bqmtp"]
+[ext_resource type="PackedScene" uid="uid://buqdueuxdv7r8" path="res://scenes/player/symbol.tscn" id="4_gci7s"]
 [ext_resource type="Script" uid="uid://c310x473fpjkk" path="res://scripts/enemies/spawner.gd" id="4_k6y3b"]
 [ext_resource type="PackedScene" uid="uid://4qj3wqyknpv0" path="res://scenes/onscreenUI.tscn" id="5_jk2n2"]
 [ext_resource type="PackedScene" uid="uid://bn7srydkqwpi" path="res://scenes/LevelUp/LevelUp.tscn" id="6_bqmtp"]
@@ -14,6 +15,14 @@ process_mode = 1
 tile_map_data = PackedByteArray(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0)
 
 [node name="player" parent="." unique_id=86046644 instance=ExtResource("1_u5pbm")]
+collision_layer = 4
+
+[node name="symbol" parent="." unique_id=1115980853 instance=ExtResource("4_gci7s")]
+
+[node name="dissapearance" type="Timer" parent="symbol" unique_id=695742388]
+
+[node name="cowEnemy" parent="." unique_id=503792970 instance=ExtResource("2_jk2n2")]
+position = Vector2(100, 0)
 process_mode = 1
 
 [node name="spawner" type="Node2D" parent="." unique_id=364074027]
