@@ -13,7 +13,7 @@ var unlockedPatterns:Array[SpecialAbility] = []
 var EnemyCount:int
 
 enum Ability {ARIES,TAURUS,GEMINI,CANCER,LEO,VIRGO,LIBRA,SCORPIUS,SAGITTARIUS,CAPRICORNUS,AQUARIUS,PISCES,ORION,EMPTY}
-enum Why{DEATH,QUIT}
+
 
 signal doAbility(ability)
 signal cannot_connect
@@ -23,12 +23,16 @@ signal unlockAbility(ability)
 signal resetHint
 signal reset
 
+signal death
+
 
 signal upgradeScreen
 signal finishedUpgrade
 
 signal start
-signal menu 
+
+signal menu
+
 
 var currentlyCorrect = null
 
@@ -42,7 +46,9 @@ var playerHealth:int = 100:
 	set(value):
 		if value <= 0:
 			playerHealth = 0
-			menu.emit(Why.DEATH)
+			death.emit()
+			get_tree().paused=true
+			
 		elif value > playerMaxHealth:
 			playerHealth = playerMaxHealth
 		else:
@@ -63,7 +69,9 @@ var playerXp:int:
 			playerXp = value
 
 
+
 func _ready() -> void:
+	start.connect(fullReset)
 	upgradeScreen.connect(levelUp)
 	finishedUpgrade.connect(resume)
 	doAbility.connect(do)
@@ -95,3 +103,9 @@ func levelUp():
 
 func resume():
 	get_tree().paused = false
+
+func fullReset():
+	playerHealth = 100
+	playerMaxHealth = 100
+	playerLevel = 0
+	playerXp = 0

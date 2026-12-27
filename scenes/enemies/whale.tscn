@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://bc067wrv07c6i"]
+
+[ext_resource type="Script" uid="uid://dycqqxvywu1cw" path="res://scripts/enemies/whale.gd" id="1_wal1b"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_igtnu"]
+
+[node name="Whale" type="CharacterBody2D" unique_id=997799099]
+script = ExtResource("1_wal1b")
+speed = null
+stop_distance = null
+damage = null
+attack_range = null
+charge_range = null
+attack_delay = null
+charge_delay = null
+health = null
+knockback_force = null
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2060867369]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1503470132]
+shape = SubResource("RectangleShape2D_igtnu")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=2016225499]
+visible = false
+offset_top = -20.0
+offset_right = 114.0
+offset_bottom = 20.0
+color = Color(1, 0, 0, 0.4627451)
+
+[node name="charging-timer" type="Timer" parent="." unique_id=692464393]
+wait_time = 0.5
+one_shot = true
+
+[node name="slowTimer" type="Timer" parent="." unique_id=582318633]
+
+[connection signal="timeout" from="charging-timer" to="." method="_on_chargingtimer_timeout"]
