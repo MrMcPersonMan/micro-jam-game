@@ -22,10 +22,10 @@ var PlayerInput : Vector2
 
 
 
-func ready() -> void:
-	Global.doAbility.connect(doAbility)
-	
-	pass
+func _ready() -> void:
+	Global.doAbility.connect(doAbilitys)
+
+
 	
 func _physics_process(delta: float) -> void:
 	var mouse = get_global_mouse_position()
@@ -128,8 +128,7 @@ func aries():
 func virgo():
 	Global.playerHealth += 20
 
-func doAbility(ability:Global.Ability):
-	print("poop")
+func doAbilitys(ability:Global.Ability):
 	if ability == Global.Ability.ARIES:
 		aries()
 	elif ability == Global.Ability.LEO:

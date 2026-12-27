@@ -14,7 +14,6 @@ func setup(nname:String,description:String,tex:Texture2D,abil:SpecialAbility) ->
 func request(ability:SpecialAbility):
 	
 	if not ability == myAbility:
-		print(ability," is not ",myAbility)
 		return
 	
 	if myAbility.onCooldown:
