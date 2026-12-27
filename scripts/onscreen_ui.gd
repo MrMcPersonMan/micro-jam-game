@@ -25,6 +25,12 @@ func _process(delta: float) -> void:
 	
 	if Input.is_action_just_pressed("pause"):
 		_on_button_button_down()
+		
+	if Global.currentlyCorrect:
+		$TextureRect.texture = Global.currentlyCorrect.icon
+		$TextureRect.show()
+	else:
+		$TextureRect.hide()
 
 
 
@@ -34,6 +40,7 @@ func _on_button_button_down() -> void:
 	Global.gamePaused = not Global.gamePaused
 
 func addAbility(ability:SpecialAbility):
+	print("adding: ",ability)
 	var newNode = template.instantiate()
 	newNode.setup(ability.name,ability.description,ability.image)
 	$Panel/VBoxContainer/ScrollContainer/VBoxContainer.add_child(newNode)

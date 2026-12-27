@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://blpey8l0ua2fu"]
 
 [ext_resource type="Script" uid="uid://cqjvr6it1sd6p" path="res://scripts/upgrade_template.gd" id="1_82lir"]
+[ext_resource type="Texture2D" uid="uid://i47resryo13h" path="res://icon.svg" id="2_ys4gp"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4qwij"]
 bg_color = Color(0.48677343, 0.6347463, 0.62157804, 1)
@@ -55,3 +56,6 @@ offset_right = -79.0
 offset_bottom = -5.0
 grow_horizontal = 2
 grow_vertical = 2
+texture = ExtResource("2_ys4gp")
+expand_mode = 1
+stretch_mode = 5

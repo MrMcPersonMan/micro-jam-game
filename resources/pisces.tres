@@ -1,9 +1,11 @@
 [gd_resource type="Resource" script_class="SpecialAbility" format=3 uid="uid://c2o1lowiim216"]
 
+[ext_resource type="Texture2D" uid="uid://b20cnbkhiy4m" path="res://assets/ability symbols/pisces_symbol.png" id="1_fi5yy"]
 [ext_resource type="Script" uid="uid://c7vpkf1tss25y" path="res://scripts/abilityResource.gd" id="1_t254p"]
 
 [resource]
 script = ExtResource("1_t254p")
 name = "pisces"
 ability = 11
+icon = ExtResource("1_fi5yy")
 metadata/_custom_type_script = "uid://c7vpkf1tss25y"

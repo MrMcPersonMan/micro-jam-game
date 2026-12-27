@@ -24,6 +24,7 @@ signal finishedUpgrade
 signal start
 signal menu(why:Why) 
 
+var currentlyCorrect = null
 
 var gamePaused:bool:
 	set(value):

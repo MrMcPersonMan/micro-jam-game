@@ -33,4 +33,14 @@ func handlePattern(list:Array):
 
 	Global.incorrect.emit()
 	print("incorrect")
-	
+
+func checkPattern(pattern:Array):
+	for abil in Global.unlockedPatterns:
+		if abil.patternList == pattern:
+			Global.currentlyCorrect = abil
+			print("currently allowed")
+			return
+		else:
+			print(abil.patternList," is not ",pattern)
+	Global.currentlyCorrect = null
+	print("currently not allowed")
