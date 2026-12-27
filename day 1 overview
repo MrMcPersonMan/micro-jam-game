@@ -13,15 +13,16 @@ what is done:
 -the patterns are checked
 -you gain xp from killing enemies
 -you level up from xp
+-star shaders
 
 -also probably some other stuff
 
 what needs to be done:
 
--finish health/dieing
--connect game back to home screen
+-connect pause death and menu signals
 -pause menu
 -make abilities
+-abilities menu
 -make enemies
 -story
 -settings
