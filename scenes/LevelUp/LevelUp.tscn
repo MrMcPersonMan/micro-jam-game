@@ -1,93 +1,71 @@
 [gd_scene format=3 uid="uid://bn7srydkqwpi"]
 
-[ext_resource type="Script" uid="uid://dfqjvd5k4kjl6" path="res://scripts/level_up.gd" id="1_e1ip2"]
-[ext_resource type="Texture2D" uid="uid://ckyr0773k1fxb" path="res://assets/images/LVLup-buffBox-Sprite.png" id="2_o4rf7"]
-[ext_resource type="Texture2D" uid="uid://duecbbfxcmofs" path="res://assets/images/LVLup-buffBox-Pressed-Sprite.png" id="3_srx4h"]
+[ext_resource type="Script" uid="uid://6gqitmrxnbqk" path="res://scripts/level_up.gd" id="1_s2ilj"]
+[ext_resource type="Resource" uid="uid://ctni7esvdjxo1" path="res://resources/null.tres" id="2_e1ip2"]
+[ext_resource type="PackedScene" uid="uid://b0hdp8ih2d1m7" path="res://scenes/button_template.tscn" id="2_ogr62"]
 
-[node name="Control" type="Control" unique_id=1187737402]
+[node name="level up screen" type="Control" unique_id=1187737402]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_s2ilj")
+nullAbility = ExtResource("2_e1ip2")
 
-[node name="TextureButton" type="TextureButton" parent="." unique_id=2047628283]
-layout_mode = 0
-offset_left = 64.0
-offset_top = -32.0
-offset_right = 192.0
-offset_bottom = 32.0
-pivot_offset = Vector2(64, 32)
-texture_normal = ExtResource("2_o4rf7")
-texture_pressed = ExtResource("3_srx4h")
-
-[node name="Label" type="Label" parent="TextureButton" unique_id=1591816217]
-layout_mode = 0
-offset_left = 10.0
-offset_top = 8.0
-offset_right = 117.0
-offset_bottom = 57.0
-text = "<text>
-by <X> "
+[node name="Label" type="Label" parent="." unique_id=1855674950]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 318.0
+offset_top = 259.0
+offset_right = -489.0
+offset_bottom = -253.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 40
+text = "level up
+pick a new ability"
 horizontal_alignment = 1
 
-[node name="TextureButton2" type="TextureButton" parent="." unique_id=36220981]
-layout_mode = 0
-offset_left = -192.0
-offset_top = -33.0
-offset_right = -64.0
-offset_bottom = 31.0
-pivot_offset = Vector2(64, 32)
-texture_normal = ExtResource("2_o4rf7")
-texture_pressed = ExtResource("3_srx4h")
+[node name="button template" parent="." unique_id=962020262 instance=ExtResource("2_ogr62")]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 699.0
+offset_top = 252.0
+offset_right = -236.0
+offset_bottom = -264.0
 
-[node name="Label" type="Label" parent="TextureButton2" unique_id=1358846942]
-layout_mode = 0
-offset_left = 10.0
-offset_top = 8.0
-offset_right = 117.0
-offset_bottom = 57.0
-text = "<text>
-by <X> "
-horizontal_alignment = 1
+[node name="button template2" parent="." unique_id=248767707 instance=ExtResource("2_ogr62")]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 377.0
+offset_top = 443.0
+offset_right = -558.0
+offset_bottom = -73.0
 
-[node name="TextureButton3" type="TextureButton" parent="." unique_id=803924693]
-layout_mode = 0
-offset_left = -64.0
-offset_top = 96.0
-offset_right = 64.0
-offset_bottom = 160.0
-pivot_offset = Vector2(64, 32)
-texture_normal = ExtResource("2_o4rf7")
-texture_pressed = ExtResource("3_srx4h")
+[node name="button template3" parent="." unique_id=2042655742 instance=ExtResource("2_ogr62")]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 36.0
+offset_top = 252.0
+offset_right = -899.0
+offset_bottom = -264.0
 
-[node name="Label" type="Label" parent="TextureButton3" unique_id=122531760]
-layout_mode = 0
-offset_left = 10.0
-offset_top = 8.0
-offset_right = 117.0
-offset_bottom = 57.0
-text = "<text>
-by <X> "
-horizontal_alignment = 1
-
-[node name="TextureButton4" type="TextureButton" parent="." unique_id=1252613790]
-layout_mode = 0
-offset_left = -64.0
-offset_top = -160.0
-offset_right = 64.0
-offset_bottom = -96.0
-pivot_offset = Vector2(64, 32)
-texture_normal = ExtResource("2_o4rf7")
-texture_pressed = ExtResource("3_srx4h")
-
-[node name="Label" type="Label" parent="TextureButton4" unique_id=586323351]
-layout_mode = 0
-offset_left = 10.0
-offset_top = 8.0
-offset_right = 117.0
-offset_bottom = 57.0
-text = "<text>
-by <X> "
-horizontal_alignment = 1
+[node name="button template4" parent="." unique_id=597990419 instance=ExtResource("2_ogr62")]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 374.0
+offset_top = 83.0
+offset_right = -561.0
+offset_bottom = -433.0

@@ -28,6 +28,10 @@ func _physics_process(delta: float) -> void:
 	var player = get_tree().get_first_node_in_group("player") as Node2D
 	if player == null:
 		return
+	
+	var mouse = player.global_position
+	$Sprite2D.look_at(mouse)
+	$Sprite2D.flip_v = mouse.x < global_position.x
 
 	var distance = global_position.distance_to(player.global_position)
 

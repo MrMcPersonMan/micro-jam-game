@@ -23,8 +23,9 @@ collision_layer = 4
 one_shot = true
 
 [node name="cowEnemy" parent="." unique_id=503792970 instance=ExtResource("2_jk2n2")]
+process_mode = 1
 position = Vector2(100, 0)
-<<<<<<< HEAD
+scale = Vector2(1.4727199, 1.4727199)
 speed = null
 stop_distance = null
 damage = null
@@ -32,9 +33,8 @@ attack_range = null
 attack_delay = null
 health = null
 knockback_force = null
-=======
 process_mode = 1
->>>>>>> 474e763c427147c90c7e42c9b0b2484a3d13002b
+
 
 [node name="spawner" type="Node2D" parent="." unique_id=364074027]
 process_mode = 1
@@ -46,12 +46,11 @@ enemy_scene = ExtResource("2_jk2n2")
 [node name="ui" parent="CanvasLayer" unique_id=1927062866 instance=ExtResource("5_jk2n2")]
 process_mode = 3
 
-[node name="Control" parent="CanvasLayer" unique_id=1187737402 instance=ExtResource("6_bqmtp")]
-process_mode = 3
-visible = false
+[node name="level up screen" parent="CanvasLayer" unique_id=1187737402 instance=ExtResource("6_bqmtp")]
 
 [node name="CanvasLayer2" type="CanvasLayer" parent="." unique_id=830370745]
 layer = -9
+visible = false
 
 [node name="ColorRect" type="ColorRect" parent="CanvasLayer2" unique_id=1670610620]
 offset_right = 1635.0

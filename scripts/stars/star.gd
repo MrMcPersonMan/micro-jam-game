@@ -38,7 +38,6 @@ func _on_area_2d_area_entered(area: Area2D) -> void:
 
 func collour(connected:bool):
 	if connected:
-		print("editing material")
 		star.set_instance_shader_parameter("color", layer.connectedCol)
 
 func resetCol():

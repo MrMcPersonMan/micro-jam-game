@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://blpey8l0ua2fu"]
 
 [ext_resource type="Script" uid="uid://cqjvr6it1sd6p" path="res://scripts/upgrade_template.gd" id="1_82lir"]
+[ext_resource type="Texture2D" uid="uid://i47resryo13h" path="res://icon.svg" id="2_ys4gp"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4qwij"]
 bg_color = Color(0.48677343, 0.6347463, 0.62157804, 1)
@@ -50,8 +51,34 @@ layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_top = 20.0
-offset_right = -79.0
-offset_bottom = -5.0
+offset_left = 2.0
+offset_top = 16.0
+offset_right = -77.0
+offset_bottom = -24.0
 grow_horizontal = 2
 grow_vertical = 2
+texture = ExtResource("2_ys4gp")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Timer" type="Timer" parent="." unique_id=186251521]
+wait_time = 5.0
+one_shot = true
+
+[node name="ProgressBar" type="ProgressBar" parent="." unique_id=1019819569]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 1.0
+offset_top = 85.0
+offset_right = -1.0
+offset_bottom = -2.0
+grow_horizontal = 2
+grow_vertical = 2
+max_value = 1.0
+step = 0.0
+show_percentage = false
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

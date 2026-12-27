@@ -10,13 +10,15 @@ var playerPos:Vector2
 var allPatterns:Array[SpecialAbility] = []
 var unlockedPatterns:Array[SpecialAbility] = []
 
-enum Ability {ARIES,TAURUS,GEMINI,CANCER,LEO,VIRGO,LIBRA,SCORPIUS,SAGITTARIUS,CAPRICORNUS,AQUARIUS,PISCES}
+enum Ability {ARIES,TAURUS,GEMINI,CANCER,LEO,VIRGO,LIBRA,SCORPIUS,SAGITTARIUS,CAPRICORNUS,AQUARIUS,PISCES,EMPTY}
 enum Why{DEATH,QUIT}
 
 signal doAbility(ability)
 signal cannot_connect
+signal requestAbility(ability)
 signal incorrect
 signal unlockAbility(ability)
+signal resetHint
 
 signal upgradeScreen
 signal finishedUpgrade
@@ -24,6 +26,7 @@ signal finishedUpgrade
 signal start
 signal menu(why:Why) 
 
+var currentlyCorrect = null
 
 var gamePaused:bool:
 	set(value):

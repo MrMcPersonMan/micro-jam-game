@@ -1,0 +1,47 @@
+[gd_scene format=3 uid="uid://b0hdp8ih2d1m7"]
+
+[ext_resource type="Script" uid="uid://7e5sxxljep0s" path="res://scripts/button_template.gd" id="1_imqa4"]
+
+[node name="button template" type="Control" unique_id=962020262]
+process_mode = 3
+layout_mode = 3
+anchor_right = 0.18900001
+anchor_bottom = 0.20400001
+offset_left = 1.0
+offset_right = 0.27198792
+offset_bottom = -0.19200134
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_imqa4")
+
+[node name="Label" type="Label" parent="." unique_id=1572617584]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.18800001
+anchor_bottom = 0.20400001
+offset_left = 8.0
+offset_top = 11.0
+offset_right = -13.576004
+offset_bottom = -98.192
+text = "example name"
+horizontal_alignment = 1
+
+[node name="description" type="Label" parent="." unique_id=1086193786]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.18800001
+anchor_bottom = 0.20400001
+offset_left = 8.0
+offset_top = 41.0
+offset_right = -13.576004
+offset_bottom = -5.1920013
+theme_override_font_sizes/font_size = 12
+text = "it does lots of interesting stuff"
+
+[node name="Button3" type="Button" parent="." unique_id=1469940665]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2

@@ -15,8 +15,9 @@ func _ready() -> void:
 func _process(delta: float) -> void:
 	pass
 
-func menu():
-	show()
+func menu(why:Global.Why):
+	#show()
+	pass
 
 
 func _on_play_pressed() -> void:
