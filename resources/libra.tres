@@ -9,6 +9,7 @@ script = ExtResource("1_3dub2")
 name = "libra"
 combo = Array[int]([2, 2, 1, 3])
 ability = 6
+description = "slows down enemies"
 image = ExtResource("2_yljf4")
 icon = ExtResource("1_ebmx4")
 metadata/_custom_type_script = "uid://c7vpkf1tss25y"
