@@ -11,7 +11,7 @@ var normalSpeed = 50
 @export var attack_range: float = 40.0
 @export var charge_range: float = 1000
 @export var attack_delay: float = 1.0
-@export var charge_delay: float = 3.0
+@export var charge_delay: float = 5.0
 @export var health: int = 150
 @export var knockback_force: float = 300.0
 
@@ -71,7 +71,7 @@ func _physics_process(delta: float) -> void:
 		player.take_damage(damage)
 		cooldown = attack_delay
 	
-	if distance <= charge_range and charge_cooldown <= 0.0:
+	if distance <= charge_range and charge_cooldown <= 0.0 and charging==false:
 		charge()
 		charge_cooldown = charge_delay
 
@@ -157,3 +157,4 @@ func _on_chargingtimer_2_timeout() -> void:
 
 func _on_chargingtimer_3_timeout() -> void:
 	charging = false
+	
