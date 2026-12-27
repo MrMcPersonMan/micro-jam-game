@@ -37,8 +37,6 @@ collision_layer = 4
 [node name="spawner" type="Node2D" parent="." unique_id=364074027]
 process_mode = 1
 script = ExtResource("4_k6y3b")
-spawn_delay = null
-spawn_distance = null
 whaleFrequencyCurve = SubResource("Curve_x6q1b")
 ostrichFrequencyCurve = SubResource("Curve_tk0go")
 

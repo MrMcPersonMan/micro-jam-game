@@ -8,6 +8,7 @@
 script = ExtResource("2_rka1h")
 name = "virgo"
 combo = Array[int]([3, 1])
+reverseCombo = Array[int]([0, 2])
 ability = 5
 description = "heals you"
 image = ExtResource("2_3pmfn")

@@ -14,6 +14,7 @@ var conversionDict = {
 @export var name:String
 
 @export var combo:Array[DIR]
+@export var reverseCombo:Array[DIR]
 
 @export var ability:Global.Ability
 
@@ -27,7 +28,11 @@ var onCooldown:bool = false
 var patternList:
 	get:
 		return combo.map(func(n): return conversionDict[n]) as Array[Vector2i]
-		
+
+var patternList2:
+	get:
+		return reverseCombo.map(func(n): return conversionDict[n]) as Array[Vector2i]
+
 func execute():
 	print("executing: ",self)
 	Global.requestAbility.emit(self)
