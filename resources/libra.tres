@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://c7vpkf1tss25y" path="res://scripts/abilityResource.gd" id="1_3dub2"]
 [ext_resource type="Texture2D" uid="uid://b4gkdm0w8l0hb" path="res://assets/ability symbols/libra_symbol.png" id="1_ebmx4"]
-[ext_resource type="Texture2D" uid="uid://i47resryo13h" path="res://icon.svg" id="2_yljf4"]
+[ext_resource type="Texture2D" uid="uid://cqq3arxl5jm31" path="res://assets/images/libra.png" id="2_yljf4"]
 
 [resource]
 script = ExtResource("1_3dub2")
