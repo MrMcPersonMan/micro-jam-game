@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="SpecialAbility" format=3 uid="uid://bhoivguohjw4n"]
+
+[ext_resource type="Script" uid="uid://c7vpkf1tss25y" path="res://scripts/abilityResource.gd" id="1_3dub2"]
+
+[resource]
+script = ExtResource("1_3dub2")
+name = "libra"
+ability = 6
+metadata/_custom_type_script = "uid://c7vpkf1tss25y"

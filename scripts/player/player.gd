@@ -1,4 +1,7 @@
 extends CharacterBody2D
+
+class_name Player
+
 var pew = preload("res://scenes/player/shot.tscn")
 @onready var pos: Marker2D = $gun/pos
 var cooldown = true
