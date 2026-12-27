@@ -6,7 +6,7 @@ extends CharacterBody2D
 @export var damage: int = 10
 @export var attack_range: float = 40.0
 @export var attack_delay: float = 1.0
-@export var health: int = 3
+@export var health: int = 30
 @export var knockback_force: float = 300.0
 
 var cooldown: float = 0.0
@@ -44,9 +44,9 @@ func _physics_process(delta: float) -> void:
 		player.take_damage(damage)
 		cooldown = attack_delay
 
-func take_hit(hit_direction: Vector2, force_multiplier: float = 1.0) -> void:
+func take_hit(hit_direction: Vector2,damage, force_multiplier: float = 1.0,) -> void:
 	
-	health -= 1
+	health -= damage
 	if health <= 0:
 		Global.playerXp += 1
 		spawn_blood()

@@ -10,10 +10,11 @@ func _ready() -> void:
 	$die.start()
 	
 func _process(delta: float) -> void:
-	if not currentEnemy:
+	if currentEnemy:
+		direction = (currentEnemy.global_position-global_position).normalized()
+		global_position += direction*speed
+	else:
 		findTarget()
-	direction = (currentEnemy.global_position-global_position).normalized()
-	global_position += direction*speed
 	
 func pythagorous(x,y):
 	var value = sqrt(int(x)**2+int(y)**2)
@@ -43,5 +44,5 @@ func _on_look_timeout() -> void:
 func _on_body_entered(body: Node2D) -> void:
 	if body.is_in_group("enemy"):
 		if body.has_method("take_hit"):
-			body.take_hit(direction, damage)
+			body.take_hit(direction, damage, 0.5)
 			queue_free()

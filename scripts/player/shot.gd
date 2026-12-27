@@ -1,6 +1,7 @@
 extends Area2D
 
 var SPEED = 15
+var damage
 var direction: Vector2
 
 func _ready() -> void:
@@ -13,7 +14,7 @@ func _physics_process(_delta: float) -> void:
 
 func _on_body_entered(body: Node2D) -> void:
 	if body.has_method("take_hit"):
-		body.take_hit(direction, 0.8)
+		body.take_hit(direction,damage, 0.8)
 		queue_free()
 
 func _on_dissapearance_timeout() -> void:
