@@ -71,18 +71,15 @@ var playerXp:int:
 		else:
 			playerXp = value
 
-<<<<<<< HEAD
 func addXp(xp):
 	playerXp += xp
 	score += xp
 
-=======
 func unlock_orion():
 	
 	for item in allPatterns:
 		if item.name == 'orion':
 			unlockAbility.emit(item)
->>>>>>> 9be96c7 (made orion unlocked by default)
 
 func _ready() -> void:
 	start.connect(fullReset)
