@@ -8,9 +8,8 @@
 [ext_resource type="PackedScene" uid="uid://78qer7jsrx4a" path="res://scenes/ram.tscn" id="4_p47bc"]
 [ext_resource type="Script" uid="uid://cpwt2u44vg4e4" path="res://scripts/player/fishSpawner.gd" id="6_75vfm"]
 
-[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_jmth4"]
-radius = 11.0
-height = 36.0
+[sub_resource type="CircleShape2D" id="CircleShape2D_bsyev"]
+radius = 13.0
 
 [sub_resource type="GDScript" id="GDScript_dovo2"]
 script/source = "extends Node2D
@@ -27,12 +26,11 @@ func _process(delta: float) -> void:
 		look_at(get_global_mouse_position())
 "
 
-[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_cpk8k"]
-radius = 12.0
-height = 38.0
+[sub_resource type="CircleShape2D" id="CircleShape2D_q5e3r"]
+radius = 14.0
 
-[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_6mnih"]
-height = 26.0
+[sub_resource type="CircleShape2D" id="CircleShape2D_6cks8"]
+radius = 18.0
 
 [node name="player" type="CharacterBody2D" unique_id=86046644 groups=["player"]]
 collision_mask = 0
@@ -43,8 +41,7 @@ ghost_texture = ExtResource("4_0owmy")
 ram_scene = ExtResource("4_p47bc")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=91315085]
-position = Vector2(0, 1)
-shape = SubResource("CapsuleShape2D_jmth4")
+shape = SubResource("CircleShape2D_bsyev")
 
 [node name="gun" parent="." unique_id=697009820 instance=ExtResource("2_dovo2")]
 script = SubResource("GDScript_dovo2")
@@ -61,16 +58,15 @@ collision_layer = 0
 collision_mask = 8
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="hurtbox" unique_id=1154534347]
-position = Vector2(0, 1)
-shape = SubResource("CapsuleShape2D_cpk8k")
+shape = SubResource("CircleShape2D_q5e3r")
 
 [node name="touching star box" type="Area2D" parent="." unique_id=1574380529]
 collision_layer = 2
 collision_mask = 2
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="touching star box" unique_id=1826354179]
-position = Vector2(0, 5)
-shape = SubResource("CapsuleShape2D_6mnih")
+position = Vector2(-2, 13)
+shape = SubResource("CircleShape2D_6cks8")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1988917086]
 texture = ExtResource("3_gmlin")

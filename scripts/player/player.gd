@@ -30,7 +30,7 @@ const friction = 20
 var damageMult = 1
 var resistanceMult = 1
 var PlayerInput : Vector2
-
+var velocityy:Vector2 = Vector2.ZERO
 
 
 func _ready() -> void:
@@ -43,38 +43,40 @@ func _physics_process(delta: float) -> void:
 	$Sprite2D.look_at(mouse)
 	$Sprite2D.flip_v = mouse.x < global_position.x
 	PlayerInput = get_input()
-	velocity.x += PlayerInput.x * acceleration * (0.5 if Input.is_action_pressed("place") else 1.0)
-	velocity.y += PlayerInput.y * acceleration * (0.5 if Input.is_action_pressed("place") else 1.0)
+	velocityy.x += PlayerInput.x * acceleration 
+	velocityy.y += PlayerInput.y * acceleration 
 	
-	velocity.x -= (velocity.x/friction)
-	velocity.y -= (velocity.y/friction)
 	
-	if velocity.x > maxSpeed:
-		velocity.x = maxSpeed
-	elif velocity.x < -maxSpeed:
-		velocity.x = -maxSpeed
 	
-	if velocity.y > maxSpeed:
-		velocity.y = maxSpeed
-	elif velocity.y < -maxSpeed:
-		velocity.y= -maxSpeed
+	velocityy.x -= (velocityy.x/friction)
+	velocityy.y -= (velocityy.y/friction)
 	
-	if velocity.x < minSpeed and velocity.x > 0:
-		velocity.x = 0
-	elif velocity.x > -minSpeed and velocity.x < 0:
-		velocity.x = 0
+	if velocityy.x > maxSpeed:
+		velocityy.x = maxSpeed
+	elif velocityy.x < -maxSpeed:
+		velocityy.x = -maxSpeed
 	
-	if velocity.y < minSpeed and velocity.y > 0:
-		velocity.y = 0
-	elif velocity.y > -minSpeed and velocity.y< 0:
-		velocity.y=0
+	if velocityy.y > maxSpeed:
+		velocityy.y = maxSpeed
+	elif velocityy.y < -maxSpeed:
+		velocityy.y= -maxSpeed
 	
-
+	if velocityy.x < minSpeed and velocityy.x > 0:
+		velocityy.x = 0
+	elif velocityy.x > -minSpeed and velocityy.x < 0:
+		velocityy.x = 0
+	
+	if velocityy.y < minSpeed and velocityy.y > 0:
+		velocityy.y = 0
+	elif velocityy.y > -minSpeed and velocityy.y< 0:
+		velocityy.y = 0 
+	
+	velocity = velocityy * (0.5 if Input.is_action_pressed("place") else 1.0)
 	move_and_slide()
 	Global.playerPos = position
 	
 	ghost_cooldown -= delta
-	if velocity != Vector2.ZERO and ghost_cooldown <= 0.0:
+	if velocityy != Vector2.ZERO and ghost_cooldown <= 0.0:
 		spawn_ghost()
 		ghost_cooldown = 0.05
 

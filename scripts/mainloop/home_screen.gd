@@ -16,11 +16,14 @@ func _process(delta: float) -> void:
 	pass
 
 func menu(why:Global.Why):
-	#show()
-	pass
+	show()
+	var game = get_node("../root")
+	game.queue_free()
+	$MenuMusic.play()
 
 
 func _on_play_pressed() -> void:
+	$MenuMusic.stop()
 	var game = MAIN.instantiate()
 	Global.start.emit()
 	get_tree().get_root().add_child(game)
