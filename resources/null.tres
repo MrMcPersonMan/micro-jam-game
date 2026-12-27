@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="SpecialAbility" format=3 uid="uid://ctni7esvdjxo1"]
+
+[ext_resource type="Texture2D" uid="uid://d0hcssbmrmwf6" path="res://assets/images/laser.png" id="1_p7anh"]
+[ext_resource type="Script" uid="uid://c7vpkf1tss25y" path="res://scripts/abilityResource.gd" id="1_phjl6"]
+
+[resource]
+script = ExtResource("1_phjl6")
+name = "null"
+description = "does nothing"
+image = ExtResource("1_p7anh")
+icon = ExtResource("1_p7anh")
+metadata/_custom_type_script = "uid://c7vpkf1tss25y"
