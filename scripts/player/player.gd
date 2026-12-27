@@ -20,8 +20,8 @@ signal piscesSig
 
 
 var speedMult = 1
-var acceleration = 15.0
-var maxSpeed = 300
+var acceleration = 8.0
+var maxSpeed = 600
 var minSpeed = 5
 const friction = 20
 var damageMult = 1
