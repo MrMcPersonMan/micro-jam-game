@@ -48,6 +48,7 @@ func take_hit(hit_direction: Vector2, force_multiplier: float = 1.0) -> void:
 	
 	health -= 1
 	if health <= 0:
+		Global.playerXp += 1
 		spawn_blood()
 		queue_free()
 		return

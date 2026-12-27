@@ -34,7 +34,6 @@ enemy_scene = ExtResource("2_jk2n2")
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=340524415]
 
 [node name="ui" parent="CanvasLayer" unique_id=1927062866 instance=ExtResource("5_jk2n2")]
-process_mode = 3
 
 [node name="level up screen" parent="CanvasLayer" unique_id=1187737402 instance=ExtResource("6_bqmtp")]
 
