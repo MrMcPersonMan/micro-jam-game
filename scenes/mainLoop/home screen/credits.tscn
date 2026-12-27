@@ -1,14 +1,17 @@
 [gd_scene format=3 uid="uid://cyo627n4jkyep"]
 
-[ext_resource type="Texture2D" uid="uid://jbjqdwsl5qyv" path="res://assets/images/Xplaceholder.png" id="1_0vd1x"]
 [ext_resource type="Script" uid="uid://d1kgaaeobbpi" path="res://scripts/mainloop/credits.gd" id="1_eibx5"]
+[ext_resource type="Texture2D" uid="uid://c82xqcmib18b4" path="res://assets/images/x.png" id="2_dsskg"]
+[ext_resource type="FontFile" uid="uid://db8bcpo0hjtvi" path="res://assets/SpaceNova-6Rpd1.otf" id="3_p23e1"]
 
 [node name="credits" type="Node2D" unique_id=1014278763]
 script = ExtResource("1_eibx5")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=886184449]
-offset_right = 1151.0
-offset_bottom = 651.0
+offset_left = -2.0
+offset_top = 2.0
+offset_right = 1149.0
+offset_bottom = 653.0
 color = Color(0, 0, 0, 0.5568628)
 metadata/_edit_use_anchors_ = true
 
@@ -23,30 +26,32 @@ metadata/_edit_use_anchors_ = true
 [node name="X" type="Button" parent="ColorRect2" unique_id=1576347435]
 layout_mode = 0
 offset_left = 250.0
-offset_top = 1.0
 offset_right = 290.0
 offset_bottom = 39.0
 
 [node name="Sprite2D" type="Sprite2D" parent="ColorRect2/X" unique_id=1681069181]
-position = Vector2(23.50003, 18.499998)
-scale = Vector2(1.4687507, 1.1562499)
-texture = ExtResource("1_0vd1x")
+position = Vector2(20.00002, 19.999996)
+scale = Vector2(1.25, 1.1875)
+texture = ExtResource("2_dsskg")
 
 [node name="Label" type="Label" parent="." unique_id=2007965054]
 offset_left = 473.0
 offset_top = 158.0
-offset_right = 718.0
+offset_right = 1257.0
 offset_bottom = 476.0
-text = "coded by: 
-sandy wood, samantha telford,
- nathan crovetti, and 
-innes reid.
-
-art done by: 
-innes reid, nathan crovetti, 
-and leon pennycook
-
-sound and music by:
- leon pennycook, innes reid"
+theme_override_fonts/font = ExtResource("3_p23e1")
+text = "the magic floating 
+eyeball was 
+randomely floating in
+space butthen it saw
+ some mutant cows.
+ Oh No!
+the eyeball used the
+ power of the 
+constelations to kill
+the cows and 
+everyone lived
+ happily ever after.
+the end"
 
 [connection signal="pressed" from="ColorRect2/X" to="." method="_on_x_pressed"]
