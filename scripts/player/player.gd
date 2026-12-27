@@ -3,8 +3,10 @@ var pew = preload("res://scenes/player/shot.tscn")
 @onready var pos: Marker2D = $gun/pos
 var cooldown = true
 
-const acceleration = 30.0
-const maxSpeed = 600
+var speedMult = 1
+var acceleration = 15.0*speedMult
+var maxSpeed = 300*speedMult
+var minSpeed = 5*speedMult
 const friction = 20
 var PlayerInput : Vector2
 
@@ -25,6 +27,16 @@ func _physics_process(delta: float) -> void:
 		velocity.y = maxSpeed
 	elif velocity.y < -maxSpeed:
 		velocity.y= -maxSpeed
+	
+	if velocity.x < minSpeed and velocity.x > 0:
+		velocity.x = 0
+	elif velocity.x > -minSpeed and velocity.x < 0:
+		velocity.x = 0
+	
+	if velocity.y < minSpeed and velocity.y > 0:
+		velocity.y = 0
+	elif velocity.y > -minSpeed and velocity.y< 0:
+		velocity.y=0
 
 	move_and_slide()
 	Global.playerPos = position
