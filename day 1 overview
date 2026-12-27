@@ -1,0 +1,34 @@
+what is done:
+
+-player moves around
+-player has health and xp and levels
+-enemies spawn
+-enemies chase player
+-enemies damage player
+-player shoots gun
+-enemies take damage and die
+-stars randomely generate infinetly
+-you can make patterns with stars
+-there are pattern resources containing patterns
+-the patterns are checked
+-you gain xp from killing enemies
+-you level up from xp
+
+-also probably some other stuff
+
+what needs to be done:
+
+-finish health/dieing
+-connect game back to home screen
+-pause menu
+-make abilities
+-make enemies
+-story
+-settings
+-genral ui
+-level up menu
+-leve up system
+
+-lots of animations and sounds
+
+-and probably some other stuff
