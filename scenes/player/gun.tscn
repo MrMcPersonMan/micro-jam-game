@@ -14,8 +14,4 @@ texture = ExtResource("1_ae5e1")
 offset = Vector2(-61.866653, -29.866669)
 
 [node name="pos" type="Marker2D" parent="." unique_id=298079031]
-<<<<<<< HEAD
-position = Vector2(43, 0)
-=======
 position = Vector2(50, 16)
->>>>>>> c590067 (completed and polished gunny shooty things)
