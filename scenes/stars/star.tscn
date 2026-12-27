@@ -26,9 +26,9 @@ seamless = true
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_np8a8"]
 shader = ExtResource("2_vrvj4")
 shader_parameter/resolution = Vector2(250, 250)
-shader_parameter/speed = 0.2
+shader_parameter/speed = 0.80000001192096
 shader_parameter/noise_tex = SubResource("NoiseTexture2D_gc2lv")
-shader_parameter/shift = 0.30000000447036
+shader_parameter/shift = 0.0
 shader_parameter/size = 0.30999999307088
 shader_parameter/mask = 0.10000000149012
 shader_parameter/age = 6.78999984822992
