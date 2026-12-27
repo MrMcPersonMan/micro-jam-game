@@ -9,6 +9,10 @@ var pew = preload("res://scenes/player/shot.tscn")
 var cooldown = true
 const LEO_SYMBOL = preload("uid://dfm2d8dc38pnq")
 const ARIES_SYMBOL = preload("res://icon.svg")
+const PISCES_SYMBOL = preload("uid://b20cnbkhiy4m")
+
+
+signal piscesSig
 
 
 var speedMult = 1
@@ -72,6 +76,8 @@ func _process(delta: float) -> void:
 	if Input.is_action_pressed("shoot"):
 		if cooldown == true:
 			shoot()
+	if Input.is_action_just_pressed("pisces"):
+		pisces()
 			
 func get_input():
 	var input: Vector2
@@ -83,6 +89,7 @@ func shoot():
 	var shot = pew.instantiate()
 	shot.direction = (get_global_mouse_position()-global_position).normalized()
 	shot.global_position = pos.global_position
+	shot.damage = 10*damageMult
 	$"..".add_child(shot)
 	$cooldown.start()
 	cooldown = false
@@ -98,7 +105,6 @@ func _on_hurtbox_body_entered(body: Node2D) -> void:
 	Global.playerHealth -= body.hit(position)
 	
 func abilitySymbol(path):
-	
 	$"../symbol".texture = path
 	$"../symbol".position = global_position
 	$"../symbol".shown = true
@@ -139,7 +145,9 @@ func doAbilitys(ability:Global.Ability):
 		virgo()
 	
 	
-	
+func pisces():
+	abilitySymbol(PISCES_SYMBOL)
+	piscesSig.emit()
 	
 
 	

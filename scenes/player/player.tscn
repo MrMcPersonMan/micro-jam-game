@@ -5,6 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://b3pryan666p7m" path="res://assets/images/eye3.png" id="3_gmlin"]
 [ext_resource type="Texture2D" uid="uid://b77c6glaun5co" path="res://assets/images/eyeFiring.png" id="3_lvxji"]
 [ext_resource type="PackedScene" uid="uid://78qer7jsrx4a" path="res://scenes/ram.tscn" id="4_p47bc"]
+[ext_resource type="Script" uid="uid://cpwt2u44vg4e4" path="res://scripts/player/fishSpawner.gd" id="6_75vfm"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_jmth4"]
 radius = 11.0
@@ -73,5 +74,12 @@ texture = ExtResource("3_gmlin")
 
 [node name="leoTimer" type="Timer" parent="." unique_id=1234841769]
 
+[node name="fishspawner" type="Node2D" parent="." unique_id=1890563670]
+script = ExtResource("6_75vfm")
+
+[node name="timer" type="Timer" parent="fishspawner" unique_id=982871673]
+
+[connection signal="piscesSig" from="." to="fishspawner" method="_on_player_pisces_sig"]
 [connection signal="timeout" from="cooldown" to="." method="_on_cooldown_timeout"]
 [connection signal="body_entered" from="hurtbox" to="." method="_on_hurtbox_body_entered"]
+[connection signal="timeout" from="fishspawner/timer" to="fishspawner" method="_on_timer_timeout"]

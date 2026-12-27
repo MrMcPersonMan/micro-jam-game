@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://baxa056ilvt6e"]
 
 [ext_resource type="Script" uid="uid://cxxgued6horj3" path="res://scripts/player/fish.gd" id="1_m1oem"]
+[ext_resource type="Texture2D" uid="uid://b431n4xgncpo7" path="res://assets/images/fih.png" id="2_l4f3i"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_lvxji"]
 height = 47.99586
@@ -9,6 +10,7 @@ height = 47.99586
 script = ExtResource("1_m1oem")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=723912574]
+texture = ExtResource("2_l4f3i")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=758644868]
 rotation = 1.5728161
