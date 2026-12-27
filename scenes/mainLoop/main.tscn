@@ -8,7 +8,7 @@
 
 [node name="player" parent="." unique_id=86046644 instance=ExtResource("1_ig7tw")]
 
-[node name="Camera2D" type="Camera2D" parent="player" unique_id=1372644882]
+[node name="Camera2D2" type="Camera2D" parent="player" unique_id=1372644882]
 zoom = Vector2(2, 2)
 position_smoothing_enabled = true
 position_smoothing_speed = 1.0
