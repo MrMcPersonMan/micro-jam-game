@@ -11,11 +11,11 @@
 [ext_resource type="PackedScene" uid="uid://c2pmop1mrxlkj" path="res://scenes/mainLoop/death_screen.tscn" id="9_phqiv"]
 
 [sub_resource type="Curve" id="Curve_x6q1b"]
-_data = [Vector2(0, 0), 0.0, 0.0, 0, 0, Vector2(1, 0.19230771), 0.0, 0.0, 0, 0]
+_data = [Vector2(0, 0), 0.0, 0.0, 0, 0, Vector2(1, 0.05384612), 0.0, 0.0, 0, 0]
 point_count = 2
 
 [sub_resource type="Curve" id="Curve_tk0go"]
-_data = [Vector2(0, 0), 0.0, 0.0, 0, 0, Vector2(1, 0.42307693), 0.0, 0.0, 0, 0]
+_data = [Vector2(0, 0), 0.0, 0.0, 0, 0, Vector2(1, 0.3923077), 0.0, 0.0, 0, 0]
 point_count = 2
 
 [node name="root" type="Node2D" unique_id=827616511]
