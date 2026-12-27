@@ -1,10 +1,13 @@
 extends CharacterBody2D
 
+@export var normal_texture: Texture2D
+@export var charge_texture: Texture2D
+
 @export var blood_texture: Texture2D
 var normalSpeed = 50
-@export var speed: float = 50
-@export var stop_distance: float = 0.0
-@export var damage: int = 30
+@export var speed: float = 100
+@export var stop_distance: float = 100.0
+@export var damage: int = 120
 @export var attack_range: float = 40.0
 @export var charge_range: float = 1000
 @export var attack_delay: float = 1.0
@@ -13,7 +16,7 @@ var normalSpeed = 50
 @export var knockback_force: float = 300.0
 
 var charging_direction:Vector2
-const chargeSpeed = 200
+const chargeSpeed = 400
 var cooldown: float = 0.0
 var charge_cooldown: float = 0.0
 var knockback: Vector2 = Vector2.ZERO
@@ -45,6 +48,7 @@ func _physics_process(delta: float) -> void:
 		
 
 		if distance > stop_distance:
+			print(distance, " / ", charge_range)
 			velocity = global_position.direction_to(player.global_position) * speed*speedMod * (0.5 if Input.is_action_pressed("place") else 1.0)
 		else:
 			velocity = Vector2.ZERO
@@ -131,16 +135,18 @@ func charge():
 	charging_direction = (player.global_position-global_position).normalized()
 	$Sprite2D/ColorRect.visible = true
 	$"charging-timer".start()
-	
+
 
 func _on_chargingtimer_timeout() -> void:
 	charging_move = true
 	$Sprite2D/ColorRect.visible=false
+	$Sprite2D.texture = charge_texture
 	$Chargingtimer2.start()
 
 
 func _on_chargingtimer_2_timeout() -> void:
 	charging_move = false
+	$Sprite2D.texture = normal_texture
 	$chargingtimer3.start()
 
 
