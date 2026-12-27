@@ -12,4 +12,4 @@ scale = Vector2(0.46875, 0.46875)
 texture = ExtResource("1_ae5e1")
 
 [node name="pos" type="Marker2D" parent="." unique_id=298079031]
-position = Vector2(21, 0)
+position = Vector2(43, 0)
