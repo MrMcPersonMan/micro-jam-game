@@ -14,6 +14,9 @@ const friction = 20
 var PlayerInput : Vector2
 
 func _physics_process(delta: float) -> void:
+	var mouse = get_global_mouse_position()
+	$Sprite2D.look_at(mouse)
+	$Sprite2D.flip_v = mouse.x < global_position.x
 	PlayerInput = get_input()
 	velocity.x += PlayerInput.x * acceleration
 	velocity.y += PlayerInput.y * acceleration
