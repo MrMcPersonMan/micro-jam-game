@@ -61,6 +61,7 @@ var playerXp:int:
 func _ready() -> void:
 	upgradeScreen.connect(levelUp)
 	finishedUpgrade.connect(resume)
+	doAbility.connect(do)
 	var folder_path = "res://resources"
 	var files := ResourceLoader.list_directory(folder_path)
 	for file_name in files:
@@ -74,7 +75,8 @@ func _ready() -> void:
 			
 	print(allPatterns)
 	
-	
+func do(ability):
+	print("definatly doing ",ability)
 	
 func getUpgrades():
 	var diff = []
