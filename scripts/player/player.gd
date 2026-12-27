@@ -16,6 +16,7 @@ const ARIES_SYMBOL = preload("res://icon.svg")
 const PISCES_SYMBOL = preload("uid://b20cnbkhiy4m")
 
 
+
 signal piscesSig
 
 
@@ -142,6 +143,11 @@ func aries():
 func virgo():
 	print("healing")
 	Global.playerHealth += 20
+	
+func pisces():
+	abilitySymbol(PISCES_SYMBOL)
+	piscesSig.emit()
+	$piscesTimer.start()
 
 func doAbilitys(ability:Global.Ability):
 	print("doing")
@@ -175,7 +181,11 @@ func spawn_ghost() -> void:
 
 
 func _on_leo_timer_timeout() -> void:
-	speedMult *= 1
-	damageMult *= 1
-	resistanceMult *= 1
+	speedMult /= 2
+	damageMult /= 2
+	resistanceMult /= 2
 	
+
+
+func _on_pisces_timer_timeout() -> void:
+	piscesSig.emit()

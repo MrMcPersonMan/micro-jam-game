@@ -93,7 +93,6 @@ func spawn_blood() -> void:
 
 func hit(playerPosition):
 	show()
-	scale = Vector2(5,5)
 	var hit_direction = position - playerPosition
 	knockback = hit_direction.normalized() * knockback_force
 	$Sprite2D.material.set_shader_parameter("flash", 1.0)
