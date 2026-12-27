@@ -72,6 +72,8 @@ shape = SubResource("CapsuleShape2D_6mnih")
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1988917086]
 texture = ExtResource("3_gmlin")
 
+[node name="leoTimer" type="Timer" parent="." unique_id=1234841769]
+
 [node name="fishspawner" type="Node2D" parent="." unique_id=1890563670]
 script = ExtResource("6_75vfm")
 
