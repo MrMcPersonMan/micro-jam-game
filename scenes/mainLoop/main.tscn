@@ -40,9 +40,7 @@ scale = Vector2(1.4727199, 1.4727199)
 [node name="spawner" type="Node2D" parent="." unique_id=364074027]
 process_mode = 1
 script = ExtResource("4_k6y3b")
-
 enemy_scene1 = ExtResource("7_x6q1b")
-
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=340524415]
 
@@ -62,12 +60,3 @@ color = Color(0, 0, 0, 1)
 
 [node name="Whale" parent="." unique_id=997799099 instance=ExtResource("10_bqvtg")]
 scale = Vector2(0.37957287, 0.37957287)
-speed = null
-stop_distance = null
-damage = null
-attack_range = null
-charge_range = null
-attack_delay = null
-charge_delay = null
-health = null
-knockback_force = null

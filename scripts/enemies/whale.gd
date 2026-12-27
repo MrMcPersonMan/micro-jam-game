@@ -6,12 +6,12 @@ extends CharacterBody2D
 @export var blood_texture: Texture2D
 var normalSpeed = 50
 @export var speed: float = 100
-@export var stop_distance: float = 100.0
-@export var damage: int = 120
+@export var stop_distance: float = 200.0
+@export var damage: int = 25
 @export var attack_range: float = 40.0
 @export var charge_range: float = 1000
 @export var attack_delay: float = 1.0
-@export var charge_delay: float = 5.0
+@export var charge_delay: float = 2.0
 @export var health: int = 150
 @export var knockback_force: float = 300.0
 
