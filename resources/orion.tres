@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://i47resryo13h" path="res://icon.svg" id="1_o13e6"]
 [ext_resource type="Script" uid="uid://c7vpkf1tss25y" path="res://scripts/abilityResource.gd" id="2_kjpna"]
+[ext_resource type="Texture2D" uid="uid://c7stou48t46jh" path="res://assets/images/orion.png" id="2_ubq2j"]
 
 [resource]
 script = ExtResource("2_kjpna")
@@ -9,5 +10,6 @@ name = "orion"
 combo = Array[int]([1, 1, 1])
 ability = 12
 description = "makes a shockwave to damage enemies"
+image = ExtResource("2_ubq2j")
 icon = ExtResource("1_o13e6")
 metadata/_custom_type_script = "uid://c7vpkf1tss25y"
