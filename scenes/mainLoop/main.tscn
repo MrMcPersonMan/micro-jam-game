@@ -35,12 +35,11 @@ enemy_scene = ExtResource("2_jk2n2")
 [node name="ui" parent="CanvasLayer" unique_id=1927062866 instance=ExtResource("5_jk2n2")]
 process_mode = 3
 
-[node name="Control" parent="CanvasLayer" unique_id=1187737402 instance=ExtResource("6_bqmtp")]
-process_mode = 3
-visible = false
+[node name="level up screen" parent="CanvasLayer" unique_id=1187737402 instance=ExtResource("6_bqmtp")]
 
 [node name="CanvasLayer2" type="CanvasLayer" parent="." unique_id=830370745]
 layer = -9
+visible = false
 
 [node name="ColorRect" type="ColorRect" parent="CanvasLayer2" unique_id=1670610620]
 offset_right = 1635.0

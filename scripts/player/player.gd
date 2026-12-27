@@ -59,6 +59,7 @@ func _process(delta: float) -> void:
 	if Input.is_action_pressed("shoot"):
 		if cooldown == true:
 			shoot()
+			
 func get_input():
 	var input: Vector2
 	input.x = Input.get_action_strength("right") - Input.get_action_strength("left")
