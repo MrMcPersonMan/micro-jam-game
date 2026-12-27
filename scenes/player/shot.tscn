@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://c63jwlu6nygdb"]
 
 [ext_resource type="Script" uid="uid://cernb5kr6uivn" path="res://scripts/player/shot.gd" id="1_auru2"]
-[ext_resource type="Texture2D" uid="uid://bexmlodhfg4r" path="res://assets/images/pew.png" id="1_kj3c7"]
+[ext_resource type="Texture2D" uid="uid://d0hcssbmrmwf6" path="res://assets/images/laser.png" id="2_auru2"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_auru2"]
 size = Vector2(2, 2)
@@ -16,6 +16,6 @@ shape = SubResource("RectangleShape2D_auru2")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=465055230]
 scale = Vector2(0.32122016, 0.32122016)
-texture = ExtResource("1_kj3c7")
+texture = ExtResource("2_auru2")
 
 [node name="Dissapearance" type="Timer" parent="." unique_id=1123904988]

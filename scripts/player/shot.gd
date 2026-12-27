@@ -6,6 +6,7 @@ var direction: Vector2
 func _ready() -> void:
 	$Dissapearance.start()
 	body_entered.connect(_on_body_entered)
+	look_at(get_global_mouse_position())
 
 func _physics_process(_delta: float) -> void:
 	global_position += direction * SPEED
@@ -17,3 +18,5 @@ func _on_body_entered(body: Node2D) -> void:
 
 func _on_dissapearance_timeout() -> void:
 	queue_free()
+
+		
