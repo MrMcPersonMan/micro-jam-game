@@ -75,6 +75,11 @@ func addXp(xp):
 	playerXp += xp
 	score += xp
 
+func unlock_orion():
+	
+	for item in allPatterns:
+		if item.name == 'orion':
+			unlockAbility.emit(item)
 
 func _ready() -> void:
 	start.connect(fullReset)
@@ -93,6 +98,8 @@ func _ready() -> void:
 			allPatterns.append(res)
 			
 	print(allPatterns)
+
+	
 	
 func do(ability):
 	print("definatly doing ",ability)
@@ -116,3 +123,4 @@ func fullReset():
 	playerMaxHealth = 100
 	playerLevel = 0
 	playerXp = 0
+	unlock_orion.call_deferred()
