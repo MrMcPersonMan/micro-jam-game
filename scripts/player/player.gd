@@ -109,6 +109,7 @@ func shoot():
 	$cooldown.start()
 	cooldown = false
 	show_firing()
+	$GunSound.play()
 
 
 

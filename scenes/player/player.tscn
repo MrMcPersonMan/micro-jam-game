@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://dvlj73eeoac4m" path="res://assets/images/playerTrail.png" id="4_0owmy"]
 [ext_resource type="PackedScene" uid="uid://78qer7jsrx4a" path="res://scenes/ram.tscn" id="4_p47bc"]
 [ext_resource type="Script" uid="uid://cpwt2u44vg4e4" path="res://scripts/player/fishSpawner.gd" id="6_75vfm"]
+[ext_resource type="AudioStream" uid="uid://yssvri7j0olk" path="res://assets/music/Gun sound.wav" id="6_qek5x"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_bsyev"]
 radius = 13.0
@@ -39,6 +40,9 @@ normal_texture = ExtResource("3_gmlin")
 firing_texture = ExtResource("3_75vfm")
 ghost_texture = ExtResource("4_0owmy")
 ram_scene = ExtResource("4_p47bc")
+
+[node name="GunSound" type="AudioStreamPlayer" parent="." unique_id=481809640]
+stream = ExtResource("6_qek5x")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=91315085]
 shape = SubResource("CircleShape2D_bsyev")
