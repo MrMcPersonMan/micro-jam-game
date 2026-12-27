@@ -1,13 +1,14 @@
 [gd_scene format=3 uid="uid://c63jwlu6nygdb"]
 
-[ext_resource type="Script" uid="uid://cernb5kr6uivn" path="res://scripts/shot.gd" id="1_auru2"]
-[ext_resource type="Texture2D" uid="uid://bexmlodhfg4r" path="res://assets/pew.png" id="1_kj3c7"]
+[ext_resource type="Script" uid="uid://cernb5kr6uivn" path="res://scripts/player/shot.gd" id="1_auru2"]
+[ext_resource type="Texture2D" uid="uid://bexmlodhfg4r" path="res://assets/images/pew.png" id="1_kj3c7"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_auru2"]
 size = Vector2(2, 2)
 
 [node name="shot" type="Area2D" unique_id=1163610078]
-collision_mask = 2
+collision_layer = 0
+collision_mask = 4
 script = ExtResource("1_auru2")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=710030995]

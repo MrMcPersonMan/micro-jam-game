@@ -2,19 +2,24 @@
 
 [ext_resource type="PackedScene" uid="uid://cy67c6k6my24r" path="res://scenes/stars/star.tscn" id="1_ysatv"]
 [ext_resource type="Script" uid="uid://bgkdarkoksyjb" path="res://scripts/stars/star_grid.gd" id="2_np8a8"]
+[ext_resource type="Script" uid="uid://c1i1wl2lpmgcu" path="res://scripts/stars/pattern_manager.gd" id="3_np8a8"]
 
 [sub_resource type="TileSetScenesCollectionSource" id="TileSetScenesCollectionSource_np4up"]
 scenes/1/scene = ExtResource("1_ysatv")
 scenes/1/display_placeholder = true
 
 [sub_resource type="TileSet" id="TileSet_ua0du"]
-tile_size = Vector2i(300, 300)
+tile_size = Vector2i(200, 200)
 sources/0 = SubResource("TileSetScenesCollectionSource_np4up")
 
-[node name="StarGrid" type="TileMapLayer" unique_id=2125953010 node_paths=PackedStringArray("line")]
+[node name="StarGrid" type="TileMapLayer" unique_id=2125953010 node_paths=PackedStringArray("line", "patternManager")]
 tile_map_data = PackedByteArray("AAD//wAAAAAAAAAAAQAAAAAAAAAAAAAAAQABAAEAAAAAAAAAAQAAAAEAAAAAAAAAAQABAAAAAAAAAAAAAQACAAAAAAAAAAAAAQA=")
 tile_set = SubResource("TileSet_ua0du")
 script = ExtResource("2_np8a8")
 line = NodePath("Line2D")
+patternManager = NodePath("patternManager")
 
 [node name="Line2D" type="Line2D" parent="." unique_id=943820215]
+
+[node name="patternManager" type="Node" parent="." unique_id=2127619714]
+script = ExtResource("3_np8a8")
