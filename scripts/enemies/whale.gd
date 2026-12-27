@@ -6,16 +6,16 @@ var normalSpeed = 50
 @export var stop_distance: float = 0.0
 @export var damage: int = 30
 @export var attack_range: float = 40.0
-@export var charge_range: float = 300
+@export var charge_range: float = 1000
 @export var attack_delay: float = 1.0
 @export var charge_delay: float = 5.0
 @export var health: int = 150
 @export var knockback_force: float = 300.0
 
 var charging_direction:Vector2
-
+const chargeSpeed = 200
 var cooldown: float = 0.0
-var charge_cooldown = 0.0
+var charge_cooldown: float = 0.0
 var knockback: Vector2 = Vector2.ZERO
 var charging = false
 var charging_move = false
@@ -63,7 +63,7 @@ func _physics_process(delta: float) -> void:
 		player.take_damage(damage)
 		cooldown = attack_delay
 	
-	if distance <= charge_range and charge_cooldown <= 0.0 and player.has_method("take_damage"):
+	if distance <= charge_range and charge_cooldown <= 0.0:
 		charge()
 		charge_cooldown = charge_delay
 
@@ -126,11 +126,23 @@ func _on_slow_timer_timeout() -> void:
 	speedMod = 1
 
 func charge():
+	var player = get_tree().get_first_node_in_group("player") as Node2D
 	charging = true
-	charging_direction = (Player.global_position-global_position).normalized()
-	$ColorRect.visible = true
+	charging_direction = (player.global_position-global_position).normalized()
+	$Sprite2D/ColorRect.visible = true
 	$"charging-timer".start()
 	
 
 func _on_chargingtimer_timeout() -> void:
 	charging_move = true
+	$Sprite2D/ColorRect.visible=false
+	$Chargingtimer2.start()
+
+
+func _on_chargingtimer_2_timeout() -> void:
+	charging_move = false
+	$chargingtimer3.start()
+
+
+func _on_chargingtimer_3_timeout() -> void:
+	charging = false

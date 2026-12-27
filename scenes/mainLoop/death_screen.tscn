@@ -4,6 +4,7 @@
 
 [node name="Death Screen" type="Control" unique_id=381315326]
 process_mode = 3
+z_index = 100
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -19,8 +20,10 @@ script = ExtResource("1_or26q")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=691424]
 layout_mode = 0
-offset_right = 1152.0
-offset_bottom = 647.0
+offset_left = -68.0
+offset_top = -72.0
+offset_right = 1208.0
+offset_bottom = 680.0
 color = Color(0, 0, 0, 1)
 
 [node name="Label" type="Label" parent="." unique_id=304848812]
