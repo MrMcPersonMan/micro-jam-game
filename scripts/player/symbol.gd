@@ -15,13 +15,6 @@ func _process(delta: float) -> void:
 		
 
 
-
-
-
 func _on_dissapearance_timeout() -> void:
 	hide()
 	shown = false
-	scale.x = 1
-	scale.y = 1
-	modulate = "ffffff"
-	

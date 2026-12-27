@@ -14,6 +14,7 @@ config/name="new-game-jam"
 run/main_scene="uid://bassbxfbbiyk1"
 config/features=PackedStringArray("4.8", "Forward Plus")
 config/icon="res://icon.svg"
+<<<<<<<HEADconfig/name="new-game-jam"
 
 [autoload]
 
@@ -261,9 +262,6 @@ castSpell={
 )]
 }
 pause={
-leo={
-pause={
-
 "deadzone": 0.2,
 "events": [Object(InputEventKey,
 "resource_local_to_scene": false,
@@ -276,20 +274,6 @@ pause={
 "meta_pressed": false,
 "pressed": false,
 "keycode": 0,
-"physical_keycode": 49,
-"key_label": 0,
-"unicode": 49,
-"location": 0,
-"echo": false,
-"script": null
-)]
-}
-libra={
-"deadzone": 0.2,
-"events": [Object(InputEventKey,
-"resource_local_to_scene": false,
-"resource_name": "",
-"device": -1,
 "physical_keycode": 80,
 "key_label": 0,
 "unicode": 112,
@@ -307,39 +291,9 @@ libra={
 "meta_pressed": false,
 "pressed": false,
 "keycode": 0,
-
-"physical_keycode": 50,
-"key_label": 0,
-"unicode": 50,
-"location": 0,
-"echo": false,
-"script": null
-)]
-}
-pisces={
-"deadzone": 0.2,
-"events": [Object(InputEventKey,
-"resource_local_to_scene": false,
-"resource_name": "",
-"device": -1,
-
-"window_id": 0,
-"alt_pressed": false,
-"shift_pressed": false,
-"ctrl_pressed": false,
-"meta_pressed": false,
-"pressed": false,
-"keycode": 0,
 "physical_keycode": 4194305,
 "key_label": 0,
 "unicode": 0,
-"physical_keycode": 51,
-"key_label": 0,
-"unicode": 51,
-"physical_keycode": 4194305,
-"key_label": 0,
-"unicode": 0,
-
 "location": 0,
 "echo": false,
 "script": null
