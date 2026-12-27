@@ -1,12 +1,13 @@
 extends Node2D
 signal story
-signal start
+
 signal credits
 signal settings
-const MAIN = preload("res://main.tscn")
+const MAIN = preload("res://scenes/mainLoop/main.tscn")
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
+	Global.menu.connect(menu)
 	show()
 
 
@@ -14,11 +15,15 @@ func _ready() -> void:
 func _process(delta: float) -> void:
 	pass
 
+func menu():
+	show()
+
 
 func _on_play_pressed() -> void:
 	var game = MAIN.instantiate()
+	Global.start.emit()
 	get_tree().get_root().add_child(game)
-	queue_free()
+	hide()
 
 func _on_story_pressed() -> void:
 	story.emit()

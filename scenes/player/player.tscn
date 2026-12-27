@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://deutq4luvf2k"]
 
-[ext_resource type="Script" uid="uid://41m3o8ge7y3e" path="res://scripts/player.gd" id="1_u63mc"]
+[ext_resource type="Script" uid="uid://41m3o8ge7y3e" path="res://scripts/player/player.gd" id="1_u63mc"]
 [ext_resource type="PackedScene" uid="uid://cwpvgkiewctgt" path="res://scenes/player/gun.tscn" id="2_dovo2"]
-[ext_resource type="Texture2D" uid="uid://c4bcy4ydrsk3h" path="res://assets/player.png" id="3_gmlin"]
+[ext_resource type="Texture2D" uid="uid://c4bcy4ydrsk3h" path="res://assets/images/player.png" id="3_gmlin"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_8afob"]
 
@@ -38,7 +38,7 @@ wait_time = 0.5
 one_shot = true
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=815489387]
-zoom = Vector2(2, 2)
+zoom = Vector2(0.5, 0.5)
 
 [node name="Area2D" type="Area2D" parent="." unique_id=1574380529]
 collision_layer = 2
@@ -46,6 +46,7 @@ collision_mask = 2
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1826354179]
 shape = SubResource("RectangleShape2D_dovo2")
+
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1988917086]
 texture = ExtResource("3_gmlin")
 

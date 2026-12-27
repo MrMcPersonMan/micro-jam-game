@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bhpv44osogtka"
-path="res://.godot/imported/StarSprite.png-a6a679387e9bb67458aa27a84c90be16.ctex"
+uid="uid://bexmlodhfg4r"
+path="res://.godot/imported/pew.png-ae52dbc8651eb2dc77a1fd44acbdd1e7.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/StarSprite.png"
-dest_files=["res://.godot/imported/StarSprite.png-a6a679387e9bb67458aa27a84c90be16.ctex"]
+source_file="res://assets/images/pew.png"
+dest_files=["res://.godot/imported/pew.png-ae52dbc8651eb2dc77a1fd44acbdd1e7.ctex"]
 
 [params]
 

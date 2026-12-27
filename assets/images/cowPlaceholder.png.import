@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bpwaiqa63n7lk"
-path="res://.godot/imported/cowPlaceholder.png-f438d625845e1e44843b3886a27f3b62.ctex"
+path="res://.godot/imported/cowPlaceholder.png-19ae9ceaa80a5324909fc44ba8b1e6e8.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/cowPlaceholder.png"
-dest_files=["res://.godot/imported/cowPlaceholder.png-f438d625845e1e44843b3886a27f3b62.ctex"]
+source_file="res://assets/images/cowPlaceholder.png"
+dest_files=["res://.godot/imported/cowPlaceholder.png-19ae9ceaa80a5324909fc44ba8b1e6e8.ctex"]
 
 [params]
 

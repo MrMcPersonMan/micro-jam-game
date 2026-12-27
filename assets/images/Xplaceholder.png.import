@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://duecbbfxcmofs"
-path="res://.godot/imported/LVLup-buffBox-Pressed-Sprite.png-d06f8b09c14bb7846e83e99034ca0d7a.ctex"
+uid="uid://jbjqdwsl5qyv"
+path="res://.godot/imported/Xplaceholder.png-cff696c772b01eb14e84c5586788daac.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/LVLup-buffBox-Pressed-Sprite.png"
-dest_files=["res://.godot/imported/LVLup-buffBox-Pressed-Sprite.png-d06f8b09c14bb7846e83e99034ca0d7a.ctex"]
+source_file="res://assets/images/Xplaceholder.png"
+dest_files=["res://.godot/imported/Xplaceholder.png-cff696c772b01eb14e84c5586788daac.ctex"]
 
 [params]
 

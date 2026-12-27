@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://jbjqdwsl5qyv"
-path="res://.godot/imported/Xplaceholder.png-4c52c82d754089498f464118720288a7.ctex"
+uid="uid://rrf7m2robqdd"
+path="res://.godot/imported/blood.png-6f1e0600abc2a58757d6da5f1c7fe18e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Xplaceholder.png"
-dest_files=["res://.godot/imported/Xplaceholder.png-4c52c82d754089498f464118720288a7.ctex"]
+source_file="res://assets/images/blood.png"
+dest_files=["res://.godot/imported/blood.png-6f1e0600abc2a58757d6da5f1c7fe18e.ctex"]
 
 [params]
 

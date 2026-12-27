@@ -8,9 +8,6 @@ const maxSpeed = 600
 const friction = 20
 var PlayerInput : Vector2
 
-
-
-
 func _physics_process(delta: float) -> void:
 	PlayerInput = get_input()
 	velocity.x += PlayerInput.x * acceleration
@@ -30,6 +27,7 @@ func _physics_process(delta: float) -> void:
 		velocity.y= -maxSpeed
 
 	move_and_slide()
+	Global.playerPos = position
 	
 	
 func _process(delta: float) -> void:

@@ -1,7 +1,20 @@
 [gd_scene format=3 uid="uid://cy67c6k6my24r"]
 
-[ext_resource type="Script" uid="uid://t0vph7tr83nh" path="res://scenes/stars/starHitbox.gd" id="1_37pli"]
-[ext_resource type="Script" uid="uid://b24rwgqdkbywk" path="res://scenes/stars/star.gd" id="1_vrvj4"]
+[ext_resource type="Script" uid="uid://b24rwgqdkbywk" path="res://scripts/stars/star.gd" id="1_vrvj4"]
+
+[sub_resource type="GDScript" id="GDScript_37pli"]
+script/source = "extends Area2D
+
+
+# Called when the node enters the scene tree for the first time.
+func _ready() -> void:
+	pass # Replace with function body.
+
+
+# Called every frame. 'delta' is the elapsed time since the previous frame.
+func _process(delta: float) -> void:
+	pass
+"
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_vrvj4"]
 radius = 33.01515
@@ -18,7 +31,7 @@ uv = PackedVector2Array(66.66699, 0, 117.33365, -50.666664, 144.00034, 5.333336,
 [node name="Area2D" type="Area2D" parent="." unique_id=1597331648]
 collision_layer = 2
 collision_mask = 2
-script = ExtResource("1_37pli")
+script = SubResource("GDScript_37pli")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=556178531]
 shape = SubResource("CircleShape2D_vrvj4")

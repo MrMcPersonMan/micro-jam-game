@@ -19,6 +19,10 @@ signal cannot_connect
 signal incorrect
 signal unlockAbility(ability)
 signal upgradeScreen
+signal start
+signal menu
+signal pause
+signal unpause
 
 var playerHealth:int = 100
 
