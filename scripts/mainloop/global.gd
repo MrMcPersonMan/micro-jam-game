@@ -10,6 +10,8 @@ var playerPos:Vector2
 var allPatterns:Array[SpecialAbility] = []
 var unlockedPatterns:Array[SpecialAbility] = []
 
+var EnemyCount:int
+
 enum Ability {ARIES,TAURUS,GEMINI,CANCER,LEO,VIRGO,LIBRA,SCORPIUS,SAGITTARIUS,CAPRICORNUS,AQUARIUS,PISCES,EMPTY}
 enum Why{DEATH,QUIT}
 
