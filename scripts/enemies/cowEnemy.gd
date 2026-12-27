@@ -54,6 +54,7 @@ func take_hit(hit_direction: Vector2,damage, force_multiplier: float = 1.0,) -> 
 		Global.playerXp += 1
 		spawn_blood()
 		queue_free()
+		Global.EnemyCount -= 1 
 		return
 
 	knockback = hit_direction.normalized() * knockback_force * force_multiplier
