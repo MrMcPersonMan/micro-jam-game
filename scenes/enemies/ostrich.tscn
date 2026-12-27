@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://dp8xsp47dcf5h"]
 
 [ext_resource type="Script" uid="uid://bq1lsvvl874rx" path="res://scripts/enemies/ostrich.gd" id="1_clwt3"]
-[ext_resource type="Texture2D" uid="uid://csw2ns0g2tdgb" path="res://assets/images/cowThrusting.png" id="2_4npwn"]
+[ext_resource type="Texture2D" uid="uid://csfw61xurmvfk" path="res://assets/images/ostrich.png" id="2_clwt3"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_vtssv"]
 
@@ -13,9 +13,9 @@ script = ExtResource("1_clwt3")
 shape = SubResource("CircleShape2D_vtssv")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=928222583]
-position = Vector2(-11.999998, -2)
+position = Vector2(-10.000001, -2)
 scale = Vector2(0.875, 0.84375)
-texture = ExtResource("2_4npwn")
+texture = ExtResource("2_clwt3")
 
 [node name="slowTimer" type="Timer" parent="." unique_id=541201591]
 wait_time = 10.0
