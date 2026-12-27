@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://bc067wrv07c6i"]
 
 [ext_resource type="Script" uid="uid://dycqqxvywu1cw" path="res://scripts/enemies/whale.gd" id="1_wal1b"]
-[ext_resource type="Texture2D" uid="uid://b431n4xgncpo7" path="res://assets/images/fih.png" id="2_igtnu"]
+[ext_resource type="Texture2D" uid="uid://deove2smig1md" path="res://assets/images/whale.png" id="2_igtnu"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_wal1b"]
 radius = 32.09263

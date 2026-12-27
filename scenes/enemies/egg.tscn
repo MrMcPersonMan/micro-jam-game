@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://w8ntb8x1xvlv"]
+
+[ext_resource type="Script" uid="uid://cgruuuksevbic" path="res://scripts/enemies/egg.gd" id="1_mlmwk"]
+[ext_resource type="Texture2D" uid="uid://d0hcssbmrmwf6" path="res://assets/images/laser.png" id="2_d82bo"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_auru2"]
+size = Vector2(14, 14)
+
+[node name="egg" type="Area2D" unique_id=1163610078 groups=["enemy"]]
+z_index = -2
+collision_layer = 8
+collision_mask = 0
+script = ExtResource("1_mlmwk")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=710030995]
+position = Vector2(0.2790451, 0.2790451)
+shape = SubResource("RectangleShape2D_auru2")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=465055230]
+position = Vector2(0.2790451, 0.2790451)
+scale = Vector2(0.32122016, 0.32122016)
+texture = ExtResource("2_d82bo")
+
+[node name="Dissapearance" type="Timer" parent="." unique_id=1123904988]
+wait_time = 10.0
