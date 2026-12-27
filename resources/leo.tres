@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://c7vpkf1tss25y" path="res://scripts/abilityResource.gd" id="1_a4gc2"]
 [ext_resource type="Texture2D" uid="uid://dfm2d8dc38pnq" path="res://assets/ability symbols/leo_symbol.png" id="1_s3afc"]
-[ext_resource type="Texture2D" uid="uid://i47resryo13h" path="res://icon.svg" id="3_yjis4"]
+[ext_resource type="Texture2D" uid="uid://b134rhf2av33f" path="res://assets/images/leo.png" id="2_yjis4"]
 
 [resource]
 script = ExtResource("1_a4gc2")
@@ -11,6 +11,6 @@ combo = Array[int]([1, 1, 2, 1])
 ability = 4
 description = "temporary speed and damage boost
 "
-image = ExtResource("3_yjis4")
+image = ExtResource("2_yjis4")
 icon = ExtResource("1_s3afc")
 metadata/_custom_type_script = "uid://c7vpkf1tss25y"

@@ -8,6 +8,8 @@
 [ext_resource type="PackedScene" uid="uid://78qer7jsrx4a" path="res://scenes/ram.tscn" id="4_p47bc"]
 [ext_resource type="AudioStream" uid="uid://crr3noqg7a6gs" path="res://assets/music/leo.wav" id="6_5gtgg"]
 [ext_resource type="Script" uid="uid://cpwt2u44vg4e4" path="res://scripts/player/fishSpawner.gd" id="6_75vfm"]
+[ext_resource type="AudioStream" uid="uid://c8v62je57lb24" path="res://assets/music/aries.wav" id="6_fm80t"]
+[ext_resource type="AudioStream" uid="uid://c74irgytkt5yp" path="res://assets/music/libra.wav" id="6_gx1jg"]
 [ext_resource type="AudioStream" uid="uid://cpxg5dvta3mfy" path="res://assets/music/virgo.wav" id="6_je7p5"]
 [ext_resource type="AudioStream" uid="uid://yssvri7j0olk" path="res://assets/music/Gun sound.wav" id="6_qek5x"]
 [ext_resource type="AudioStream" uid="uid://nmb6iltlryhk" path="res://assets/music/picies.wav" id="7_fm80t"]
@@ -43,6 +45,13 @@ normal_texture = ExtResource("3_gmlin")
 firing_texture = ExtResource("3_75vfm")
 ghost_texture = ExtResource("4_0owmy")
 ram_scene = ExtResource("4_p47bc")
+
+[node name="Libra" type="AudioStreamPlayer" parent="." unique_id=1919535056]
+stream = ExtResource("6_gx1jg")
+
+[node name="Aries" type="AudioStreamPlayer" parent="." unique_id=2072159247]
+stream = ExtResource("6_fm80t")
+volume_db = -26.877
 
 [node name="Virgo" type="AudioStreamPlayer" parent="." unique_id=295694357]
 stream = ExtResource("6_je7p5")

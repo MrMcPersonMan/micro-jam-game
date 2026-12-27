@@ -11,7 +11,9 @@ func _ready() -> void:
 	
 func _process(delta: float) -> void:
 	if not currentEnemy:
-		findTarget()
+		currentEnemy = findTarget()
+		if currentEnemy == null:
+			queue_free()
 	direction = (currentEnemy.global_position-global_position).normalized()
 	global_position += direction*speed
 	
@@ -23,13 +25,16 @@ func findTarget():
 	enemies = get_tree().get_nodes_in_group("enemy")
 	var minDist = 100000
 	var count = 0
-	var index = 0
+	var index = -1
 	for enemy in enemies:
 		var distance = pythagorous(enemy.global_position.y - position.y, enemy.global_position.x - position.x)
 		if distance  < minDist:
 			minDist = distance
 			index = count
 		count += 1
+	
+	if index == -1:
+		return null
 	return(enemies[index])
 
 func _on_die_timeout() -> void:

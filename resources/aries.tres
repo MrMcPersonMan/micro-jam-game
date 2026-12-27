@@ -2,12 +2,13 @@
 
 [ext_resource type="Texture2D" uid="uid://i47resryo13h" path="res://icon.svg" id="1_itklh"]
 [ext_resource type="Script" uid="uid://c7vpkf1tss25y" path="res://scripts/abilityResource.gd" id="2_j458p"]
+[ext_resource type="Texture2D" uid="uid://cfkk4cx7cpc5n" path="res://assets/images/aries.png" id="2_ofi6d"]
 
 [resource]
 script = ExtResource("2_j458p")
 name = "aries"
 combo = Array[int]([1, 1, 3])
 description = "ram go shove"
-image = ExtResource("1_itklh")
+image = ExtResource("2_ofi6d")
 icon = ExtResource("1_itklh")
 metadata/_custom_type_script = "uid://c7vpkf1tss25y"
