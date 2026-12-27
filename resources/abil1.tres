@@ -4,6 +4,6 @@
 
 [resource]
 script = ExtResource("1_wkru7")
-name = "ability 1"
+name = "leo"
 combo = Array[int]([3, 0, 2, 1])
 metadata/_custom_type_script = "uid://c7vpkf1tss25y"

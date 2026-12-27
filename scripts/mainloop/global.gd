@@ -10,7 +10,7 @@ var playerPos:Vector2
 var allPatterns:Array[SpecialAbility] = []
 var unlockedPatterns:Array[SpecialAbility] = []
 
-enum Ability {ability1, ability2,ability3}
+enum Ability {ARIES,TAURUS,GEMINI,CANCER,LEO,VIRGO,LIBRA,SCORPIUS,SAGITTARIUS,CAPRICORNUS,AQUARIUS,PISCES}
 
 signal doAbility(ability)
 signal cannot_connect
@@ -21,8 +21,17 @@ signal start
 signal menu
 signal pause
 signal unpause
+signal death
 
-var playerHealth:int = 100
+var playerHealth:int = 100:
+	set(value):
+		if value <= 0:
+			playerHealth = 0
+			death.emit()
+		elif value > playerMaxHealth:
+			playerHealth = playerMaxHealth
+		else:
+			playerHealth = value
 var playerMaxHealth:int = 100
 
 var playerLevel:int = 0

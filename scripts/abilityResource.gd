@@ -28,5 +28,6 @@ var patternList:
 		
 func execute():
 	run()
-	callable.call()
+	if not callable.is_null():
+		callable.call()
 	Global.doAbility.emit(ability)

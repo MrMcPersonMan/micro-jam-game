@@ -3,7 +3,7 @@
 [ext_resource type="PackedScene" uid="uid://deutq4luvf2k" path="res://scenes/player/player.tscn" id="1_u5pbm"]
 [ext_resource type="PackedScene" uid="uid://cvc0fik3ko450" path="res://scenes/enemies/cowEnemy.tscn" id="2_jk2n2"]
 [ext_resource type="PackedScene" uid="uid://xa2nf6a7jp51" path="res://scenes/stars/starGrid.tscn" id="3_bqmtp"]
-[ext_resource type="Script" uid="uid://c310x473fpjkk" path="res://scripts/spawner.gd" id="4_k6y3b"]
+[ext_resource type="Script" uid="uid://c310x473fpjkk" path="res://scripts/enemies/spawner.gd" id="4_k6y3b"]
 [ext_resource type="PackedScene" uid="uid://4qj3wqyknpv0" path="res://scenes/onscreenUI.tscn" id="5_jk2n2"]
 
 [node name="root" type="Node2D" unique_id=827616511]

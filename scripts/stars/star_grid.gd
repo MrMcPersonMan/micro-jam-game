@@ -3,6 +3,7 @@ extends TileMapLayer
 @export var probability:float = 0.5
 @export var load_radius: int = 3
 @export var line:Line2D
+@export var line2:Line2D
 @export var patternManager:Node
 
 var directionList:Array = []
@@ -16,15 +17,16 @@ const DOWN = Vector2i(0,1)
 var loaded_cells: Dictionary = {}
 var last_player_cell: Vector2i = Vector2i(999999, 999999)
 
-func newPoint(pos):
+func newPoint(rootPos,actualPos):
 	
 	print("previus point")
 	
-	var local = local_to_map(pos)
+	var local = local_to_map(rootPos)
 	
 	if previusPointPos == null:
 		previusPointPos = local
-		line.add_point(pos)
+		line.add_point(actualPos)
+		line2.add_point(actualPos)
 		return
 	
 	print("local: ",local)
@@ -50,11 +52,13 @@ func newPoint(pos):
 			directionList = []
 			previusPointPos = null
 			line.clear_points()
+			line2.clear_points()
 			Global.cannot_connect.emit()
 			return
 	
 	previusPointPos = local
-	line.add_point(pos)
+	line.add_point(actualPos)
+	line2.add_point(actualPos)
 		
 
 func _process(_delta: float) -> void:
@@ -97,6 +101,7 @@ func reset():
 	directionList = []
 	previusPointPos = null
 	line.clear_points()
+	line2.clear_points()
 	
 	
 	
