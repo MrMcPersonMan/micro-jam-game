@@ -118,6 +118,7 @@ func _on_cooldown_timeout() -> void:
 
 
 func _on_hurtbox_body_entered(body: Node2D) -> void:
+	print("damaged by: ",body)
 	Global.playerHealth -= body.hit(position)
 	
 func abilitySymbol(path):

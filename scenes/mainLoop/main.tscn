@@ -3,7 +3,6 @@
 [ext_resource type="AudioStream" uid="uid://b2g55tf2ej0ko" path="res://assets/music/Main music.wav" id="1_phqiv"]
 [ext_resource type="PackedScene" uid="uid://deutq4luvf2k" path="res://scenes/player/player.tscn" id="1_u5pbm"]
 [ext_resource type="PackedScene" uid="uid://dp8xsp47dcf5h" path="res://scenes/enemies/ostrich.tscn" id="1_x6q1b"]
-[ext_resource type="PackedScene" uid="uid://cvc0fik3ko450" path="res://scenes/enemies/cowEnemy.tscn" id="2_jk2n2"]
 [ext_resource type="PackedScene" uid="uid://xa2nf6a7jp51" path="res://scenes/stars/starGrid.tscn" id="3_bqmtp"]
 [ext_resource type="PackedScene" uid="uid://buqdueuxdv7r8" path="res://scenes/player/symbol.tscn" id="4_gci7s"]
 [ext_resource type="Script" uid="uid://c310x473fpjkk" path="res://scripts/enemies/spawner.gd" id="4_k6y3b"]
@@ -12,6 +11,14 @@
 [ext_resource type="PackedScene" uid="uid://bau2glk3s0odc" path="res://scenes/cowEnemy.tscn" id="7_x6q1b"]
 [ext_resource type="PackedScene" uid="uid://c2pmop1mrxlkj" path="res://scenes/mainLoop/death_screen.tscn" id="9_phqiv"]
 [ext_resource type="PackedScene" uid="uid://bc067wrv07c6i" path="res://scenes/enemies/whale.tscn" id="10_bqvtg"]
+
+[sub_resource type="Curve" id="Curve_x6q1b"]
+_data = [Vector2(0, 0), 0.0, 0.0, 0, 0, Vector2(1, 0.19230771), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="Curve" id="Curve_tk0go"]
+_data = [Vector2(0, 0), 0.0, 0.0, 0, 0, Vector2(1, 0.42307693), 0.0, 0.0, 0, 0]
+point_count = 2
 
 [node name="root" type="Node2D" unique_id=827616511]
 
@@ -32,17 +39,14 @@ collision_layer = 4
 
 [node name="dissapearance" type="Timer" parent="symbol" unique_id=695742388]
 
-[node name="cowEnemy" parent="." unique_id=1507131985 instance=ExtResource("2_jk2n2")]
-process_mode = 1
-position = Vector2(100, 0)
-scale = Vector2(1.4727199, 1.4727199)
-
 [node name="spawner" type="Node2D" parent="." unique_id=364074027]
 process_mode = 1
 script = ExtResource("4_k6y3b")
-
 enemy_scene1 = ExtResource("7_x6q1b")
-
+enemy_scene2 = ExtResource("10_bqvtg")
+enemy_scene3 = ExtResource("1_x6q1b")
+whaleFrequencyCurve = SubResource("Curve_x6q1b")
+ostrichFrequencyCurve = SubResource("Curve_tk0go")
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=340524415]
 
@@ -59,15 +63,3 @@ offset_bottom = 1088.0
 color = Color(0, 0, 0, 1)
 
 [node name="Death Screen" parent="." unique_id=381315326 instance=ExtResource("9_phqiv")]
-
-[node name="Whale" parent="." unique_id=997799099 instance=ExtResource("10_bqvtg")]
-scale = Vector2(0.37957287, 0.37957287)
-speed = null
-stop_distance = null
-damage = null
-attack_range = null
-charge_range = null
-attack_delay = null
-charge_delay = null
-health = null
-knockback_force = null
