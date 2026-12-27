@@ -13,10 +13,11 @@ func _ready() -> void:
 
 func spawn_enemy() -> void:
 	var player = get_tree().get_first_node_in_group("player") as Node2D
-	if player == null or enemy_scene == null:
+	if player == null or enemy_scene == null or Global.EnemyCount >= 30:
 		return
 
 	var enemy = enemy_scene.instantiate()
 	var offset = Vector2.from_angle(randf() * TAU) * spawn_distance
 	add_child(enemy)
+	Global.EnemyCount += 1
 	enemy.global_position = player.global_position + offset
