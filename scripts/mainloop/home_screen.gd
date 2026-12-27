@@ -18,13 +18,14 @@ func _process(delta: float) -> void:
 
 func menu():
 	show()
-	var game = get_node("../root")
+	var game = get_parent().get_child(2)
 	game.queue_free()
 	$MenuMusic.play()
 
 
 func reset():
-	var game = get_node("../root")
+	var game = get_parent().get_child(2)
+	print("deleting: ",game)
 	game.queue_free()
 	var game2 = MAIN.instantiate()
 	Global.start.emit()

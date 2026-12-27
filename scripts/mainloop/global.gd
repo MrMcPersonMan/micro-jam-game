@@ -69,7 +69,9 @@ var playerXp:int:
 			playerXp = value
 
 
+
 func _ready() -> void:
+	start.connect(fullReset)
 	upgradeScreen.connect(levelUp)
 	finishedUpgrade.connect(resume)
 	doAbility.connect(do)
@@ -101,3 +103,9 @@ func levelUp():
 
 func resume():
 	get_tree().paused = false
+
+func fullReset():
+	playerHealth = 100
+	playerMaxHealth = 100
+	playerLevel = 0
+	playerXp = 0
