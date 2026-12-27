@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://bassbxfbbiyk1"]
 
 [ext_resource type="Script" uid="uid://baynl0hgllxuh" path="res://scripts/mainloop/home_screen.gd" id="1_ei0ng"]
+[ext_resource type="AudioStream" uid="uid://cdxckorrie31f" path="res://assets/music/Menu music.wav" id="2_6cks8"]
 [ext_resource type="PackedScene" uid="uid://cyo627n4jkyep" path="res://scenes/mainLoop/home screen/credits.tscn" id="2_q5e3r"]
 [ext_resource type="PackedScene" uid="uid://cnfanm0vujahj" path="res://scenes/mainLoop/home screen/settings.tscn" id="4_bsyev"]
 [ext_resource type="Texture2D" uid="uid://csw2ns0g2tdgb" path="res://assets/images/cowThrusting.png" id="5_t6frm"]
@@ -9,6 +10,10 @@
 
 [node name="Home Screen" type="Node2D" unique_id=376081883]
 script = ExtResource("1_ei0ng")
+
+[node name="MenuMusic" type="AudioStreamPlayer" parent="." unique_id=1223477171]
+stream = ExtResource("2_6cks8")
+autoplay = true
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=726298290]
 offset_right = 1157.0
