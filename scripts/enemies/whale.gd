@@ -24,6 +24,10 @@ var charging = false
 var charging_move = false
 var speedMod = 1
 
+const WHALE = preload("uid://deove2smig1md")
+const WHALE_CHARGE = preload("uid://bjqcesyny2xig")
+
+
 func _ready() -> void:
 	var playerr = get_tree().get_first_node_in_group("player") as Node2D
 
@@ -123,7 +127,7 @@ func hit(playerPosition):
 	$Sprite2D.material.set_shader_parameter("flash", 1.0)
 	create_tween().tween_property($Sprite2D.material, "shader_parameter/flash", 0.0, 0.15)
 	
-	return 5
+	return damage
 
 
 func _on_slow_timer_timeout() -> void:
@@ -142,13 +146,14 @@ func _on_chargingtimer_timeout() -> void:
 	$Sprite2D/ColorRect.visible=false
 	$Sprite2D.texture = charge_texture
 	$Chargingtimer2.start()
+	$Sprite2D.texture = WHALE_CHARGE
 
 
 func _on_chargingtimer_2_timeout() -> void:
 	charging_move = false
 	$Sprite2D.texture = normal_texture
 	$chargingtimer3.start()
-
+	$Sprite2D.texture = WHALE
 
 func _on_chargingtimer_3_timeout() -> void:
 	charging = false

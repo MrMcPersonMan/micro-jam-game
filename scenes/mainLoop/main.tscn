@@ -2,6 +2,7 @@
 
 [ext_resource type="AudioStream" uid="uid://b2g55tf2ej0ko" path="res://assets/music/Main music.wav" id="1_phqiv"]
 [ext_resource type="PackedScene" uid="uid://deutq4luvf2k" path="res://scenes/player/player.tscn" id="1_u5pbm"]
+[ext_resource type="PackedScene" uid="uid://dp8xsp47dcf5h" path="res://scenes/enemies/ostrich.tscn" id="1_x6q1b"]
 [ext_resource type="PackedScene" uid="uid://cvc0fik3ko450" path="res://scenes/enemies/cowEnemy.tscn" id="2_jk2n2"]
 [ext_resource type="PackedScene" uid="uid://xa2nf6a7jp51" path="res://scenes/stars/starGrid.tscn" id="3_bqmtp"]
 [ext_resource type="PackedScene" uid="uid://buqdueuxdv7r8" path="res://scenes/player/symbol.tscn" id="4_gci7s"]
@@ -13,6 +14,8 @@
 [ext_resource type="PackedScene" uid="uid://bc067wrv07c6i" path="res://scenes/enemies/whale.tscn" id="10_bqvtg"]
 
 [node name="root" type="Node2D" unique_id=827616511]
+
+[node name="ostrich" parent="." unique_id=503792970 instance=ExtResource("1_x6q1b")]
 
 [node name="MainMusic" type="AudioStreamPlayer" parent="." unique_id=34848742]
 stream = ExtResource("1_phqiv")
@@ -29,7 +32,7 @@ collision_layer = 4
 
 [node name="dissapearance" type="Timer" parent="symbol" unique_id=695742388]
 
-[node name="cowEnemy" parent="." unique_id=503792970 instance=ExtResource("2_jk2n2")]
+[node name="cowEnemy" parent="." unique_id=1507131985 instance=ExtResource("2_jk2n2")]
 process_mode = 1
 position = Vector2(100, 0)
 scale = Vector2(1.4727199, 1.4727199)
@@ -37,7 +40,9 @@ scale = Vector2(1.4727199, 1.4727199)
 [node name="spawner" type="Node2D" parent="." unique_id=364074027]
 process_mode = 1
 script = ExtResource("4_k6y3b")
+
 enemy_scene1 = ExtResource("7_x6q1b")
+
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=340524415]
 

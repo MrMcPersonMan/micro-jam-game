@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://dp8xsp47dcf5h"]
+
+[ext_resource type="Script" uid="uid://bq1lsvvl874rx" path="res://scripts/enemies/ostrich.gd" id="1_clwt3"]
+[ext_resource type="Texture2D" uid="uid://csw2ns0g2tdgb" path="res://assets/images/cowThrusting.png" id="2_4npwn"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_vtssv"]
+
+[node name="ostrich" type="CharacterBody2D" unique_id=503792970 groups=["enemy"]]
+collision_layer = 13
+script = ExtResource("1_clwt3")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1223944237]
+shape = SubResource("CircleShape2D_vtssv")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=928222583]
+position = Vector2(-11.999998, -2)
+scale = Vector2(0.875, 0.84375)
+texture = ExtResource("2_4npwn")
+
+[node name="slowTimer" type="Timer" parent="." unique_id=541201591]
+wait_time = 10.0
+one_shot = true
+
+[node name="shootStart" type="Timer" parent="." unique_id=1906557025]
+wait_time = 0.5
+one_shot = true
+
+[node name="shootEnd" type="Timer" parent="." unique_id=1985337688]
+one_shot = true
+
+[connection signal="timeout" from="slowTimer" to="." method="_on_slow_timer_timeout"]
+[connection signal="timeout" from="shootStart" to="." method="_on_shoot_start_timeout"]
+[connection signal="timeout" from="shootEnd" to="." method="_on_shoot_end_timeout"]
