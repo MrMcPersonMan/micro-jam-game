@@ -34,7 +34,7 @@ func _physics_process(delta: float) -> void:
 	var distance = global_position.distance_to(player.global_position)
 
 	if distance > stop_distance:
-		velocity = global_position.direction_to(player.global_position) * speed*speedMod
+		velocity = global_position.direction_to(player.global_position) * speed*speedMod * (0.5 if Input.is_action_pressed("place") else 1.0)
 	else:
 		velocity = Vector2.ZERO
 
@@ -92,10 +92,13 @@ func spawn_blood() -> void:
 
 
 func hit(playerPosition):
+	show()
+	scale = Vector2(5,5)
 	var hit_direction = position - playerPosition
 	knockback = hit_direction.normalized() * knockback_force
 	$Sprite2D.material.set_shader_parameter("flash", 1.0)
 	create_tween().tween_property($Sprite2D.material, "shader_parameter/flash", 0.0, 0.15)
+	print("damaging player ",position)
 	
 	return 5
 

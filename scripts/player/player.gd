@@ -40,8 +40,8 @@ func _physics_process(delta: float) -> void:
 	$Sprite2D.look_at(mouse)
 	$Sprite2D.flip_v = mouse.x < global_position.x
 	PlayerInput = get_input()
-	velocity.x += PlayerInput.x * acceleration
-	velocity.y += PlayerInput.y * acceleration
+	velocity.x += PlayerInput.x * acceleration * (0.5 if Input.is_action_pressed("place") else 1.0)
+	velocity.y += PlayerInput.y * acceleration * (0.5 if Input.is_action_pressed("place") else 1.0)
 	
 	velocity.x -= (velocity.x/friction)
 	velocity.y -= (velocity.y/friction)
@@ -65,6 +65,7 @@ func _physics_process(delta: float) -> void:
 		velocity.y = 0
 	elif velocity.y > -minSpeed and velocity.y< 0:
 		velocity.y=0
+	
 
 	move_and_slide()
 	Global.playerPos = position
@@ -83,7 +84,7 @@ func show_firing() -> void:
 	
 func _process(delta: float) -> void:
 	if Input.is_action_pressed("shoot"):
-		if cooldown == true:
+		if cooldown == true and not Input.is_action_pressed("place"):
 			shoot()
 			
 func get_input():
