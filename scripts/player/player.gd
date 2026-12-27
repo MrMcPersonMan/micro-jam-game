@@ -172,10 +172,13 @@ func doAbilitys(ability:Global.Ability):
 		aries()
 	elif ability == Global.Ability.LEO:
 		leo()
+		$Leo.play()
 	elif ability == Global.Ability.VIRGO:
 		virgo()
+		$Virgo.play()
 	elif ability == Global.Ability.PISCES:
 		pisces()
+		$Picies.play()
 	elif ability == Global.Ability.LIBRA:
 		libra()
 	elif ability == Global.Ability.ORION:

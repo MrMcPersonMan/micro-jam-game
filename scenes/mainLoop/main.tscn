@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://cpsmu2ree3cy6"]
 
+[ext_resource type="AudioStream" uid="uid://b2g55tf2ej0ko" path="res://assets/music/Main music.wav" id="1_phqiv"]
 [ext_resource type="PackedScene" uid="uid://deutq4luvf2k" path="res://scenes/player/player.tscn" id="1_u5pbm"]
 [ext_resource type="PackedScene" uid="uid://cvc0fik3ko450" path="res://scenes/enemies/cowEnemy.tscn" id="2_jk2n2"]
 [ext_resource type="PackedScene" uid="uid://xa2nf6a7jp51" path="res://scenes/stars/starGrid.tscn" id="3_bqmtp"]
@@ -10,6 +11,10 @@
 [ext_resource type="PackedScene" uid="uid://eu0nx8myj5p0" path="res://scenes/instructions.tscn" id="8_gci7s"]
 
 [node name="root" type="Node2D" unique_id=827616511]
+
+[node name="MainMusic" type="AudioStreamPlayer" parent="." unique_id=34848742]
+stream = ExtResource("1_phqiv")
+autoplay = true
 
 [node name="StarGrid" parent="." unique_id=2125953010 instance=ExtResource("3_bqmtp")]
 process_mode = 1

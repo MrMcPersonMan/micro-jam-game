@@ -34,7 +34,7 @@ func _process(delta: float) -> void:
 radius = 14.0
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_6cks8"]
-radius = 18.0
+radius = 5.0
 
 [node name="player" type="CharacterBody2D" unique_id=86046644 groups=["player"]]
 collision_mask = 0
@@ -55,6 +55,7 @@ stream = ExtResource("6_5gtgg")
 
 [node name="GunSound" type="AudioStreamPlayer" parent="." unique_id=481809640]
 stream = ExtResource("6_qek5x")
+volume_db = -20.285
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=91315085]
 shape = SubResource("CircleShape2D_bsyev")

@@ -28,7 +28,7 @@ signal upgradeScreen
 signal finishedUpgrade
 
 signal start
-signal menu(why:Why) 
+signal menu 
 
 var currentlyCorrect = null
 
