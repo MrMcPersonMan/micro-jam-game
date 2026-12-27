@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://blpey8l0ua2fu"]
 
-[ext_resource type="Script" uid="uid://cqjvr6it1sd6p" path="res://scenes/upgrade_template.gd" id="1_82lir"]
+[ext_resource type="Script" uid="uid://cqjvr6it1sd6p" path="res://scripts/upgrade_template.gd" id="1_82lir"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4qwij"]
 bg_color = Color(0.48677343, 0.6347463, 0.62157804, 1)
@@ -23,6 +23,8 @@ anchor_bottom = 1.0
 offset_left = 3.0
 offset_right = -1.0
 offset_bottom = -84.0
+grow_horizontal = 2
+grow_vertical = 2
 theme_override_font_sizes/font_size = 11
 text = "example"
 horizontal_alignment = 1
@@ -43,5 +45,13 @@ theme_override_font_sizes/font_size = 7
 text = "a brief description of what the powerup does"
 autowrap_mode = 2
 
-[node name="Line2D" type="Line2D" parent="." unique_id=767174655]
-points = PackedVector2Array(21, 37, 38, 37, 38, 20)
+[node name="TextureRect" type="TextureRect" parent="." unique_id=591042731]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 20.0
+offset_right = -79.0
+offset_bottom = -5.0
+grow_horizontal = 2
+grow_vertical = 2

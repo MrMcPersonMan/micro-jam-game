@@ -35,6 +35,6 @@ func _on_button_button_down() -> void:
 
 func addAbility(ability:SpecialAbility):
 	var newNode = template.instantiate()
-	newNode.setup(ability.name,ability.description,ability.patternList)
+	newNode.setup(ability.name,ability.description,ability.image)
 	$Panel/VBoxContainer/ScrollContainer/VBoxContainer.add_child(newNode)
 	

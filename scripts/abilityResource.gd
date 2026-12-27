@@ -19,6 +19,8 @@ var conversionDict = {
 
 @export_multiline() var description:String = ""
 
+@export var texture:Texture2D
+
 
 func run():
 	pass

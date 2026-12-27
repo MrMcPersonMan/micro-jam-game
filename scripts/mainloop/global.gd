@@ -22,7 +22,7 @@ signal upgradeScreen
 signal finishedUpgrade
 
 signal start
-signal menu(why:Why)
+signal menu(why:Why) 
 
 
 var gamePaused:bool:
@@ -30,8 +30,6 @@ var gamePaused:bool:
 		gamePaused =value
 		get_tree().paused = value
 		
-
-
 
 var playerHealth:int = 100:
 	set(value):
