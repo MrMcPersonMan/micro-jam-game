@@ -1,6 +1,7 @@
 extends Node2D
 class_name spawner
-@export var enemy_scene1: PackedScene
+const enemy_scene1 = preload("uid://cvc0fik3ko450")
+
 @export var enemy_scene2: PackedScene
 @export var enemy_scene3: PackedScene
 @export var spawn_delay: float = 2.0
