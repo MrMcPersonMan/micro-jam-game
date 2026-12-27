@@ -13,7 +13,7 @@ var unlockedPatterns:Array[SpecialAbility] = []
 var EnemyCount:int
 
 enum Ability {ARIES,TAURUS,GEMINI,CANCER,LEO,VIRGO,LIBRA,SCORPIUS,SAGITTARIUS,CAPRICORNUS,AQUARIUS,PISCES,ORION,EMPTY}
-enum Why{DEATH,QUIT}
+
 
 signal doAbility(ability)
 signal cannot_connect
@@ -22,12 +22,12 @@ signal incorrect
 signal unlockAbility(ability)
 signal resetHint
 signal reset
-
+signal death
 signal upgradeScreen
 signal finishedUpgrade
 
 signal start
-signal menu(why:Why) 
+signal menu
 
 var currentlyCorrect = null
 
@@ -41,7 +41,9 @@ var playerHealth:int = 100:
 	set(value):
 		if value <= 0:
 			playerHealth = 0
-			menu.emit(Why.DEATH)
+			death.emit()
+			get_tree().paused=true
+			
 		elif value > playerMaxHealth:
 			playerHealth = playerMaxHealth
 		else:

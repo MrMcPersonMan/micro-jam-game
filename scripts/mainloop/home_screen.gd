@@ -15,7 +15,7 @@ func _ready() -> void:
 func _process(delta: float) -> void:
 	pass
 
-func menu(why:Global.Why):
+func menu():
 	show()
 	var game = get_node("../root")
 	game.queue_free()

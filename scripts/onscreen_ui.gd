@@ -10,8 +10,10 @@ const template = preload("res://scenes/upgrade_template.tscn")
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	Global.unlockAbility.connect(addAbility)
+	Global.death.connect(death)
 	
-
+func death():
+	hide()
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
