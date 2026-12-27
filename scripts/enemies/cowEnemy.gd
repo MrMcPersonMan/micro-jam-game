@@ -16,7 +16,7 @@ var knockback: Vector2 = Vector2.ZERO
 var speedMod = 1
 
 func _ready() -> void:
-	var playerr = $"../player"
+	var playerr = get_tree().get_first_node_in_group("player")
 	Global.doAbility.connect(doAbilitys)
 	var shader = Shader.new()
 	shader.code = "shader_type canvas_item; uniform float flash = 0.0; void fragment() { COLOR.rgb = mix(COLOR.rgb, vec3(1.0), flash); }"

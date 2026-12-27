@@ -4,6 +4,7 @@ class_name Player
 
 @export var normal_texture: Texture2D
 @export var firing_texture: Texture2D
+const WAVE = preload("uid://b162o1t8nvqfu")
 
 @export var ghost_texture: Texture2D
 var ghost_cooldown: float = 0.0
@@ -89,7 +90,8 @@ func _process(delta: float) -> void:
 	if Input.is_action_pressed("shoot"):
 		if cooldown == true and not Input.is_action_pressed("place"):
 			shoot()
-			
+	if Input.is_action_just_pressed("orion"):
+		orion()
 func get_input():
 	var input: Vector2
 	input.x = Input.get_action_strength("right") - Input.get_action_strength("left")
@@ -136,6 +138,14 @@ func leo():
 	
 @export var ram_scene: PackedScene
 
+
+func orion():
+	#needs abilioty symbol
+	var shockwave = WAVE.instantiate()
+	shockwave.position = global_position
+	$"..".add_child(shockwave)
+	pass
+	
 func aries():
 	abilitySymbol(ARIES_SYMBOL)
 
@@ -165,6 +175,8 @@ func doAbilitys(ability:Global.Ability):
 		pisces()
 	elif ability == Global.Ability.LIBRA:
 		libra()
+	elif ability == Global.Ability.ORION:
+		orion()
 
 	
 	

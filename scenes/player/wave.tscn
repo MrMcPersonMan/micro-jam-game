@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://b162o1t8nvqfu"]
+
+[ext_resource type="Script" uid="uid://bagoc7g1w6cai" path="res://scripts/player/wave.gd" id="1_b4i4h"]
+[ext_resource type="Texture2D" uid="uid://oseubohrgorv" path="res://assets/images/shockwave.png" id="1_h5eop"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_gci7s"]
+
+[node name="wave" type="Area2D" unique_id=292396979]
+script = ExtResource("1_b4i4h")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=849894723]
+shape = SubResource("CircleShape2D_gci7s")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=821219512]
+position = Vector2(-1.1920929e-07, 1.1920929e-07)
+scale = Vector2(0.3125, 0.3125)
+texture = ExtResource("1_h5eop")
+
+[node name="death" type="Timer" parent="." unique_id=149509243]
+wait_time = 1.5
+one_shot = true
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="timeout" from="death" to="." method="_on_death_timeout"]
