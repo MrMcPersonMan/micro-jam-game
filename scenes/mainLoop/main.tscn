@@ -9,6 +9,7 @@
 [ext_resource type="PackedScene" uid="uid://4qj3wqyknpv0" path="res://scenes/onscreenUI.tscn" id="5_jk2n2"]
 [ext_resource type="PackedScene" uid="uid://bn7srydkqwpi" path="res://scenes/LevelUp/LevelUp.tscn" id="6_bqmtp"]
 [ext_resource type="PackedScene" uid="uid://c2pmop1mrxlkj" path="res://scenes/mainLoop/death_screen.tscn" id="9_phqiv"]
+[ext_resource type="PackedScene" uid="uid://bc067wrv07c6i" path="res://scenes/enemies/whale.tscn" id="10_bqvtg"]
 
 [sub_resource type="Curve" id="Curve_x6q1b"]
 _data = [Vector2(0, 0), 0.0, 0.0, 0, 0, Vector2(1, 0.05384612), 0.0, 0.0, 0, 0]
@@ -59,3 +60,6 @@ color = Color(0, 0, 0, 1)
 
 [node name="ostrich" parent="." unique_id=503792970 instance=ExtResource("1_x6q1b")]
 position = Vector2(-157, -29)
+
+[node name="Whale" parent="." unique_id=997799099 instance=ExtResource("10_bqvtg")]
+position = Vector2(125, -12)
