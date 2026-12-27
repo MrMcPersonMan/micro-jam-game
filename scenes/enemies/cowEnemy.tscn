@@ -5,6 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://csw2ns0g2tdgb" path="res://assets/images/cowThrusting.png" id="3_cpk8k"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_vtssv"]
+radius = 16.0
 
 [node name="cowEnemy" type="CharacterBody2D" unique_id=503792970 groups=["enemy", "player"]]
 collision_layer = 13
@@ -15,8 +16,8 @@ blood_texture = ExtResource("2_cpk8k")
 shape = SubResource("CircleShape2D_vtssv")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=928222583]
-position = Vector2(-11.999998, -2)
-scale = Vector2(0.875, 0.84375)
+position = Vector2(-16, -1.0000005)
+scale = Vector2(1.1180556, 1.078125)
 texture = ExtResource("3_cpk8k")
 
 [node name="slowTimer" type="Timer" parent="." unique_id=541201591]
