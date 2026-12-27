@@ -2,7 +2,6 @@
 
 [ext_resource type="AudioStream" uid="uid://b2g55tf2ej0ko" path="res://assets/music/Main music.wav" id="1_phqiv"]
 [ext_resource type="PackedScene" uid="uid://deutq4luvf2k" path="res://scenes/player/player.tscn" id="1_u5pbm"]
-[ext_resource type="PackedScene" uid="uid://dp8xsp47dcf5h" path="res://scenes/enemies/ostrich.tscn" id="1_x6q1b"]
 [ext_resource type="PackedScene" uid="uid://xa2nf6a7jp51" path="res://scenes/stars/starGrid.tscn" id="3_bqmtp"]
 [ext_resource type="PackedScene" uid="uid://buqdueuxdv7r8" path="res://scenes/player/symbol.tscn" id="4_gci7s"]
 [ext_resource type="Script" uid="uid://c310x473fpjkk" path="res://scripts/enemies/spawner.gd" id="4_k6y3b"]
@@ -11,16 +10,14 @@
 [ext_resource type="PackedScene" uid="uid://c2pmop1mrxlkj" path="res://scenes/mainLoop/death_screen.tscn" id="9_phqiv"]
 
 [sub_resource type="Curve" id="Curve_x6q1b"]
-_data = [Vector2(0, 0), 0.0, 0.0, 0, 0, Vector2(1, 0.19230771), 0.0, 0.0, 0, 0]
+_data = [Vector2(0, 0), 0.0, 0.0, 0, 0, Vector2(1, 0.05384612), 0.0, 0.0, 0, 0]
 point_count = 2
 
 [sub_resource type="Curve" id="Curve_tk0go"]
-_data = [Vector2(0, 0), 0.0, 0.0, 0, 0, Vector2(1, 0.42307693), 0.0, 0.0, 0, 0]
+_data = [Vector2(0, 0), 0.0, 0.0, 0, 0, Vector2(1, 0.3923077), 0.0, 0.0, 0, 0]
 point_count = 2
 
 [node name="root" type="Node2D" unique_id=827616511]
-
-[node name="ostrich" parent="." unique_id=503792970 instance=ExtResource("1_x6q1b")]
 
 [node name="MainMusic" type="AudioStreamPlayer" parent="." unique_id=34848742]
 stream = ExtResource("1_phqiv")

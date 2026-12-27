@@ -33,14 +33,19 @@ func spawn_enemy() -> void:
 	var randomVal = randf()
 	var amountForWhale = whaleFrequencyCurve.sample(map_to_unit_rational(Global.score,30))
 	var amountForOst = ostrichFrequencyCurve.sample(map_to_unit_rational(Global.score,30))
+	print("randNum: ",randomVal," amount for whale: ",amountForWhale," amount for ostrich: ",amountForOst)
+	
 	
 	if  amountForWhale > randomVal:
+		print("whale")
 		enemy = enemy_scene3.instantiate()
 		offset = Vector2.from_angle(randf() * TAU) * spawn_distance
-	elif  amountForOst > randomVal:
+	elif amountForOst > randomVal:
+		print("ostrich")
 		enemy = enemy_scene2.instantiate()
 		offset = Vector2.from_angle(randf() * TAU) * spawn_distance
 	else:
+		print("cow")
 		enemy = enemy_scene1.instantiate()
 		offset = Vector2.from_angle(randf() * TAU) * spawn_distance	
 	
