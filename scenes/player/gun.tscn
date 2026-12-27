@@ -7,9 +7,15 @@
 script = ExtResource("1_j0ebl")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=434323425]
-position = Vector2(19, -9.536743e-07)
+position = Vector2(1.0000019, 1)
+rotation = -3.132649
 scale = Vector2(0.46875, 0.46875)
 texture = ExtResource("1_ae5e1")
+offset = Vector2(-61.866653, -29.866669)
 
 [node name="pos" type="Marker2D" parent="." unique_id=298079031]
+<<<<<<< HEAD
 position = Vector2(43, 0)
+=======
+position = Vector2(50, 16)
+>>>>>>> c590067 (completed and polished gunny shooty things)
