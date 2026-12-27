@@ -91,10 +91,13 @@ vertical_alignment = 1
 resize_font_to_fit = true
 
 [node name="credits" parent="." unique_id=1014278763 instance=ExtResource("2_q5e3r")]
+visible = false
 
 [node name="settings" parent="." unique_id=1169092446 instance=ExtResource("4_bsyev")]
+visible = false
 
 [node name="story" parent="." unique_id=1425111730 instance=ExtResource("6_qxq1d")]
+visible = false
 
 [node name="cowGraphic" type="Sprite2D" parent="." unique_id=373110782]
 position = Vector2(171, 428)
@@ -107,6 +110,22 @@ position = Vector2(944, 343.99997)
 rotation = 0.44518676
 scale = Vector2(-5.6783495, 5.8345165)
 texture = ExtResource("6_y415v")
+
+[node name="high score" type="Label" parent="." unique_id=350160924]
+offset_left = 67.0
+offset_top = 190.0
+offset_right = 266.0
+offset_bottom = 260.0
+theme_override_font_sizes/font_size = 27
+text = "high score: ??"
+
+[node name="score" type="Label" parent="." unique_id=116846899]
+offset_left = 814.0
+offset_top = 181.0
+offset_right = 1013.0
+offset_bottom = 251.0
+theme_override_font_sizes/font_size = 27
+text = "last score:??"
 
 [connection signal="credits" from="." to="credits" method="_on_home_screen_credits"]
 [connection signal="settings" from="." to="settings" method="_on_home_screen_settings"]

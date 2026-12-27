@@ -22,6 +22,15 @@ grow_vertical = 2
 script = ExtResource("1_s2ilj")
 nullAbility = SubResource("Resource_cpk8k")
 
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1411309998]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 704.0
+offset_bottom = 304.0
+color = Color(0.40288794, 0.36419687, 0.31671026, 0.9254902)
+
 [node name="Label" type="Label" parent="." unique_id=1855674950]
 layout_mode = 1
 anchors_preset = 15

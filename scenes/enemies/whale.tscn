@@ -2,15 +2,26 @@
 
 [ext_resource type="Script" uid="uid://dycqqxvywu1cw" path="res://scripts/enemies/whale.gd" id="1_wal1b"]
 [ext_resource type="Texture2D" uid="uid://deove2smig1md" path="res://assets/images/whale.png" id="2_igtnu"]
+<<<<<<< HEAD
+=======
+[ext_resource type="Texture2D" uid="uid://bjqcesyny2xig" path="res://assets/images/whaleCharge.png" id="3_gulhq"]
+[ext_resource type="Texture2D" uid="uid://c8foyfad7tvdy" path="res://assets/images/whaleBlood.png" id="4_fe207"]
+>>>>>>> 18c89c558742573837eeeea0fea1453fa32af4e6
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_wal1b"]
-radius = 32.09263
-height = 172.33707
+radius = 97.94958
+height = 336.46863
 
 [node name="Whale" type="CharacterBody2D" unique_id=997799099]
+collision_layer = 8
+collision_mask = 0
 script = ExtResource("1_wal1b")
+normal_texture = ExtResource("2_igtnu")
+charge_texture = ExtResource("3_gulhq")
+blood_texture = ExtResource("4_fe207")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=2060867369]
+position = Vector2(16, -56)
 scale = Vector2(7.9375, 7.9375)
 texture = ExtResource("2_igtnu")
 
@@ -18,12 +29,12 @@ texture = ExtResource("2_igtnu")
 visible = false
 offset_left = 11.716536
 offset_top = -7.5590553
-offset_right = 53.291344
+offset_right = 238.86613
 offset_bottom = 6.047244
 color = Color(1, 0, 0, 0.4627451)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1503470132 groups=["enemy"]]
-position = Vector2(8, -2)
+position = Vector2(8.000001, -32)
 rotation = 1.5387144
 shape = SubResource("CapsuleShape2D_wal1b")
 
