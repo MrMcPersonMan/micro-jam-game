@@ -51,7 +51,7 @@ wait_time = 0.5
 one_shot = true
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=815489387]
-zoom = Vector2(2, 2)
+zoom = Vector2(0.5, 0.5)
 
 [node name="hurtbox" type="Area2D" parent="." unique_id=427108805]
 collision_layer = 0
@@ -65,7 +65,6 @@ collision_layer = 2
 collision_mask = 2
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="touching star box" unique_id=1826354179]
-position = Vector2(-2, 13)
 shape = SubResource("CircleShape2D_6cks8")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1988917086]
@@ -88,6 +87,7 @@ one_shot = true
 [connection signal="piscesSig" from="." to="fishspawner" method="_on_player_pisces_sig"]
 [connection signal="timeout" from="cooldown" to="." method="_on_cooldown_timeout"]
 [connection signal="body_entered" from="hurtbox" to="." method="_on_hurtbox_body_entered"]
+[connection signal="body_exited" from="hurtbox" to="." method="_on_hurtbox_body_exited"]
 [connection signal="timeout" from="leoTimer" to="." method="_on_leo_timer_timeout"]
 [connection signal="timeout" from="fishspawner/timer" to="fishspawner" method="_on_timer_timeout"]
 [connection signal="timeout" from="piscesTimer" to="." method="_on_pisces_timer_timeout"]

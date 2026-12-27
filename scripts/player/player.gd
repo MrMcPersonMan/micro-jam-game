@@ -196,3 +196,7 @@ func _on_leo_timer_timeout() -> void:
 
 func _on_pisces_timer_timeout() -> void:
 	piscesSig.emit()
+
+
+func _on_hurtbox_body_exited(body: Node2D) -> void:
+	print("enemy leaving hitbox")
