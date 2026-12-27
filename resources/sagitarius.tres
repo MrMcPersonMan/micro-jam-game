@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="SpecialAbility" format=3 uid="uid://b4ewxw4dasbhq"]
+
+[ext_resource type="Script" uid="uid://c7vpkf1tss25y" path="res://scripts/abilityResource.gd" id="1_u8wbo"]
+
+[resource]
+script = ExtResource("1_u8wbo")
+name = "sagitarius"
+combo = Array[int]([3, 0, 2, 1])
+ability = 8
+metadata/_custom_type_script = "uid://c7vpkf1tss25y"

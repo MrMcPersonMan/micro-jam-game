@@ -261,7 +261,11 @@ castSpell={
 "script": null
 )]
 }
+<<<<<<< HEAD
 leo={
+=======
+pause={
+>>>>>>> 474e763c427147c90c7e42c9b0b2484a3d13002b
 "deadzone": 0.2,
 "events": [Object(InputEventKey,
 "resource_local_to_scene": false,
@@ -274,6 +278,7 @@ leo={
 "meta_pressed": false,
 "pressed": false,
 "keycode": 0,
+<<<<<<< HEAD
 "physical_keycode": 49,
 "key_label": 0,
 "unicode": 49,
@@ -288,6 +293,18 @@ libra={
 "resource_local_to_scene": false,
 "resource_name": "",
 "device": -1,
+=======
+"physical_keycode": 80,
+"key_label": 0,
+"unicode": 112,
+"location": 0,
+"echo": false,
+"script": null
+), Object(InputEventKey,
+"resource_local_to_scene": false,
+"resource_name": "",
+"device": 16,
+>>>>>>> 474e763c427147c90c7e42c9b0b2484a3d13002b
 "window_id": 0,
 "alt_pressed": false,
 "shift_pressed": false,
@@ -295,6 +312,7 @@ libra={
 "meta_pressed": false,
 "pressed": false,
 "keycode": 0,
+<<<<<<< HEAD
 "physical_keycode": 50,
 "key_label": 0,
 "unicode": 50,
@@ -319,6 +337,11 @@ pisces={
 "physical_keycode": 51,
 "key_label": 0,
 "unicode": 51,
+=======
+"physical_keycode": 4194305,
+"key_label": 0,
+"unicode": 0,
+>>>>>>> 474e763c427147c90c7e42c9b0b2484a3d13002b
 "location": 0,
 "echo": false,
 "script": null

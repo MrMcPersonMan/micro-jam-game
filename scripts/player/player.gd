@@ -1,4 +1,7 @@
 extends CharacterBody2D
+
+class_name Player
+
 var pew = preload("res://scenes/player/shot.tscn")
 @onready var pos: Marker2D = $gun/pos
 var cooldown = true
@@ -23,10 +26,9 @@ func _ready() -> void:
 	pass
 	
 func _physics_process(delta: float) -> void:
-	acceleration = 15.0*speedMult
-	maxSpeed = 300*speedMult
-	minSpeed = 5*speedMult
-	
+	var mouse = get_global_mouse_position()
+	$Sprite2D.look_at(mouse)
+	$Sprite2D.flip_v = mouse.x < global_position.x
 	PlayerInput = get_input()
 	velocity.x += PlayerInput.x * acceleration
 	velocity.y += PlayerInput.y * acceleration

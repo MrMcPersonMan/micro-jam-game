@@ -6,10 +6,12 @@
 [ext_resource type="PackedScene" uid="uid://buqdueuxdv7r8" path="res://scenes/player/symbol.tscn" id="4_gci7s"]
 [ext_resource type="Script" uid="uid://c310x473fpjkk" path="res://scripts/enemies/spawner.gd" id="4_k6y3b"]
 [ext_resource type="PackedScene" uid="uid://4qj3wqyknpv0" path="res://scenes/onscreenUI.tscn" id="5_jk2n2"]
+[ext_resource type="PackedScene" uid="uid://bn7srydkqwpi" path="res://scenes/LevelUp/LevelUp.tscn" id="6_bqmtp"]
 
 [node name="root" type="Node2D" unique_id=827616511]
 
 [node name="StarGrid" parent="." unique_id=2125953010 instance=ExtResource("3_bqmtp")]
+process_mode = 1
 tile_map_data = PackedByteArray(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0)
 
 [node name="player" parent="." unique_id=86046644 instance=ExtResource("1_u5pbm")]
@@ -22,6 +24,7 @@ one_shot = true
 
 [node name="cowEnemy" parent="." unique_id=503792970 instance=ExtResource("2_jk2n2")]
 position = Vector2(100, 0)
+<<<<<<< HEAD
 speed = null
 stop_distance = null
 damage = null
@@ -29,14 +32,23 @@ attack_range = null
 attack_delay = null
 health = null
 knockback_force = null
+=======
+process_mode = 1
+>>>>>>> 474e763c427147c90c7e42c9b0b2484a3d13002b
 
 [node name="spawner" type="Node2D" parent="." unique_id=364074027]
+process_mode = 1
 script = ExtResource("4_k6y3b")
 enemy_scene = ExtResource("2_jk2n2")
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=340524415]
 
 [node name="ui" parent="CanvasLayer" unique_id=1927062866 instance=ExtResource("5_jk2n2")]
+process_mode = 3
+
+[node name="Control" parent="CanvasLayer" unique_id=1187737402 instance=ExtResource("6_bqmtp")]
+process_mode = 3
+visible = false
 
 [node name="CanvasLayer2" type="CanvasLayer" parent="." unique_id=830370745]
 layer = -9
