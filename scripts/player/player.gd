@@ -21,7 +21,10 @@ var resistanceMult = 1
 var PlayerInput : Vector2
 
 
-func _ready() -> void:
+
+func ready() -> void:
+	Global.doAbility.connect(doAbility)
+	
 	pass
 	
 func _physics_process(delta: float) -> void:
@@ -126,6 +129,7 @@ func virgo():
 	Global.playerHealth += 20
 
 func doAbility(ability:Global.Ability):
+	print("poop")
 	if ability == Global.Ability.ARIES:
 		aries()
 	elif ability == Global.Ability.LEO:
