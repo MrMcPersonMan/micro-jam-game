@@ -11,7 +11,6 @@
 [ext_resource type="PackedScene" uid="uid://bn7srydkqwpi" path="res://scenes/LevelUp/LevelUp.tscn" id="6_bqmtp"]
 [ext_resource type="PackedScene" uid="uid://bau2glk3s0odc" path="res://scenes/cowEnemy.tscn" id="7_x6q1b"]
 [ext_resource type="PackedScene" uid="uid://c2pmop1mrxlkj" path="res://scenes/mainLoop/death_screen.tscn" id="9_phqiv"]
-[ext_resource type="PackedScene" uid="uid://bc067wrv07c6i" path="res://scenes/enemies/whale.tscn" id="10_bqvtg"]
 
 [node name="root" type="Node2D" unique_id=827616511]
 
@@ -40,9 +39,7 @@ scale = Vector2(1.4727199, 1.4727199)
 [node name="spawner" type="Node2D" parent="." unique_id=364074027]
 process_mode = 1
 script = ExtResource("4_k6y3b")
-
 enemy_scene1 = ExtResource("7_x6q1b")
-
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=340524415]
 
@@ -59,15 +56,3 @@ offset_bottom = 1088.0
 color = Color(0, 0, 0, 1)
 
 [node name="Death Screen" parent="." unique_id=381315326 instance=ExtResource("9_phqiv")]
-
-[node name="Whale" parent="." unique_id=997799099 instance=ExtResource("10_bqvtg")]
-scale = Vector2(0.37957287, 0.37957287)
-speed = null
-stop_distance = null
-damage = null
-attack_range = null
-charge_range = null
-attack_delay = null
-charge_delay = null
-health = null
-knockback_force = null

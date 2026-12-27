@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://52f45c1xf08j" path="res://scripts/onscreen_ui.gd" id="1_1d5um"]
 [ext_resource type="PackedScene" uid="uid://eu0nx8myj5p0" path="res://scenes/instructions.tscn" id="2_dh02k"]
+[ext_resource type="FontFile" uid="uid://db8bcpo0hjtvi" path="res://assets/SpaceNova-6Rpd1.otf" id="2_kktvd"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dh02k"]
 
@@ -66,6 +67,7 @@ offset_top = 68.0
 offset_right = -613.0
 offset_bottom = 91.0
 grow_horizontal = 2
+theme_override_fonts/font = ExtResource("2_kktvd")
 
 [node name="Panel" type="Panel" parent="." unique_id=355894901]
 layout_mode = 1
@@ -93,6 +95,7 @@ offset_bottom = -4.0
 
 [node name="Label" type="Label" parent="Panel/VBoxContainer" unique_id=1382155158]
 layout_mode = 2
+theme_override_fonts/font = ExtResource("2_kktvd")
 text = "unlocked Abilities"
 
 [node name="ScrollContainer" type="ScrollContainer" parent="Panel/VBoxContainer" unique_id=1831081956]

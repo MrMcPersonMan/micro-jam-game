@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://c2pmop1mrxlkj"]
 
 [ext_resource type="Script" uid="uid://b1clb3jsx434x" path="res://scripts/death_screen.gd" id="1_or26q"]
+[ext_resource type="FontFile" uid="uid://db8bcpo0hjtvi" path="res://assets/SpaceNova-6Rpd1.otf" id="2_3sku6"]
 
 [node name="Death Screen" type="Control" unique_id=381315326]
 process_mode = 3
@@ -31,6 +32,7 @@ layout_mode = 0
 offset_top = 50.0
 offset_right = 1152.0
 offset_bottom = 140.0
+theme_override_fonts/font = ExtResource("2_3sku6")
 text = "you ded"
 horizontal_alignment = 1
 vertical_alignment = 1
@@ -47,6 +49,7 @@ offset_bottom = 320.0
 layout_mode = 0
 offset_right = 288.0
 offset_bottom = 70.0
+theme_override_fonts/font = ExtResource("2_3sku6")
 text = "Main Menu"
 horizontal_alignment = 1
 vertical_alignment = 1
@@ -64,6 +67,7 @@ offset_bottom = 420.0
 layout_mode = 0
 offset_right = 288.0
 offset_bottom = 70.0
+theme_override_fonts/font = ExtResource("2_3sku6")
 text = "Try Again"
 horizontal_alignment = 1
 vertical_alignment = 1
