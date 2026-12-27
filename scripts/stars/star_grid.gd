@@ -25,7 +25,6 @@ func _ready() -> void:
 
 func newPoint(rootPos,actualPos) -> bool:
 	
-	print("previus point")
 	
 	var local = local_to_map(rootPos)
 	
@@ -34,9 +33,7 @@ func newPoint(rootPos,actualPos) -> bool:
 		line.add_point(actualPos)
 		line2.add_point(actualPos)
 		return true
-	
-	print("local: ",local)
-	print("previus: ",previusPointPos)
+
 	match local-previusPointPos:
 		DOWN:
 			print("down")
@@ -65,11 +62,15 @@ func newPoint(rootPos,actualPos) -> bool:
 			return true
 	
 	previusPointPos = local
-	line.add_point(actualPos)
-	line2.add_point(actualPos)
+	
+	addPoint(actualPos)
 	
 	return true
-		
+
+func addPoint(pos):
+	line.add_point(pos)
+	line2.add_point(pos)
+	patternManager.checkPattern(directionList)
 
 func _process(_delta: float) -> void:
 	
@@ -108,6 +109,7 @@ func generate_cell(cell: Vector2i) -> void:
 			set_cell(cell, 0, Vector2i(0, 0), 1)
 
 func reset():
+	Global.currentlyCorrect = null
 	directionList = []
 	previusPointPos = null
 	line.clear_points()

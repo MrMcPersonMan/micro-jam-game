@@ -23,7 +23,3 @@ func _on_button() -> void:
 	Global.finishedUpgrade.emit()
 	get_parent().resume()
 	
-
-
-func _on_button_3_pressed() -> void:
-	_on_button()
