@@ -41,7 +41,7 @@ var currentlyCorrect = null
 
 var gamePaused:bool:
 	set(value):
-		gamePaused =value
+		gamePaused = value
 		get_tree().paused = value
 		
 

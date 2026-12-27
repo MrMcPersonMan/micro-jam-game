@@ -2,11 +2,10 @@
 
 [ext_resource type="Script" uid="uid://dycqqxvywu1cw" path="res://scripts/enemies/whale.gd" id="1_wal1b"]
 [ext_resource type="Texture2D" uid="uid://deove2smig1md" path="res://assets/images/whale.png" id="2_igtnu"]
-<<<<<<< HEAD
-=======
+
 [ext_resource type="Texture2D" uid="uid://bjqcesyny2xig" path="res://assets/images/whaleCharge.png" id="3_gulhq"]
 [ext_resource type="Texture2D" uid="uid://c8foyfad7tvdy" path="res://assets/images/whaleBlood.png" id="4_fe207"]
->>>>>>> 18c89c558742573837eeeea0fea1453fa32af4e6
+
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_wal1b"]
 radius = 97.94958
