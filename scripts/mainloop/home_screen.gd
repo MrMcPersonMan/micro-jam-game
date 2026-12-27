@@ -8,6 +8,7 @@ const MAIN = preload("res://scenes/mainLoop/main.tscn")
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	Global.menu.connect(menu)
+	Global.reset.connect(reset)
 	show()
 
 
@@ -15,18 +16,27 @@ func _ready() -> void:
 func _process(delta: float) -> void:
 	pass
 
-func menu(why:Global.Why):
+func menu():
 	show()
 	var game = get_node("../root")
 	game.queue_free()
 	$MenuMusic.play()
 
 
+func reset():
+	var game = get_node("../root")
+	game.queue_free()
+	var game2 = MAIN.instantiate()
+	Global.start.emit()
+	get_tree().get_root().add_child(game2)
+	get_tree().paused = false
+
 func _on_play_pressed() -> void:
 	$MenuMusic.stop()
 	var game = MAIN.instantiate()
 	Global.start.emit()
 	get_tree().get_root().add_child(game)
+	get_tree().paused = false
 	hide()
 
 func _on_story_pressed() -> void:

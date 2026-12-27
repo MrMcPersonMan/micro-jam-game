@@ -23,6 +23,7 @@ signal unlockAbility(ability)
 signal resetHint
 signal reset
 
+
 signal upgradeScreen
 signal finishedUpgrade
 
@@ -60,6 +61,7 @@ var playerXp:int:
 			upgradeScreen.emit()
 		else:
 			playerXp = value
+
 
 func _ready() -> void:
 	upgradeScreen.connect(levelUp)

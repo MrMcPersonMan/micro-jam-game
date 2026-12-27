@@ -6,8 +6,11 @@
 [ext_resource type="Texture2D" uid="uid://b3pryan666p7m" path="res://assets/images/eye3.png" id="3_gmlin"]
 [ext_resource type="Texture2D" uid="uid://dvlj73eeoac4m" path="res://assets/images/playerTrail.png" id="4_0owmy"]
 [ext_resource type="PackedScene" uid="uid://78qer7jsrx4a" path="res://scenes/ram.tscn" id="4_p47bc"]
+[ext_resource type="AudioStream" uid="uid://crr3noqg7a6gs" path="res://assets/music/leo.wav" id="6_5gtgg"]
 [ext_resource type="Script" uid="uid://cpwt2u44vg4e4" path="res://scripts/player/fishSpawner.gd" id="6_75vfm"]
+[ext_resource type="AudioStream" uid="uid://cpxg5dvta3mfy" path="res://assets/music/virgo.wav" id="6_je7p5"]
 [ext_resource type="AudioStream" uid="uid://yssvri7j0olk" path="res://assets/music/Gun sound.wav" id="6_qek5x"]
+[ext_resource type="AudioStream" uid="uid://nmb6iltlryhk" path="res://assets/music/picies.wav" id="7_fm80t"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_bsyev"]
 radius = 13.0
@@ -41,6 +44,15 @@ firing_texture = ExtResource("3_75vfm")
 ghost_texture = ExtResource("4_0owmy")
 ram_scene = ExtResource("4_p47bc")
 
+[node name="Virgo" type="AudioStreamPlayer" parent="." unique_id=295694357]
+stream = ExtResource("6_je7p5")
+
+[node name="Picies" type="AudioStreamPlayer" parent="." unique_id=1449449487]
+stream = ExtResource("7_fm80t")
+
+[node name="Leo" type="AudioStreamPlayer" parent="." unique_id=1999979353]
+stream = ExtResource("6_5gtgg")
+
 [node name="GunSound" type="AudioStreamPlayer" parent="." unique_id=481809640]
 stream = ExtResource("6_qek5x")
 
@@ -55,7 +67,7 @@ wait_time = 0.5
 one_shot = true
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=815489387]
-zoom = Vector2(0.5, 0.5)
+zoom = Vector2(2, 2)
 
 [node name="hurtbox" type="Area2D" parent="." unique_id=427108805]
 collision_layer = 0
