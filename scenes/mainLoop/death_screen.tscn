@@ -7,11 +7,12 @@
 process_mode = 3
 z_index = 100
 layout_mode = 3
-anchors_preset = 15
+anchor_left = -0.28100002
+anchor_top = -0.307
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = -288.0
-offset_top = -162.0
+offset_left = 35.712036
+offset_top = 36.936005
 offset_right = -288.0
 offset_bottom = -162.0
 grow_horizontal = 2
@@ -20,11 +21,16 @@ scale = Vector2(0.5, 0.5)
 script = ExtResource("1_or26q")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=691424]
-layout_mode = 0
-offset_left = -68.0
-offset_top = -72.0
-offset_right = 1208.0
-offset_bottom = 680.0
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -0.104
+anchor_top = -0.17
+anchor_right = 1.049
+anchor_bottom = 1.049
+offset_left = -2076.192
+offset_top = -1837.84
+offset_right = 1671.552
+offset_bottom = 1264.248
 color = Color(0, 0, 0, 1)
 
 [node name="Label" type="Label" parent="." unique_id=304848812]
@@ -69,6 +75,18 @@ offset_right = 288.0
 offset_bottom = 70.0
 theme_override_fonts/font = ExtResource("2_3sku6")
 text = "Try Again"
+horizontal_alignment = 1
+vertical_alignment = 1
+resize_font_to_fit = true
+
+[node name="Score" type="Label" parent="." unique_id=1777061447]
+layout_mode = 0
+offset_left = 486.0
+offset_top = 158.0
+offset_right = 668.0
+offset_bottom = 216.0
+theme_override_fonts/font = ExtResource("2_3sku6")
+text = "Filler Text"
 horizontal_alignment = 1
 vertical_alignment = 1
 resize_font_to_fit = true
