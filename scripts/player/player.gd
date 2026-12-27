@@ -126,9 +126,11 @@ func aries():
 	$"..".add_child(ram)
 	
 func virgo():
+	print("healing")
 	Global.playerHealth += 20
 
 func doAbilitys(ability:Global.Ability):
+	print("doing")
 	if ability == Global.Ability.ARIES:
 		aries()
 	elif ability == Global.Ability.LEO:
