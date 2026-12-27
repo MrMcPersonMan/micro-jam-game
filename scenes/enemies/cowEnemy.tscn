@@ -21,7 +21,7 @@ scale = Vector2(1.1180556, 1.078125)
 texture = ExtResource("3_cpk8k")
 
 [node name="slowTimer" type="Timer" parent="." unique_id=541201591]
-wait_time = 10.0
+wait_time = 25.0
 one_shot = true
 
 [connection signal="timeout" from="slowTimer" to="." method="_on_slow_timer_timeout"]

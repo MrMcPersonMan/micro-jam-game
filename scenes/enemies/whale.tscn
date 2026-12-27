@@ -37,17 +37,17 @@ rotation = 1.5387144
 shape = SubResource("CapsuleShape2D_wal1b")
 
 [node name="charging-timer" type="Timer" parent="." unique_id=692464393]
-wait_time = 0.5
-one_shot = true
-
-[node name="slowTimer" type="Timer" parent="." unique_id=582318633]
-
-[node name="Chargingtimer2" type="Timer" parent="." unique_id=2143494188]
 wait_time = 1.5
 one_shot = true
 
+[node name="slowTimer" type="Timer" parent="." unique_id=582318633]
+wait_time = 25.0
+
+[node name="Chargingtimer2" type="Timer" parent="." unique_id=2143494188]
+wait_time = 2.0
+one_shot = true
+
 [node name="chargingtimer3" type="Timer" parent="." unique_id=914003274]
-wait_time = 0.5
 one_shot = true
 
 [connection signal="timeout" from="charging-timer" to="." method="_on_chargingtimer_timeout"]
