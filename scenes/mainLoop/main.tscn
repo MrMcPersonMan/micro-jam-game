@@ -8,6 +8,7 @@
 [ext_resource type="Script" uid="uid://c310x473fpjkk" path="res://scripts/enemies/spawner.gd" id="4_k6y3b"]
 [ext_resource type="PackedScene" uid="uid://4qj3wqyknpv0" path="res://scenes/onscreenUI.tscn" id="5_jk2n2"]
 [ext_resource type="PackedScene" uid="uid://bn7srydkqwpi" path="res://scenes/LevelUp/LevelUp.tscn" id="6_bqmtp"]
+[ext_resource type="PackedScene" uid="uid://bau2glk3s0odc" path="res://scenes/cowEnemy.tscn" id="7_x6q1b"]
 [ext_resource type="PackedScene" uid="uid://c2pmop1mrxlkj" path="res://scenes/mainLoop/death_screen.tscn" id="9_phqiv"]
 [ext_resource type="PackedScene" uid="uid://bc067wrv07c6i" path="res://scenes/enemies/whale.tscn" id="10_bqvtg"]
 
@@ -36,7 +37,7 @@ scale = Vector2(1.4727199, 1.4727199)
 [node name="spawner" type="Node2D" parent="." unique_id=364074027]
 process_mode = 1
 script = ExtResource("4_k6y3b")
-enemy_scene = ExtResource("2_jk2n2")
+enemy_scene1 = ExtResource("7_x6q1b")
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=340524415]
 
