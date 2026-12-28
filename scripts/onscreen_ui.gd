@@ -21,7 +21,7 @@ func _process(delta: float) -> void:
 	bar1.max_value = Global.playerMaxHealth
 	
 	bar2.value = Global.playerXp
-	bar2.max_value = Global.playerLevel*10 + 10
+	bar2.max_value = Global.playerLevel*15 + 20
 	
 	label.text = "level:" + str(Global.playerLevel)
 	
