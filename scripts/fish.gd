@@ -12,8 +12,8 @@ func _ready() -> void:
 func _process(delta: float) -> void:
 	if not currentEnemy:
 		currentEnemy = findTarget()
-		if currentEnemy == null:
-			queue_free()
+	if currentEnemy == null:
+		queue_free()
 	direction = (currentEnemy.global_position-global_position).normalized()
 	global_position += direction*speed
 	
@@ -35,7 +35,10 @@ func findTarget():
 	
 	if index == -1:
 		return null
-	return(enemies[index])
+	if enemies[index]:
+		return(enemies[index])
+	else:
+		return null
 
 func _on_die_timeout() -> void:
 	queue_free()

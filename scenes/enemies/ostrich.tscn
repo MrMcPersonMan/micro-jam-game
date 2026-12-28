@@ -6,7 +6,7 @@
 [sub_resource type="CircleShape2D" id="CircleShape2D_vtssv"]
 radius = 25.0
 
-[node name="ostrich" type="CharacterBody2D" unique_id=503792970 groups=["enemy"]]
+[node name="ostrich" type="CharacterBody2D" unique_id=503792970]
 collision_layer = 13
 script = ExtResource("1_clwt3")
 

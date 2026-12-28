@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="SpecialAbility" format=3 uid="uid://d1tjojvm8i5b0"]
 
-[ext_resource type="Texture2D" uid="uid://i47resryo13h" path="res://icon.svg" id="1_itklh"]
+[ext_resource type="Texture2D" uid="uid://dppynrj2jyxo6" path="res://assets/images/ram.png" id="1_j458p"]
 [ext_resource type="Script" uid="uid://c7vpkf1tss25y" path="res://scripts/abilityResource.gd" id="2_j458p"]
 [ext_resource type="Texture2D" uid="uid://cfkk4cx7cpc5n" path="res://assets/images/aries.png" id="2_ofi6d"]
 
@@ -11,5 +11,5 @@ combo = Array[int]([1, 1, 3])
 reverseCombo = Array[int]([2, 0, 0])
 description = "ram go shove"
 image = ExtResource("2_ofi6d")
-icon = ExtResource("1_itklh")
+icon = ExtResource("1_j458p")
 metadata/_custom_type_script = "uid://c7vpkf1tss25y"

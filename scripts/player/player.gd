@@ -5,6 +5,7 @@ class_name Player
 @export var normal_texture: Texture2D
 @export var firing_texture: Texture2D
 const WAVE = preload("uid://b162o1t8nvqfu")
+const VIRGO = preload("uid://h870l6iir1bu")
 
 @export var ghost_texture: Texture2D
 var ghost_cooldown: float = 0.0
@@ -168,6 +169,7 @@ func aries():
 	$"..".add_child(ram)
 	
 func virgo():
+	abilitySymbol(VIRGO)
 	Global.playerHealth += 20
 	
 func pisces():

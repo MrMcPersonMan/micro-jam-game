@@ -16,11 +16,12 @@ func _process(delta: float) -> void:
 
 func _on_player_pisces_sig() -> void:
 	spawning = !spawning
+	
 	fishSpawned = 0
 	if spawning:
-		$timer.stop()
-	else:
 		$timer.start()
+	else:
+		$timer.stop()
 		
 
 func _on_timer_timeout() -> void:
