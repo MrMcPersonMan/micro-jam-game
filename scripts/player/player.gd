@@ -14,7 +14,7 @@ var pew = preload("res://scenes/player/shot.tscn")
 @onready var pos: Marker2D = $gun/pos
 var cooldown = true
 const LEO_SYMBOL = preload("uid://dfm2d8dc38pnq")
-const ARIES_SYMBOL = preload("res://icon.svg")
+const ARIES_SYMBOL = preload("res://assets/images/ramUpdated.png")
 const PISCES_SYMBOL = preload("uid://b20cnbkhiy4m")
 const LIBRA_SYMBOL = preload("uid://b4gkdm0w8l0hb")
 
