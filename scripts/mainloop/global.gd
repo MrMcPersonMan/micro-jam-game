@@ -64,8 +64,8 @@ var playerLevel:int = 0
 
 var playerXp:int:
 	set(value):
-		if value > (playerLevel)*10 + 10:
-			playerXp = value - playerLevel*10 - 10
+		if value > (playerLevel)*15 + 20:
+			playerXp = value - playerLevel*15 - 20
 			playerLevel += 1
 			upgradeScreen.emit()
 		else:
