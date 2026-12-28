@@ -9,6 +9,12 @@
 [sub_resource type="Theme" id="Theme_1d5um"]
 Panel/styles/panel = SubResource("StyleBoxFlat_dh02k")
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rka1h"]
+bg_color = Color(0.81861615, 0, 0.12937862, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3pmfn"]
+bg_color = Color(0.42271262, 0.6862056, 0.1107684, 1)
+
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kktvd"]
 bg_color = Color(0.2653605, 0.26536053, 0.26536041, 1)
 
@@ -32,6 +38,8 @@ offset_top = 3.0
 offset_right = -198.0
 offset_bottom = 30.0
 grow_horizontal = 2
+theme_override_styles/fill = SubResource("StyleBoxFlat_rka1h")
+value = 22.0
 show_percentage = false
 
 [node name="ProgressBar2" type="ProgressBar" parent="." unique_id=271135328]
@@ -43,6 +51,7 @@ offset_top = 32.0
 offset_right = -201.0
 offset_bottom = 59.0
 grow_horizontal = 2
+theme_override_styles/fill = SubResource("StyleBoxFlat_3pmfn")
 show_percentage = false
 
 [node name="Button" type="Button" parent="." unique_id=1309091059]
@@ -64,10 +73,10 @@ text = "pause"
 layout_mode = 1
 anchors_preset = 10
 anchor_right = 1.0
-offset_left = 499.0
-offset_top = 68.0
-offset_right = -613.0
-offset_bottom = 91.0
+offset_left = 536.0
+offset_top = 65.0
+offset_right = -576.0
+offset_bottom = 88.0
 grow_horizontal = 2
 theme_override_fonts/font = ExtResource("2_kktvd")
 
@@ -127,5 +136,26 @@ offset_left = 4.0
 offset_top = 423.0
 offset_right = -855.0
 offset_bottom = -59.0
+
+[node name="Label2" type="Label" parent="." unique_id=1559865831]
+layout_mode = 0
+offset_left = 515.0
+offset_top = 5.0
+offset_right = 596.0
+offset_bottom = 28.0
+theme_override_constants/outline_size = 7
+theme_override_fonts/font = ExtResource("2_kktvd")
+text = "health"
+
+[node name="Label3" type="Label" parent="." unique_id=2093484543]
+layout_mode = 0
+offset_left = 529.0
+offset_top = 32.0
+offset_right = 579.0
+offset_bottom = 55.0
+theme_override_constants/outline_size = 7
+theme_override_fonts/font = ExtResource("2_kktvd")
+text = "xp"
+horizontal_alignment = 1
 
 [connection signal="button_down" from="Button" to="." method="_on_button_button_down"]

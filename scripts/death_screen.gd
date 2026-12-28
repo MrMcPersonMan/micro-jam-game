@@ -13,6 +13,7 @@ func _process(delta: float) -> void:
 
 func start():
 	position = Vector2($"../player".global_position.x -1152/4, $"../player".global_position.y -648/4)
+	$Score.text = "Score: " + str(Global.score)
 	show()
 func _on_main_menu_pressed() -> void:
 	Global.menu.emit()
