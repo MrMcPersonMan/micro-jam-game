@@ -44,7 +44,7 @@ one_shot = true
 wait_time = 25.0
 
 [node name="Chargingtimer2" type="Timer" parent="." unique_id=2143494188]
-wait_time = 2.0
+wait_time = 1.5
 one_shot = true
 
 [node name="chargingtimer3" type="Timer" parent="." unique_id=914003274]

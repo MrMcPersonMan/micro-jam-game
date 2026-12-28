@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="SpecialAbility" format=3 uid="uid://ds5vrjg75xuyo"]
 
-[ext_resource type="Texture2D" uid="uid://i47resryo13h" path="res://icon.svg" id="1_o13e6"]
+[ext_resource type="Texture2D" uid="uid://s0wfspy88u35" path="res://assets/ability symbols/orion.png" id="1_kjpna"]
 [ext_resource type="Script" uid="uid://c7vpkf1tss25y" path="res://scripts/abilityResource.gd" id="2_kjpna"]
 [ext_resource type="Texture2D" uid="uid://c7stou48t46jh" path="res://assets/images/orion.png" id="2_ubq2j"]
 
@@ -12,5 +12,5 @@ reverseCombo = Array[int]([0, 0])
 ability = 12
 description = "makes a shockwave to damage enemies"
 image = ExtResource("2_ubq2j")
-icon = ExtResource("1_o13e6")
+icon = ExtResource("1_kjpna")
 metadata/_custom_type_script = "uid://c7vpkf1tss25y"
