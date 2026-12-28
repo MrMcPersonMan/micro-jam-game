@@ -1,7 +1,5 @@
 [gd_scene format=3 uid="uid://eu0nx8myj5p0"]
 
-[ext_resource type="FontFile" uid="uid://db8bcpo0hjtvi" path="res://assets/SpaceNova-6Rpd1.otf" id="1_dkfqi"]
-
 [node name="Instructions" type="Control" unique_id=1440789956]
 layout_mode = 3
 anchors_preset = 15
@@ -12,14 +10,21 @@ grow_vertical = 2
 
 [node name="Label" type="Label" parent="." unique_id=705105083]
 layout_mode = 0
-offset_right = 276.0
-offset_bottom = 153.0
+offset_top = -66.0
+offset_right = 1186.0
+offset_bottom = 217.0
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 theme_override_constants/outline_size = 10
-theme_override_fonts/font = ExtResource("1_dkfqi")
-text = "move:                 wasd or arrow keys
+text = "move:                 wasd or <^v>
 aim:                    mouse
 shoot:                 left click
 select star:        space 
 cast spell:          right click
-pause:                esc or P"
+pause:                esc or P
+HOLD SPACE TO LINK STARS!!!                                                                                                                        (THE DIAGRAM UNDER ORION 
+                                                                                                                                                                               FOR EXMAPLE
+                                                                                                                                                                               SHOWS YOU SHOULD 
+                                                                                                                                                                               LINK 3 STARS 
+                                                                                                                                                                               HORIZONTALY BEFORE CASTING)
+
+"
