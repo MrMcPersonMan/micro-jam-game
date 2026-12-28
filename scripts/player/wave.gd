@@ -1,5 +1,5 @@
 extends Area2D
-var damage = 15
+var damage = 20
 var acceleration = Vector2(0.25,0.25)
 func _ready() -> void:
 	$death.start()
